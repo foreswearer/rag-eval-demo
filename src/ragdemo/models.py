@@ -56,3 +56,34 @@ class EvalResult:
     relevant_chunk_ids: tuple[str, ...]
     retrieved: tuple[Hit, ...]
     abstained: bool = False
+
+
+@dataclass(frozen=True, slots=True)
+class Answer:
+    """A generated answer with everything needed to audit and cost it."""
+
+    text: str
+    cited_chunk_ids: tuple[str, ...]
+    abstained: bool
+    model_id: str
+    input_tokens: int
+    output_tokens: int
+
+
+@dataclass(frozen=True, slots=True)
+class ClaimVerdict:
+    """One claim extracted from an answer, and whether the context backs it."""
+
+    claim: str
+    supported: bool
+    cited_chunk_ids: tuple[str, ...]
+
+
+@dataclass(frozen=True, slots=True)
+class Judgement:
+    """Per-claim verdicts for one answer, with the judge's own cost."""
+
+    verdicts: tuple[ClaimVerdict, ...]
+    judge_id: str
+    input_tokens: int
+    output_tokens: int
