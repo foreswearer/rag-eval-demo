@@ -1,0 +1,40 @@
+# Pipeline configuration. No secrets here: this file is public.
+# API keys come from environment variables; Azure uses managed identity.
+
+[corpus]
+celex = "32024R1689"
+consolidated = "2024-07-12"
+primary_language = "es"
+languages = ["es", "en"]
+
+[embedder]
+# local | azure
+provider = "local"
+local_model = "intfloat/multilingual-e5-base"
+local_dimension = 768
+azure_model = "text-embedding-3-large"
+azure_dimension = 3072
+
+[retrieval]
+# dense | sparse | fused
+provider = "fused"
+top_k = 20
+# Reciprocal rank fusion constant
+fusion_k = 60
+
+[bm25]
+k1 = 1.2
+b = 0.75
+
+[reranker]
+# cross_encoder | passthrough
+provider = "passthrough"
+top_n = 20
+
+[generator]
+# ollama | hosted | azure
+provider = "ollama"
+
+[judge]
+# ollama | hosted | azure
+provider = "hosted"
