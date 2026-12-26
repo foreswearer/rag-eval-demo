@@ -1,0 +1,22 @@
+# Runtime dependencies: what the pipeline imports directly.
+# Exact versions and hashes live in requirements.txt, compiled from this file.
+
+# CPU-only PyTorch. The default Linux wheel brings the CUDA libraries.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Vector store client
+qdrant-client>=1,<2
+
+# Local embeddings and cross-encoder reranking
+sentence-transformers>=6,<7
+torch>=2,<3
+
+# HTTP API
+fastapi<1
+uvicorn<1
+
+# HTTP client
+httpx<1
+
+# Client for every LLM backend
+openai>=3,<4
