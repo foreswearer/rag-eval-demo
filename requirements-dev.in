@@ -14,4 +14,4 @@ mypy>=2,<3
 ruff<1
 
 # Compiles the .in files into pinned, hashed requirements
-pip-tools>=7,<8
+uv<1
