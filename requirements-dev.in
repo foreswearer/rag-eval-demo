@@ -1,0 +1,17 @@
+# Development tools: tests, type checking, linting, dependency locking.
+# None of these belongs in the runtime image.
+
+# Shared packages must resolve to the versions pinned for runtime.
+-c requirements.txt
+
+# Tests
+pytest>=9,<10
+
+# Static type checking
+mypy>=2,<3
+
+# Linting and formatting
+ruff<1
+
+# Compiles the .in files into pinned, hashed requirements
+pip-tools>=7,<8
