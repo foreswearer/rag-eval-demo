@@ -1,4 +1,4 @@
-# M0.5 Repository structure, data model and interfaces
+# Repository structure, data model and interfaces
 
 ## 1. Purpose
 
@@ -8,7 +8,7 @@ repository layout, the data types that travel between stages, the five
 component interfaces, and the configuration that selects which
 implementation of each component a run uses.
 
-It sits before the scaffold on purpose. The scaffold (M1) pins dependencies
+It sits before the scaffold on purpose. The scaffold pins dependencies
 and builds the container; it needs to know what it is building around.
 
 ## 2. Architecture
@@ -61,7 +61,7 @@ correctly installed. A missing file or a wrong `__init__.py` never surfaces.
 With `src/`, the root contains no importable package and tests can only
 reach `ragdemo` through the installed version.
 
-This matters at M16, where the index is baked into an image: the container
+This matters once the index is baked into an image: the container
 runs the installed package, and the test suite must have run against the
 same thing.
 
@@ -449,19 +449,6 @@ cannot write TOML, which is all this project needs.
 No measurements. This module produces contracts, and there is nothing in it
 whose behaviour can be timed or scored.
 
-What exists at module close:
-
-| Item | Value |
-|---|---|
-| Commits | 9 |
-| Source files with content | 3 (`models.py`, `ports.py`, `config.py`) |
-| Data types declared | 6 |
-| Protocols declared | 5 |
-| Runtime dependencies added | 0 |
-
-The first numbers worth recording arrive in M2 and M3: corpus size, chunk
-count per language, and the time to build them.
-
 ## 7. Interview questions
 
 **Why protocols rather than abstract base classes, when nothing enforces
@@ -514,54 +501,51 @@ re-running anything.
   compared.
 - No computed metrics in the data model.
 
-## 9. Open items and what M1 inherits
+## 9. Open items and state handed over
 
 ### Decisions to record in PROGRESS.md
 
 - **D40.** Interfaces declared as `typing.Protocol`, with mypy in strict
   mode over `src/` gating CI. Rejected: abstract base classes, which check
   names and not signatures; `runtime_checkable` protocols, which check
-  attribute presence only and give false assurance. Taken in M0.5.
+  attribute presence only and give false assurance.
 - **D41.** Configuration in TOML, read with `tomllib` from the standard
   library. Rejected: YAML, on silent type coercion and significant
-  whitespace; JSON, which admits no comments. Taken in M0.5.
+  whitespace; JSON, which admits no comments.
 - **D42.** Configuration provenance by SHA-256 of the file's raw bytes,
   truncated to 16 hexadecimal characters, recorded with every run. Rejected:
   hashing the parsed mapping, which is ambiguous about what was in effect.
-  Taken in M0.5.
+ 
 - **D43.** Repository path is `~/projects/`, revising the name given in D26.
   The substance of D26 is unchanged: the repository lives in the WSL2
-  filesystem, never under `/mnt/c`. Taken in M0.5.
+  filesystem, never under `/mnt/c`.
 - **D44.** Deterministic chunk identifiers built from corpus version,
   language and structural position. Rejected: random identifiers, which make
-  two indexes of the same corpus incomparable. Taken in M0.5.
+  two indexes of the same corpus incomparable.
 
 ### Open
 
-- **mypy is not installed and CI does not exist.** Until M1 the protocols
-  are documentation. This is the single largest gap at module close.
+- **mypy is not installed and there is no CI.** Until both exist the
+  protocols are documentation. This is the largest gap at module close.
 - **A virtual environment exists on the host**, contradicting the rule that
   the devcontainer is the only declared environment. It is ignored by git.
-  Resolve in M1 by deleting it, or by revising the rule explicitly.
+  It has to be deleted, or the rule revised explicitly.
 - **The host Python is 3.14**, where the project pins 3.12. Everything run
-  so far has been run under the wrong interpreter. The container removes
-  this in M1.
+  so far has been run under the wrong interpreter.
 - **No licence chosen.** The README says so.
-- **The exact format of `chunk_id` is not fixed.** M3 decides it, and the
-  decision must produce the same identifier for the same paragraph across
-  reindexing.
+- **The exact format of `chunk_id` is not fixed.** Whatever is chosen has to
+  produce the same identifier for the same paragraph across reindexing.
 - **The contents of `cross_references` are not fixed.** Citation strings and
-  chunk identifiers are both defensible; M3 decides, and the choice affects
-  how the structural evaluation set is built in M11.
-- **`config.toml` carries no model identifiers for the reranker or the
-  local generator.** Those are measured decisions belonging to M8 and M9 and
-  were deliberately left out rather than guessed.
-- **No dated prices in the configuration yet.** M14 adds them.
+  chunk identifiers are both defensible, and the choice determines how the
+  structural evaluation set is built.
+- **`config.toml` carries no model identifiers for the reranker or the local
+  generator.** Both depend on measurements not yet made, and were left out
+  rather than guessed.
+- **No dated prices in the configuration.**
 
-### What M1 inherits
+### State handed over
 
-A repository with a committed layout, three source files with content and
-no behaviour, a configuration file and its loader, and a README that states
-the project has measured nothing yet. M1 adds the pinned dependencies, the
-devcontainer, the compose services, the character audit test, CI, and
-PROGRESS.md.
+A repository with a committed layout, three source files that declare
+contracts and contain no behaviour, a configuration file with its loader,
+and a README stating that nothing has been measured. None of it runs: no
+dependencies are pinned, there is no container, no services and no tests.
