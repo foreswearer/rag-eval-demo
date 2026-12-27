@@ -22,7 +22,10 @@ class Config:
         """Return one top-level section, failing loudly if it is absent."""
         if name not in self.values:
             raise KeyError(f"{self.source} has no [{name}] section")
-        return self.values[name]
+        value = self.values[name]
+        if not isinstance(value, dict):
+            raise TypeError(f"{self.source}: {name} is a single value, not a section")
+        return value
 
 
 def default_config_path() -> Path:
