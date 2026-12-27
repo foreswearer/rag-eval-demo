@@ -27,9 +27,21 @@ Three properties follow from that:
 
 ## Corpus
 
-The EU AI Act, consolidated version from EUR-Lex, in Spanish and English.
-Roughly 113 articles, 180 recitals and 13 annexes, giving about 1,100 chunks
-per language.
+The EU AI Act in Spanish and English, from two official EUR-Lex documents:
+
+| Content | Document | CELEX |
+|---|---|---|
+| 119 articles, 14 annexes | Consolidated text of 27 July 2026 | `02024R1689-20260727` |
+| 180 recitals | Original act, June 2024 | `32024R1689` |
+
+The consolidated text is the law in force, but EUR-Lex publishes it without
+the recitals, which explain the reasons behind the articles. Rejected: the
+original act alone, which is no longer current; the consolidated text alone,
+which loses the recitals. The cost is that a recital may explain an article
+that has since been amended, so every passage records its source document.
+
+The version is fixed in `config.toml`. Rejected: always downloading the latest
+text, because an amendment would change the corpus without warning.
 
 Spanish is the primary collection and English the parallel one. Alignment by
 article number is real ground truth, which yields a cross-lingual retrieval

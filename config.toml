@@ -2,8 +2,10 @@
 # API keys come from environment variables; Azure uses managed identity.
 
 [corpus]
-celex = "32024R1689"
-consolidated = "2024-07-12"
+# EUR-Lex document numbers (CELEX). The consolidated text is the law in force
+# but omits the recitals, so those come from the original act.
+articles_celex = "02024R1689-20260727"
+recitals_celex = "32024R1689"
 primary_language = "es"
 languages = ["es", "en"]
 
