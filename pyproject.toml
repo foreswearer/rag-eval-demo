@@ -14,5 +14,9 @@ line-length = 88
 # E, F: errors. I: import order. UP: outdated syntax. B: likely bugs.
 select = ["E", "F", "I", "UP", "B"]
 
+[tool.ruff.format]
+# The documents quote fragments of code, which are not valid files on their own
+exclude = ["*.md"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
