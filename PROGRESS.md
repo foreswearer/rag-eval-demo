@@ -10,7 +10,7 @@ measured. The README describes the project; this file records how it got there.
 | Environment and cost decisions | done | before 2026-12-20 | none, no code | none |
 | Repository structure and interfaces | done | 2026-12-26 | `cca75c5` to `a8e9cd5` | [interfaces](docs/M00_5-interfaces.md) |
 | Scaffold: dependencies, containers, CI | done | 2026-12-27 | `53b5e83` to `57c298b` | [scaffold](docs/M01-scaffold.md) |
-| Ingestion of the corpus | in progress | 2026-12-27 | from `e77b880` | none |
+| Ingestion of the corpus | done | 2026-12-27 | `e77b880` to `7b4dc0d` | [ingestion](docs/M02-ingestion.md) |
 
 Everything else in the README progress table is not started.
 
