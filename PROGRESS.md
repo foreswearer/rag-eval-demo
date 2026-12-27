@@ -9,7 +9,7 @@ measured. The README describes the project; this file records how it got there.
 |---|---|---|---|---|
 | Environment and cost decisions | done | before 2026-12-20 | none, no code | none |
 | Repository structure and interfaces | done | 2026-12-26 | `cca75c5` to `a8e9cd5` | [interfaces](docs/M00_5-interfaces.md) |
-| Scaffold: dependencies, containers, CI | in progress | 2026-12-27 | from `53b5e83` | not written |
+| Scaffold: dependencies, containers, CI | done | 2026-12-27 | `53b5e83` to `57c298b` | [scaffold](docs/M01-scaffold.md) |
 
 Everything else in the README progress table is not started.
 
