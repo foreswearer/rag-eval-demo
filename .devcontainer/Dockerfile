@@ -7,10 +7,12 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /tmp/requirements
-COPY requirements.txt requirements-dev.txt ./
 
-# Two layers: changing a tool does not reinstall PyTorch
+# Each list is copied just before its install, so changing a development
+# tool does not reinstall PyTorch
+COPY requirements.txt ./
 RUN pip install --no-cache-dir --require-hashes -r requirements.txt
+COPY requirements-dev.txt ./
 RUN pip install --no-cache-dir --require-hashes -r requirements-dev.txt
 
 # Same uid as the default WSL2 user, so files are not owned by root
