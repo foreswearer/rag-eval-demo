@@ -68,20 +68,42 @@ No fine tuning. No agents in this repository. No interface beyond the
 generated API documentation. No multi-tenancy, no complex authentication.
 Each exclusion is a decision, not an omission.
 
+## Running it
+
+Requires Docker with Docker Compose. Nothing else is installed on the host.
+
+```bash
+docker compose up -d
+docker compose exec dev pytest
+```
+
+The first run builds the development image and downloads Qdrant and Ollama,
+several GB in total. There is no pipeline to query yet: this starts the
+environment and runs the tests.
+
+In VS Code, "Reopen in Container" opens the same environment.
+
+| Container | Role |
+|---|---|
+| `dev` | Python 3.12 with every dependency pinned by version and hash |
+| `qdrant` | Vector store |
+| `ollama` | Local language model server, CPU only |
+
 ## Progress
 
-| Module | Scope | State |
-|---|---|---|
-| M0 | Environment and cost decisions | done |
-| M0.5 | Repository structure, data model, interfaces | in progress |
-| M1 | Scaffold, pinned dependencies, devcontainer, CI | not started |
-| M2 to M3 | Ingestion and structural chunking | not started |
-| M4 to M8 | Embeddings, index, hybrid retrieval, reranking | not started |
-| M9 to M10 | Generation across three backends, API | not started |
-| M11 to M13 | Evaluation levels A and B, faithfulness | not started |
-| M14 to M15 | Cost and latency, run artifacts | not started |
-| M16 to M17 | Image with baked index, Azure deployment | not started |
-| M18 | This document, rewritten from the measured numbers | not started |
+| Stage | State |
+|---|---|
+| Environment and cost decisions | done |
+| Repository structure, data model, interfaces | done |
+| Pinned dependencies and containers | done |
+| Type checking, linting, continuous integration | in progress |
+| Ingestion and structural chunking | not started |
+| Embeddings, index, hybrid retrieval, reranking | not started |
+| Generation across three backends, API | not started |
+| Evaluation levels A and B, faithfulness | not started |
+| Cost and latency, run artifacts | not started |
+| Image with baked index, Azure deployment | not started |
+| This document, rewritten from the measured numbers | not started |
 
 ## Licence
 
