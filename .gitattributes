@@ -1,1 +1,4 @@
-* text=eol=lf
+* text=auto eol=lf
+
+# Kept byte for byte, so that their hashes stay valid
+corpus/*.html -text linguist-vendored
