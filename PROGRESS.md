@@ -10,6 +10,7 @@ measured. The README describes the project; this file records how it got there.
 | Environment and cost decisions | done | before 2026-12-20 | none, no code | none |
 | Repository structure and interfaces | done | 2026-12-26 | `cca75c5` to `a8e9cd5` | [interfaces](docs/M00_5-interfaces.md) |
 | Scaffold: dependencies, containers, CI | done | 2026-12-27 | `53b5e83` to `57c298b` | [scaffold](docs/M01-scaffold.md) |
+| Ingestion of the corpus | in progress | 2026-12-27 | from `e77b880` | none |
 
 Everything else in the README progress table is not started.
 
@@ -61,6 +62,26 @@ It is read-only, and an attempt to change it fails. Rejected: handing out
 copies, where a mistaken change passes unnoticed. The recorded hash has to
 describe the configuration that was used.
 
+### Ingestion
+
+**Which text of the AI Act is the corpus?**
+Two official documents: articles and annexes from the consolidated text of
+27 July 2026, recitals from the original act. Rejected: the original act alone,
+which is no longer the law in force; the consolidated text alone, which has no
+recitals. This replaces the earlier plan of a single consolidated version.
+
+**Is the version fixed or always the latest?**
+Fixed in the configuration. Rejected: the latest, because an amendment would
+change the corpus without warning.
+
+**Where are the documents downloaded from?**
+Cellar, the EU Publications Office database behind EUR-Lex. Rejected: the
+EUR-Lex website, which returned different bytes on every request.
+
+**Are the downloaded files committed?**
+Yes, unchanged, with their SHA-256 hashes. Rejected: downloading them on each
+machine, which would make every measurement depend on an external site.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -75,6 +96,10 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Development image, compressed | 567 MB | 2026-12-27 | laptop |
 | CI run, empty cache | 3 min 21 s | 2026-12-27 | runner |
 | CI run, cached image | 1 min 13 s | 2026-12-27 | runner |
+| Articles, annexes, recitals in the corpus | 119, 14, 180 in each language | 2026-12-27 | corpus files |
+| Size of the four corpus files | 4.4 MB | 2026-12-27 | corpus files |
+| Same document requested twice, EUR-Lex website | different hash, 2 of 2 documents | 2026-12-27 | laptop |
+| Same document requested twice, Cellar | same hash, 2 of 2 documents | 2026-12-27 | laptop |
 
 No retrieval, quality, latency or cost figure exists yet.
 
@@ -92,6 +117,9 @@ No retrieval, quality, latency or cost figure exists yet.
 | Services have no readiness check | scaffold |
 | `top_k` and the reranker's `top_n` are both 20, so the reranker cannot recover a chunk ranked below 20 | scaffold |
 | Speed of the laptop's Intel Arc 140V GPU against its CPU | scaffold |
+| Recitals were written for the 2024 text and may not match an amended article | ingestion |
+| Whether Cellar returns the same bytes months later, not only seconds later | ingestion |
+| Cellar is requested over http, not https | ingestion |
 
 ## Known broken
 

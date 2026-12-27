@@ -43,6 +43,15 @@ that has since been amended, so every passage records its source document.
 The version is fixed in `config.toml`. Rejected: always downloading the latest
 text, because an amendment would change the corpus without warning.
 
+The four files are in `corpus/`, exactly as downloaded, with their hashes in
+`SHA256SUMS`. They come from Cellar, the EU Publications Office database behind
+EUR-Lex. Rejected: downloading them from the EUR-Lex website, which returned
+different bytes on every request, so a hash could not be checked later.
+
+Source: EUR-Lex, European Union, reused under its
+[legal notice](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html).
+Only the text published in the Official Journal is authentic.
+
 Spanish is the primary collection and English the parallel one. Alignment by
 article number is real ground truth, which yields a cross-lingual retrieval
 test at no extra labelling cost.
@@ -95,6 +104,13 @@ The first run builds the development image and downloads Qdrant and Ollama,
 several GB in total. There is no pipeline to query yet: this starts the
 environment and runs the tests.
 
+The corpus is already in the repository. To download it again, for example
+after changing the version in `config.toml`:
+
+```bash
+docker compose exec dev python -m ragdemo.ingest
+```
+
 In VS Code, "Reopen in Container" opens the same environment.
 
 Every push builds this development image on GitHub and runs ruff, mypy and
@@ -114,7 +130,8 @@ the tests inside it.
 | Repository structure, data model, interfaces | done |
 | Pinned dependencies and containers | done |
 | Type checking, linting, continuous integration | done |
-| Ingestion and structural chunking | not started |
+| Ingestion of the corpus | done |
+| Structural chunking | not started |
 | Embeddings, index, hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
