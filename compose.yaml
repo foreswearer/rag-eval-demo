@@ -1,4 +1,21 @@
 services:
+  # Development container. VS Code works inside it.
+  dev:
+    image: ragdemo-dev
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+    init: true
+    command: sleep infinity
+    working_dir: /workspace
+    environment:
+      PYTHONPATH: /workspace/src
+    volumes:
+      - .:/workspace
+    depends_on:
+      - qdrant
+      - ollama
+
   # Vector store. Same minor version as the pinned qdrant-client.
   qdrant:
     image: qdrant/qdrant:v1.21.0
