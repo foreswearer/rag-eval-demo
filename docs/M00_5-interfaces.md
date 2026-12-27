@@ -15,55 +15,44 @@ and builds the container; it needs to know what it is building around.
 
 ### Interfaces as protocols, not abstract base classes
 
-Both declare a contract. They differ in what they enforce and when.
+Both declare a contract, and mypy checks full signatures against either one.
+They differ in coupling and in what happens at runtime.
 
-An abstract base class enforces at construction: a concrete class missing a
-required method cannot be instantiated. It checks method **names** only. A
-second implementation that returns `list[float]` where the first returns
-`list[list[float]]` instantiates without complaint and fails later, far from
-the cause.
+An abstract base class requires every implementation to inherit from it. In
+exchange, Python refuses to construct a class with a missing method.
 
 A protocol is structural: a class satisfies it by having the right shape,
-with no inheritance and no import of the interface module. Enforcement is
-static, by a type checker, and it covers the full signature including
-parameter and return types.
+with no inheritance and no import of the interface module. Nothing is
+checked at runtime.
 
-Taken: protocols, with mypy in strict mode over `src/` gating CI.
+Taken: protocols, with mypy in strict mode.
 
 Reasons in order of weight:
 
-1. Signature-level enforcement. With two or three implementations behind
-   every port, the failure that actually happens is drift between them, not
-   a missing method.
-2. Dependencies point one way. Adapters do not import the port, so the
-   passthrough reranker is a class with one method and no base class.
-3. `ports.py` with five protocols and no bodies is a page a reviewer reads
-   in ninety seconds and learns the architecture from.
+1. Dependencies point one way. Implementations do not import the interface,
+   so the passthrough reranker is a class with one method and no base class.
+2. A class from a third-party library can satisfy a protocol as it is. With
+   an abstract base class it needs a wrapper.
 
-The cost, stated rather than hidden: enforcement lives in CI, not at
-runtime. Constructing a wrong object by hand yields an `AttributeError`
-deep in a call stack instead of a clean failure at construction. Acceptable
-because the factory is the only construction path and it is typed.
+The cost, stated rather than hidden: a missing method is caught by mypy or
+not at all, where an abstract base class would also stop it at construction.
 
-Rejected: abstract base classes, which buy runtime name checking and cost
-signature checking. Rejected: `runtime_checkable` protocols with
-`isinstance` in the factory, which check attribute presence only and give
-the feeling of a runtime contract while delivering less than an abstract
-base class does.
+Rejected: abstract base classes, for the inheritance they impose. Signature
+checking is not a reason to reject them, because mypy provides it for both.
+Rejected: `runtime_checkable` protocols with `isinstance`, which check that
+attributes exist and not their signatures.
 
 ### src layout
 
 The package lives in `src/ragdemo/` rather than at the repository root.
 
-With a flat layout, running pytest from the root puts the root on the import
-path, so tests import the package from the source tree whether or not it is
-correctly installed. A missing file or a wrong `__init__.py` never surfaces.
-With `src/`, the root contains no importable package and tests can only
-reach `ragdemo` through the installed version.
+With a flat layout, any script run from the root can import the package by
+accident of the working directory. With `src/`, the import path has to be
+declared.
 
-This matters once the index is baked into an image: the container
-runs the installed package, and the test suite must have run against the
-same thing.
+The development container declares it with `PYTHONPATH=/workspace/src`, so
+the tests run against the source tree and not against an installed package.
+Packaging errors are therefore not covered by the tests.
 
 ### One subpackage per pipeline stage
 
@@ -147,11 +136,10 @@ Five protocols in `src/ragdemo/ports.py`. None has a body.
 
 Three points worth stating because they are contract, not convenience.
 
-**The embedder has two embedding methods, not one.** The models in use are
-asymmetric: queries and passages each take their own prefix before being
-turned into vectors. Treating them alike measurably degrades retrieval. Put
-in the signature, the requirement cannot be forgotten; left as a documented
-convention, it would be.
+**The embedder has two embedding methods, not one.** The local model, E5,
+expects a different prefix for queries and for passages. The Azure model
+needs none. Separate methods let each implementation do what its model
+requires, and the caller never has to know which one it holds.
 
 **The retriever takes text, not a vector.** The lexical implementation does
 not embed anything. If the interface required a vector, the lexical
@@ -403,8 +391,9 @@ def default_config_path() -> Path:
     return Path(os.environ.get(CONFIG_PATH_VAR, "config.toml"))
 ```
 
-The container sets the variable once; interactive use from the repository
-root falls back to the relative name.
+Without the variable, the path is relative to the working directory. The
+development container relies on that: it starts in the repository root and
+does not set the variable.
 
 ```python
     resolved = (path or default_config_path()).resolve()
@@ -454,27 +443,22 @@ whose behaviour can be timed or scored.
 **Why protocols rather than abstract base classes, when nothing enforces
 them at runtime?**
 
-Because the failure mode here is drift between implementations, not a
-missing method. An abstract base class checks names at construction and
-nothing else: an embedder returning a flat list of floats where its
-counterpart returns a list of lists instantiates cleanly and fails much
-later. A protocol checks the full signature, and with two or three
-implementations behind every port that is the check that matters. The
-runtime gap is real and I accept it, because the factory is the only
-construction path and it is typed, and because mypy in strict mode gates
-CI. If this were a library with third-party implementers I would reconsider,
-since I could not guarantee they run a type checker.
+Because of coupling, not checking. Mypy checks full signatures for both, so
+drift between implementations is caught either way. With a protocol, an
+implementation does not import or inherit anything from the interface, and
+a class I did not write can satisfy it unchanged. What I give up is the
+construction-time error for a missing method. If third parties wrote
+implementations I would reconsider, since I could not guarantee they run a
+type checker.
 
 **Why does the embedder expose two embedding methods instead of one with a
 flag?**
 
-Because the asymmetry is a property of the models, not of the call site.
-The models in use require different prefixes for queries and for passages,
-and treating both alike degrades retrieval measurably. A boolean flag makes
-the requirement optional in practice: it has a default, the default is
-wrong half the time, and nothing fails loudly when it is wrong. Two methods
-make the distinction impossible to omit, and the type checker enforces which
-one returns a single vector and which returns many.
+Because whether queries and passages differ is a property of the model, not
+of the call site. E5 expects different prefixes; the Azure model expects
+none. With a flag, the caller has to remember it, the default is wrong half
+the time, and nothing fails loudly. With two methods the distinction cannot
+be omitted, and an implementation that does not need it ignores it.
 
 **Why does nothing in the data model store a computed metric?**
 
@@ -490,8 +474,7 @@ re-running anything.
 
 - Protocols over abstract base classes, accepting that enforcement is
   static and happens in CI.
-- `src/` layout, so tests exercise the installed package rather than loose
-  source files.
+- `src/` layout, so the import path is declared rather than accidental.
 - TOML over YAML, on silent-failure modes rather than taste.
 - Hashing the configuration file's raw bytes, accepting that a comment edit
   changes the hash.
@@ -505,9 +488,9 @@ re-running anything.
 
 ### Decisions to record in PROGRESS.md
 
-- **D40.** Interfaces declared as `typing.Protocol`, with mypy in strict
-  mode over `src/` gating CI. Rejected: abstract base classes, which check
-  names and not signatures; `runtime_checkable` protocols, which check
+- **D40.** Interfaces declared as `typing.Protocol`, checked by mypy in
+  strict mode. Rejected: abstract base classes, which force implementations
+  to inherit from the interface; `runtime_checkable` protocols, which check
   attribute presence only and give false assurance.
 - **D41.** Configuration in TOML, read with `tomllib` from the standard
   library. Rejected: YAML, on silent type coercion and significant

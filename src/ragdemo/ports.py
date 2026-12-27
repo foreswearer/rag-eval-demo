@@ -8,8 +8,8 @@ from ragdemo.models import Answer, Chunk, Hit, Judgement, Language, RetrieverKin
 class Embedder(Protocol):
     """Turns text into vectors.
 
-    Queries and passages are embedded by separate methods because the
-    models in use are asymmetric: each side gets its own prefix.
+    Queries and passages have separate methods because some models, such
+    as E5, expect a different prefix for each.
     """
 
     @property
