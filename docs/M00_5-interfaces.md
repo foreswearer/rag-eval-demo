@@ -417,7 +417,7 @@ traceback from inside the standard library.
 ```python
     raw = resolved.read_bytes()
     return Config(
-        values=tomllib.loads(raw.decode("utf-8")),
+        values=freeze(tomllib.loads(raw.decode("utf-8"))),
         config_hash=hashlib.sha256(raw).hexdigest()[:16],
         source=resolved,
     )
@@ -425,6 +425,9 @@ traceback from inside the standard library.
 
 The bytes are read once and used twice: parsed, and hashed. Reading twice
 would leave a window in which the file could change between the two.
+
+`freeze` makes the result read-only. Otherwise a value could change after
+loading and the hash would describe a configuration that was not used.
 
 The hash is truncated to sixteen hexadecimal characters, which is 64 bits.
 Enough that two distinct configurations will not collide by accident, short
