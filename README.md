@@ -1,5 +1,7 @@
 # rag-eval-demo
 
+[![CI](https://github.com/foreswearer/rag-eval-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/foreswearer/rag-eval-demo/actions/workflows/ci.yml)
+
 A retrieval-augmented generation pipeline over the EU AI Act, built so that
 every component can be swapped and every claim about it can be measured.
 
@@ -83,6 +85,9 @@ environment and runs the tests.
 
 In VS Code, "Reopen in Container" opens the same environment.
 
+Every push builds this development image on GitHub and runs ruff, mypy and
+the tests inside it.
+
 | Container | Role |
 |---|---|
 | `dev` | Python 3.12 with every dependency pinned by version and hash |
@@ -96,7 +101,7 @@ In VS Code, "Reopen in Container" opens the same environment.
 | Environment and cost decisions | done |
 | Repository structure, data model, interfaces | done |
 | Pinned dependencies and containers | done |
-| Type checking, linting, continuous integration | in progress |
+| Type checking, linting, continuous integration | done |
 | Ingestion and structural chunking | not started |
 | Embeddings, index, hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
