@@ -11,6 +11,7 @@ measured. The README describes the project; this file records how it got there.
 | Repository structure and interfaces | done | 2026-12-26 | `cca75c5` to `a8e9cd5` | [interfaces](docs/M00_5-interfaces.md) |
 | Scaffold: dependencies, containers, CI | done | 2026-12-27 | `53b5e83` to `57c298b` | [scaffold](docs/M01-scaffold.md) |
 | Ingestion of the corpus | done | 2026-12-27 | `e77b880` to `7b4dc0d` | [ingestion](docs/M02-ingestion.md) |
+| Structural chunking | done | 2026-12-28 | `c93b0b8` to `3bd28e0` | [chunking](docs/M03-chunking.md) |
 
 Everything else in the README progress table is not started.
 
@@ -82,6 +83,37 @@ EUR-Lex website, which returned different bytes on every request.
 Yes, unchanged, with their SHA-256 hashes. Rejected: downloading them on each
 machine, which would make every measurement depend on an external site.
 
+### Chunking
+
+**What is a chunk?**
+A paragraph of an article, the largest part of an annex that fits, or a recital.
+Rejected: fixed-size windows, which cut sentences and cannot be cited.
+
+**How long can a chunk be?**
+512 tokens with its context, the limit of the local embedding model, for every
+embedding model. Rejected: a limit in characters, which is only right on
+average; a limit per model, which would compare models on different chunks.
+
+**What happens to a paragraph that is too long?**
+It is split at its points, in both languages even if only one is too long, and
+each point repeats the opening sentence. Rejected: splitting each language on
+its own, which would break the match between translations.
+
+**How is a long recital split?**
+Between sentences, cited as the whole recital. Rejected: repeated text between
+pieces.
+
+**What does `chunk_id` look like?**
+A readable path: `02024R1689-20260727/es/art_5/par_1/pnt_c`. Rejected: running
+numbers, which move with every amendment; hashes, which nobody can read.
+
+**What context goes with each chunk?**
+The title of the article or annex. Rejected: the chapter title, repeated in up
+to 90 chunks; a summary written by a model.
+
+**Are the chunks committed?**
+No, they are rebuilt from the corpus. Rejected: a second copy of the law in git.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -100,6 +132,11 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Size of the four corpus files | 4.4 MB | 2026-12-27 | corpus files |
 | Same document requested twice, EUR-Lex website | different hash, 2 of 2 documents | 2026-12-27 | laptop |
 | Same document requested twice, Cellar | same hash, 2 of 2 documents | 2026-12-27 | laptop |
+| Characters per token, articles, Spanish and English | 4.70, 4.69 | 2026-12-27 | laptop |
+| Paragraphs over 512 tokens, of 571 | 16 Spanish, 13 English | 2026-12-27 | laptop |
+| Chunks per language | 1,039: 750 articles, 82 annexes, 207 recitals | 2026-12-28 | laptop |
+| Median tokens per chunk, Spanish and English | 123, 109 | 2026-12-28 | laptop |
+| Longest chunk in tokens, Spanish and English | 510, 486 | 2026-12-28 | laptop |
 
 No retrieval, quality, latency or cost figure exists yet.
 
@@ -108,7 +145,6 @@ No retrieval, quality, latency or cost figure exists yet.
 | Question | Raised in |
 |---|---|
 | No licence chosen | interfaces |
-| Exact format of `chunk_id` | interfaces |
 | Contents of `cross_references`: citations or chunk identifiers | interfaces |
 | Models for the reranker and the local generator | interfaces |
 | No dated prices in the configuration | interfaces |
@@ -120,6 +156,14 @@ No retrieval, quality, latency or cost figure exists yet.
 | Recitals were written for the 2024 text and may not match an amended article | ingestion |
 | Whether Cellar returns the same bytes months later, not only seconds later | ingestion |
 | Cellar is requested over http, not https | ingestion |
+| A download is accepted if it has an Article 1, without checking that it is the document, language and date requested | ingestion |
+| Nothing warns that a newer version of the law exists, or reports what changed between two versions | chunking |
+| `cross_references` is empty in every chunk | chunking |
+| The article title as context is reasoned, not measured against adding the chapter title | chunking |
+| The tests estimate tokens; only the chunking command uses the real tokenizer | chunking |
+| The tokenizer is downloaded without fixing its version | chunking |
+| `transformers` is imported directly but not listed in `requirements.in` | chunking |
+| The configuration hash covers the number of the law, not the content of the corpus files | chunking |
 
 ## Known broken
 
