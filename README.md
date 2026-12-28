@@ -123,6 +123,8 @@ To build the chunks and write a readable copy in `data/chunks/`:
 docker compose exec dev python -m ragdemo.chunking
 ```
 
+Models are downloaded once, into `data/models/`, which is not committed.
+
 In VS Code, "Reopen in Container" opens the same environment.
 
 Every push builds this development image on GitHub and runs ruff, mypy and
