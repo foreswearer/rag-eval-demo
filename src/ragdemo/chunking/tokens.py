@@ -8,9 +8,9 @@ from ragdemo.chunking.limit import TokenCounter
 PASSAGE_PREFIX = "passage: "
 
 
-def load_token_counter(model: str) -> TokenCounter:
-    """Load only the tokenizer. The first time, it downloads a few megabytes."""
-    tokenizer = AutoTokenizer.from_pretrained(model)
+def load_token_counter(model: str, revision: str) -> TokenCounter:
+    """Load only the tokenizer, at one exact commit of the model repository."""
+    tokenizer = AutoTokenizer.from_pretrained(model, revision=revision)
 
     def count_tokens(text: str) -> int:
         return len(tokenizer(PASSAGE_PREFIX + text, verbose=False)["input_ids"])

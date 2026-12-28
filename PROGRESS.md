@@ -161,7 +161,6 @@ No retrieval, quality, latency or cost figure exists yet.
 | `cross_references` is empty in every chunk | chunking |
 | The article title as context is reasoned, not measured against adding the chapter title | chunking |
 | The tests estimate tokens; only the chunking command uses the real tokenizer | chunking |
-| The tokenizer is downloaded without fixing its version | chunking |
 | `transformers` is imported directly but not listed in `requirements.in` | chunking |
 | The configuration hash covers the number of the law, not the content of the corpus files | chunking |
 

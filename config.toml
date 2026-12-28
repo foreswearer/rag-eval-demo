@@ -18,6 +18,8 @@ max_tokens = 512
 # local | azure
 provider = "local"
 local_model = "intfloat/multilingual-e5-base"
+# Exact commit of the model repository, so the model cannot change unnoticed
+local_revision = "d128750597153bb5987e10b1c3493a34e5a4502a"
 local_dimension = 768
 azure_model = "text-embedding-3-large"
 azure_dimension = 3072

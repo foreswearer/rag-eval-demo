@@ -14,7 +14,10 @@ def main() -> None:
     config = load_config()
     corpus = config.section("corpus")
     max_tokens = config.section("chunking")["max_tokens"]
-    count_tokens = load_token_counter(config.section("embedder")["local_model"])
+    embedder = config.section("embedder")
+    count_tokens = load_token_counter(
+        embedder["local_model"], embedder["local_revision"]
+    )
     project = config.source.parent
     chunks = build_chunks(
         project / "corpus",

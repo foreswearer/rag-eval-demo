@@ -81,7 +81,7 @@ create a second copy of the law.
 |---|---|
 | Build the chunks and write a readable copy | `python -m ragdemo.chunking`, inside `dev` |
 | Build them from code | `build_chunks(...)`, which returns a list of `Chunk` |
-| Count tokens with the real tokenizer | `load_token_counter(model)` |
+| Count tokens with the real tokenizer | `load_token_counter(model, revision)` |
 
 The readable copy is `data/chunks/es.jsonl` and `data/chunks/en.jsonl`, one
 chunk per line. Git ignores it.
@@ -336,7 +336,6 @@ is a few English chunks that are shorter than they need to be.
 - `cross_references` is empty, and its contents are not decided.
 - The choice of context is reasoned, not measured.
 - The tests estimate tokens. Only the command checks the real limit.
-- The tokenizer is downloaded without fixing its version.
 - `transformers` is imported directly but is not listed in `requirements.in`. It
   is installed and pinned because `sentence-transformers` needs it.
 - Nothing reports what changed between two versions of the law, or warns that a
