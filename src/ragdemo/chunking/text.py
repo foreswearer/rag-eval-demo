@@ -5,6 +5,7 @@ from collections.abc import Iterator
 from xml.etree.ElementTree import Element
 
 LINK = "{http://www.w3.org/1999/xhtml}a"
+DELETED_CLASS = "modref"  # Amendment marks, and the dashes left by a deleted point
 SUPERSCRIPT_CLASSES = {"superscript", "oj-super"}
 
 
@@ -20,6 +21,8 @@ def fragments(element: Element) -> Iterator[str]:
     """Yield the text inside an element, without note and amendment links."""
     content = element.text or ""
     if element.tag == LINK and not content.startswith("http"):
+        return
+    if element.get("class") == DELETED_CLASS:
         return
     if element.get("class") in SUPERSCRIPT_CLASSES and content.strip().isdigit():
         yield "^"

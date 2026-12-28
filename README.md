@@ -69,9 +69,15 @@ selected by configuration:
 | Generator | local model, free hosted provider, Azure OpenAI |
 | Judge | LLM judge, validated against hand annotation |
 
-Chunking is structural: one chunk per paragraph, carrying its article,
-chapter and annex context, so that citations like `Article 6(3)` are
-verifiable rather than approximate.
+Chunking is structural: one chunk per paragraph, carrying the title of its
+article, so that citations like `Article 6(3)` are verifiable rather than
+approximate. Three rules complete it:
+
+- A paragraph over 512 tokens, the limit of the local embedding model, is split
+  at its points, and each one repeats the sentence that introduces the list.
+- An annex stays as whole as the limit allows: annex, section, point, letter.
+- Spanish and English are always split in the same places, so the translation
+  of an article or annex chunk is the chunk with the same position.
 
 Evaluation runs at two levels, reported separately:
 
@@ -111,6 +117,12 @@ after changing the version in `config.toml`:
 docker compose exec dev python -m ragdemo.ingest
 ```
 
+To build the chunks and write a readable copy in `data/chunks/`:
+
+```bash
+docker compose exec dev python -m ragdemo.chunking
+```
+
 In VS Code, "Reopen in Container" opens the same environment.
 
 Every push builds this development image on GitHub and runs ruff, mypy and
@@ -131,7 +143,7 @@ the tests inside it.
 | Pinned dependencies and containers | done |
 | Type checking, linting, continuous integration | done |
 | Ingestion of the corpus | done |
-| Structural chunking | not started |
+| Structural chunking | done |
 | Embeddings, index, hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |

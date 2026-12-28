@@ -47,7 +47,7 @@ def test_both_languages_have_the_same_pieces() -> None:
         ]
         for language in ("es", "en")
     )
-    assert len(spanish) == 1141
+    assert len(spanish) == 1140
     assert spanish == english
 
 

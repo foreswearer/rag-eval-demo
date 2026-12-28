@@ -9,6 +9,11 @@ recitals_celex = "32024R1689"
 primary_language = "es"
 languages = ["es", "en"]
 
+[chunking]
+# Longest passage the local embedding model reads, context included. A longer
+# paragraph is split at its points, in both languages if too long in either.
+max_tokens = 512
+
 [embedder]
 # local | azure
 provider = "local"

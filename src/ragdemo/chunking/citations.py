@@ -6,6 +6,11 @@ from ragdemo.models import Language
 PARAGRAPH: dict[Language, str] = {"en": "({})", "es": ", apartado {}"}
 LETTER: dict[Language, str] = {"en": ", point ({})", "es": ", letra {})"}
 NUMBER: dict[Language, str] = {"en": ", point ({})", "es": ", punto {}"}
+ANNEX: dict[Language, str] = {"en": "Annex {}", "es": "Anexo {}"}
+ANNEX_SECTION: dict[Language, str] = {"en": ", Section {}", "es": ", sección {}"}
+ANNEX_POINT: dict[Language, str] = {"en": ", point {}", "es": ", punto {}"}
+ANNEX_LETTER: dict[Language, str] = {"en": "({})", "es": ", letra {})"}
+RECITAL: dict[Language, str] = {"en": "Recital {}", "es": "Considerando {}"}
 
 
 def article_citation(
