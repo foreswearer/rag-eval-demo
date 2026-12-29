@@ -4,32 +4,19 @@ import json
 from collections import Counter
 from dataclasses import asdict
 
-from ragdemo.chunking.build import build_chunks
-from ragdemo.chunking.tokens import load_token_counter
+from ragdemo.chunking.corpus import configured_chunks, configured_token_counter
 from ragdemo.config import load_config
 
 
 def main() -> None:
     """Build every chunk, print a summary and write one file per language."""
     config = load_config()
-    corpus = config.section("corpus")
-    max_tokens = config.section("chunking")["max_tokens"]
-    embedder = config.section("embedder")
-    count_tokens = load_token_counter(
-        embedder["local_model"], embedder["local_revision"]
-    )
+    count_tokens = configured_token_counter(config)
+    chunks = configured_chunks(config, count_tokens)
     project = config.source.parent
-    chunks = build_chunks(
-        project / "corpus",
-        corpus["articles_celex"],
-        corpus["recitals_celex"],
-        corpus["languages"],
-        count_tokens,
-        max_tokens,
-    )
     folder = project / "data" / "chunks"
     folder.mkdir(parents=True, exist_ok=True)
-    for language in corpus["languages"]:
+    for language in config.section("corpus")["languages"]:
         selected = [chunk for chunk in chunks if chunk.language == language]
         lines = [json.dumps(asdict(c), ensure_ascii=False) + "\n" for c in selected]
         (folder / f"{language}.jsonl").write_text("".join(lines), encoding="utf-8")

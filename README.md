@@ -123,6 +123,12 @@ To build the chunks and write a readable copy in `data/chunks/`:
 docker compose exec dev python -m ragdemo.chunking
 ```
 
+To measure how long the local model takes to turn every chunk into a vector:
+
+```bash
+docker compose exec dev python -m ragdemo.embedding
+```
+
 Models are downloaded once, into `data/models/`, which is not committed.
 
 In VS Code, "Reopen in Container" opens the same environment.
