@@ -162,8 +162,9 @@ No retrieval, quality, latency or cost figure exists yet.
 | `cross_references` is empty in every chunk | chunking |
 | The article title as context is reasoned, not measured against adding the chapter title | chunking |
 | The tests estimate tokens; only the chunking command uses the real tokenizer | chunking |
-| `transformers` is imported directly but not listed in `requirements.in` | chunking |
+| `transformers`, and `httpx2` in one test, are imported directly but not listed in `requirements.in` | chunking, embeddings |
 | The configuration hash covers the number of the law, not the content of the corpus files | chunking |
+| The Azure embedder has only been tested against simulated answers, so its real cost and speed are not measured | embeddings |
 
 ## Known broken
 
