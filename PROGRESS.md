@@ -12,7 +12,7 @@ measured. The README describes the project; this file records how it got there.
 | Scaffold: dependencies, containers, CI | done | 2026-12-27 | `53b5e83` to `57c298b` | [scaffold](docs/M01-scaffold.md) |
 | Ingestion of the corpus | done | 2026-12-27 | `e77b880` to `7b4dc0d` | [ingestion](docs/M02-ingestion.md) |
 | Structural chunking | done | 2026-12-28 | `c93b0b8` to `3bd28e0` | [chunking](docs/M03-chunking.md) |
-| Embeddings | in progress | 2026-12-29 | from `59d8bcd` | none |
+| Embeddings | done | 2026-12-29 | `59d8bcd` to `45cb188` | [embeddings](docs/M04-embeddings.md) |
 
 Everything else in the README progress table is not started.
 
@@ -115,6 +115,27 @@ to 90 chunks; a summary written by a model.
 **Are the chunks committed?**
 No, they are rebuilt from the corpus. Rejected: a second copy of the law in git.
 
+### Embeddings
+
+**Who adds the labels that E5 needs before each text?**
+The embedder. Rejected: the code that calls it, where a forgotten label gives
+worse results and no error.
+
+**What happens to a text over the limit of the local model?**
+It fails. Rejected: the default of the library, which cuts it without saying so.
+
+**Which version of the local model is used?**
+One exact commit, fixed in the configuration. Rejected: the latest, which can
+change under a published result.
+
+**Where are the downloaded models kept?**
+In `data/models/`, which git ignores. Rejected: inside the container, where they
+are lost when it is recreated; a Docker volume, which needs a change in the image.
+
+**When is the Azure model tried for real?**
+At deployment, with its cost measured then. Rejected: opening an Azure account
+now, because everything before deployment has to work at no cost.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -138,8 +159,12 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Chunks per language | 1,039: 750 articles, 82 annexes, 207 recitals | 2026-12-28 | laptop |
 | Median tokens per chunk, Spanish and English | 123, 109 | 2026-12-28 | laptop |
 | Longest chunk in tokens, Spanish and English | 510, 486 | 2026-12-28 | laptop |
+| Tokens in all the chunks, Spanish and English | 166,158, 144,421 | 2026-12-29 | laptop |
+| Local model over all the chunks, Spanish and English | 140.7 s, 117.2 s | 2026-12-29 | laptop, CPU, 8 threads |
+| Chunks per second, Spanish and English | 7.4, 8.9 | 2026-12-29 | laptop, CPU, 8 threads |
+| Loading the local model | 3.4 s | 2026-12-29 | laptop, CPU |
 
-No retrieval, quality, latency or cost figure exists yet.
+No retrieval, quality or cost figure exists yet.
 
 ## Open items
 
@@ -165,6 +190,7 @@ No retrieval, quality, latency or cost figure exists yet.
 | `transformers`, and `httpx2` in one test, are imported directly but not listed in `requirements.in` | chunking, embeddings |
 | The configuration hash covers the number of the law, not the content of the corpus files | chunking |
 | The Azure embedder has only been tested against simulated answers, so its real cost and speed are not measured | embeddings |
+| Nothing reads the embedding `provider` in the configuration, and nothing builds the Azure client | embeddings |
 
 ## Known broken
 

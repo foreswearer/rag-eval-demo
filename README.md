@@ -79,6 +79,12 @@ approximate. Three rules complete it:
 - Spanish and English are always split in the same places, so the translation
   of an article or annex chunk is the chunk with the same position.
 
+Embeddings turn each chunk into a vector, with one of two models behind the same
+interface. The local model is fixed to one exact version and refuses a text that
+is too long, instead of cutting it in silence. It takes 4 min 18 s to process the
+law in both languages on a laptop CPU. The Azure model has only been tested
+against simulated answers.
+
 Evaluation runs at two levels, reported separately:
 
 - **Level A, structural.** Explicit cross-references in the text yield
@@ -152,7 +158,7 @@ the tests inside it.
 | Type checking, linting, continuous integration | done |
 | Ingestion of the corpus | done |
 | Structural chunking | done |
-| Embeddings | in progress |
+| Embeddings | done |
 | Index, hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
