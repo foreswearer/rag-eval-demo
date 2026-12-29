@@ -12,6 +12,7 @@ measured. The README describes the project; this file records how it got there.
 | Scaffold: dependencies, containers, CI | done | 2026-12-27 | `53b5e83` to `57c298b` | [scaffold](docs/M01-scaffold.md) |
 | Ingestion of the corpus | done | 2026-12-27 | `e77b880` to `7b4dc0d` | [ingestion](docs/M02-ingestion.md) |
 | Structural chunking | done | 2026-12-28 | `c93b0b8` to `3bd28e0` | [chunking](docs/M03-chunking.md) |
+| Embeddings | in progress | 2026-12-29 | from `59d8bcd` | none |
 
 Everything else in the README progress table is not started.
 

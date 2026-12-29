@@ -146,7 +146,8 @@ the tests inside it.
 | Type checking, linting, continuous integration | done |
 | Ingestion of the corpus | done |
 | Structural chunking | done |
-| Embeddings, index, hybrid retrieval, reranking | not started |
+| Embeddings | in progress |
+| Index, hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |
