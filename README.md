@@ -113,8 +113,7 @@ docker compose exec dev pytest
 ```
 
 The first run builds the development image and downloads Qdrant and Ollama,
-several GB in total. There is no pipeline to query yet: this starts the
-environment and runs the tests.
+several GB in total. The second command runs the tests.
 
 The corpus is already in the repository. To download it again, for example
 after changing the version in `config.toml`:
@@ -142,6 +141,13 @@ first time and is skipped while nothing changes:
 docker compose exec dev python -m ragdemo.indexing
 ```
 
+To search the stored law by meaning, in Spanish or English:
+
+```bash
+docker compose exec dev python -m ragdemo.retrieval \
+  "Can a bank use AI to decide who gets a loan?" --language en
+```
+
 Models are downloaded once, into `data/models/`, which is not committed.
 
 In VS Code, "Reopen in Container" opens the same environment.
@@ -166,7 +172,8 @@ the tests inside it.
 | Ingestion of the corpus | done |
 | Structural chunking | done |
 | Embeddings | done |
-| Index, hybrid retrieval, reranking | not started |
+| Vector index and search | in progress |
+| Hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |

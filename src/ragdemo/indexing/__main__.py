@@ -6,19 +6,16 @@ from qdrant_client import QdrantClient
 
 from ragdemo.chunking.corpus import configured_chunks, configured_token_counter
 from ragdemo.config import load_config
-from ragdemo.embedding.local import load_local_embedder
+from ragdemo.embedding.configured import configured_embedder
 from ragdemo.indexing.store import store_index
 
 
 def main() -> None:
     """Store one index per language and print what happened."""
     config = load_config()
-    section = config.section("embedder")
-    if section["provider"] != "local":
-        raise SystemExit("Only the local embedder can be used for now")
     client = QdrantClient(url=config.section("qdrant")["url"])
     chunks = configured_chunks(config, configured_token_counter(config))
-    embedder = load_local_embedder(section["local_model"], section["local_revision"])
+    embedder = configured_embedder(config)
     for language in config.section("corpus")["languages"]:
         selected = [chunk for chunk in chunks if chunk.language == language]
         start = perf_counter()
