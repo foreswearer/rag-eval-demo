@@ -135,6 +135,13 @@ To measure how long the local model takes to turn every chunk into a vector:
 docker compose exec dev python -m ragdemo.embedding
 ```
 
+To store the chunks and their vectors in Qdrant, which takes a few minutes the
+first time and is skipped while nothing changes:
+
+```bash
+docker compose exec dev python -m ragdemo.indexing
+```
+
 Models are downloaded once, into `data/models/`, which is not committed.
 
 In VS Code, "Reopen in Container" opens the same environment.

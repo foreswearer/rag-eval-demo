@@ -24,6 +24,10 @@ local_dimension = 768
 azure_model = "text-embedding-3-large"
 azure_dimension = 3072
 
+[qdrant]
+# Address inside the Docker network
+url = "http://qdrant:6333"
+
 [retrieval]
 # dense | sparse | fused
 provider = "fused"
