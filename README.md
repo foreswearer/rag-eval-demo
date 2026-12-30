@@ -85,6 +85,13 @@ is too long, instead of cutting it in silence. It takes 4 min 18 s to process th
 law in both languages on a laptop CPU. The Azure model has only been tested
 against simulated answers.
 
+The vectors are stored in Qdrant, one collection per language, and a question is
+compared with every one of them. The name of each collection contains a hash of the
+chunks and the model, so a search on an outdated index fails instead of quoting an
+old version of the law. The first real question went wrong: asked about bank loans,
+the search put the passage on creditworthiness in position 68. The
+[document](docs/M05-vector-index.md) of this part describes that failure.
+
 Evaluation runs at two levels, reported separately:
 
 - **Level A, structural.** Explicit cross-references in the text yield
@@ -172,7 +179,7 @@ the tests inside it.
 | Ingestion of the corpus | done |
 | Structural chunking | done |
 | Embeddings | done |
-| Vector index and search | in progress |
+| Vector index and search | done |
 | Hybrid retrieval, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |

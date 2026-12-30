@@ -13,6 +13,7 @@ measured. The README describes the project; this file records how it got there.
 | Ingestion of the corpus | done | 2026-12-27 | `e77b880` to `7b4dc0d` | [ingestion](docs/M02-ingestion.md) |
 | Structural chunking | done | 2026-12-28 | `c93b0b8` to `3bd28e0` | [chunking](docs/M03-chunking.md) |
 | Embeddings | done | 2026-12-29 | `59d8bcd` to `45cb188` | [embeddings](docs/M04-embeddings.md) |
+| Vector index and search | done | 2026-12-30 | `b408a2e` to `5430497` | [vector index](docs/M05-vector-index.md) |
 
 Everything else in the README progress table is not started.
 
@@ -136,6 +137,30 @@ are lost when it is recreated; a Docker volume, which needs a change in the imag
 At deployment, with its cost measured then. Rejected: opening an Azure account
 now, because everything before deployment has to work at no cost.
 
+### Vector index and search
+
+**How do we know that an index is up to date?**
+Its name contains a hash of the chunks, the model version and the dimension, so the
+search fails if the law or the model has changed. Rejected: a fixed name, where an
+old index would answer with no error.
+
+**What happens if storing is interrupted?**
+The records are counted, and an incomplete index is stored again. Rejected: checking
+only that the collection exists, which could hide a missing part of the law.
+
+**What is stored next to each vector?**
+The whole chunk. Rejected: only its identifier, which needs a second lookup for
+every result.
+
+**How are the vectors compared?**
+With the cosine, against every chunk. Rejected: the dot product, which relies on
+every model returning unit vectors; an approximate search, which can miss results
+and saves nothing with 1,039 vectors.
+
+**Does the search accept filters, as first planned?**
+No. The fields are stored, but nothing needs a filter yet. Rejected: adding to the
+interface something that nobody uses.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -163,8 +188,12 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Local model over all the chunks, Spanish and English | 140.7 s, 117.2 s | 2026-12-29 | laptop, CPU, 8 threads |
 | Chunks per second, Spanish and English | 7.4, 8.9 | 2026-12-29 | laptop, CPU, 8 threads |
 | Loading the local model | 3.4 s | 2026-12-29 | laptop, CPU |
+| Records stored in Qdrant per language | 1,039 | 2026-12-30 | laptop |
+| Position of the right passage, a loan question in everyday words | 68 | 2026-12-30 | laptop, Spanish |
+| Position of the same passage, asked in the words of the law | 19 | 2026-12-30 | laptop, Spanish |
 
-No retrieval, quality or cost figure exists yet.
+These positions come from a single question, so they do not measure the quality of
+the search. No quality or cost figure exists yet.
 
 ## Open items
 
@@ -190,7 +219,11 @@ No retrieval, quality or cost figure exists yet.
 | `transformers`, and `httpx2` in one test, are imported directly but not listed in `requirements.in` | chunking, embeddings |
 | The configuration hash covers the number of the law, not the content of the corpus files | chunking |
 | The Azure embedder has only been tested against simulated answers, so its real cost and speed are not measured | embeddings |
-| Nothing reads the embedding `provider` in the configuration, and nothing builds the Azure client | embeddings |
+| The configuration accepts only the local embedding `provider`, and nothing builds the Azure client | embeddings |
+| The name of an index does not change if the embedding code changes | vector index |
+| An index is accepted by its number of records, without comparing their contents | vector index |
+| Old indexes stay in Qdrant until someone deletes them | vector index |
+| Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken
 
