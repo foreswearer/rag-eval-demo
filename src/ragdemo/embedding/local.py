@@ -9,7 +9,7 @@ QUERY_PREFIX = "query: "
 
 
 class LocalEmbedder:
-    """Turns text into vectors of length 1 with E5."""
+    """Turns text into unit vectors with E5."""
 
     def __init__(self, model: SentenceTransformer, model_id: str) -> None:
         self._model = model

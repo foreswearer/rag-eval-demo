@@ -40,8 +40,8 @@ def store_index(
     client.delete_collection(name)
     client.create_collection(
         name,
-        # The vectors have length 1, so the dot product is the cosine
-        vectors_config=VectorParams(size=embedder.dimension, distance=Distance.DOT),
+        # Qdrant normalises the vectors, whichever model they come from
+        vectors_config=VectorParams(size=embedder.dimension, distance=Distance.COSINE),
     )
     client.upload_points(
         name,

@@ -10,7 +10,7 @@ TEXTS_PER_REQUEST = 256
 
 
 class AzureEmbedder:
-    """Turns text into vectors of length 1 with an Azure OpenAI model."""
+    """Turns text into unit vectors with an Azure OpenAI model."""
 
     def __init__(self, client: OpenAI, model: str, dimension: int) -> None:
         self._client = client
