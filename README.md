@@ -180,7 +180,7 @@ the tests inside it.
 | Structural chunking | done |
 | Embeddings | done |
 | Vector index and search | done |
-| Hybrid retrieval, reranking | not started |
+| Hybrid retrieval, reranking | in progress |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |
