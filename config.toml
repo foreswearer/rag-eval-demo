@@ -32,6 +32,8 @@ url = "http://qdrant:6333"
 # dense | sparse | fused
 provider = "fused"
 top_k = 20
+# Chunks each search hands over to the fusion. Must be at least top_k
+fusion_depth = 100
 # Reciprocal rank fusion constant
 fusion_k = 60
 

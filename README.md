@@ -163,7 +163,8 @@ first time and is skipped while nothing changes:
 docker compose exec dev python -m ragdemo.indexing
 ```
 
-To search the law by meaning, or by words with `--by words`, in Spanish or English:
+To search the law in Spanish or English. It joins the search by meaning and the
+search by words. `--by vectors` or `--by words` uses only one of them:
 
 ```bash
 docker compose exec dev python -m ragdemo.retrieval \
