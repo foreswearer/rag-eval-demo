@@ -30,9 +30,10 @@ keeps the highest values.
 Suppose the law is amended, the chunks are rebuilt and nobody stores the vectors
 again. The search would still return results that look right, but they would quote
 the old law. To prevent this, the name of each collection ends in a hash of its
-contents: the chunks, the exact version of the model and the dimension. Before
-searching, the program calculates the name that corresponds to the current law and
-model. If anything has changed, no collection has that name and the search fails.
+contents: the chunks, the exact version of the model, the dimension and the way of
+comparing vectors. Before searching, the program calculates the name that corresponds
+to the current law and model. If anything has changed, no collection has that name
+and the search fails.
 Rejected: a fixed name, where the old index would answer with no error.
 
 **What happens if the index is already stored?**
@@ -100,6 +101,11 @@ Conditions:
    for the Azure model. It was changed to the cosine.
 5. **Two commands needed the same model.** The code that chooses it from the
    configuration moved to `embedding/configured.py`.
+6. **The name of the index did not cover the change to the cosine.** An external
+   review noticed it on 2026-12-31. An index stored before that change kept the same
+   name, so the search would have gone on using it. The name and the index now take the distance from the
+   same constant, `DISTANCE`, and both languages were stored again. The question about
+   creditworthiness gave the same positions as before.
 
 ## 5. Code walkthrough
 
@@ -177,7 +183,7 @@ position, starting at 1.
 
 ### The tests
 
-There are 14: 6 for the names, 4 for storing and 4 for searching. Qdrant runs in
+There are 15: 7 for the names, 4 for storing and 4 for searching. Qdrant runs in
 memory, without its server, and a stand-in replaces the model. They check, among
 other things, that an index cut short is repaired and that an outdated one is
 rejected.
@@ -227,10 +233,10 @@ it misses.
 
 **How do you make sure that you never search an old version of the law?**
 
-The name of each index contains a hash of the chunks, the model version and the
-dimension. The search calculates the name it needs and asks for it. If the law or
-the model has changed, that index does not exist and the search stops. It does not
-detect a change in my own embedding code, such as a different label before each
+The name of each index contains a hash of the chunks, the model version, the
+dimension and the way of comparing vectors. The search calculates the name it needs and asks for it. If the
+law or the model has changed, that index does not exist and the search stops. It
+does not detect a change in my own embedding code, such as a different label before each
 text. In that case I have to rebuild the index myself.
 
 **Does the search work well?**

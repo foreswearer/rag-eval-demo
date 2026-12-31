@@ -14,6 +14,7 @@ measured. The README describes the project; this file records how it got there.
 | Structural chunking | done | 2026-12-28 | `c93b0b8` to `3bd28e0` | [chunking](docs/M03-chunking.md) |
 | Embeddings | done | 2026-12-29 | `59d8bcd` to `45cb188` | [embeddings](docs/M04-embeddings.md) |
 | Vector index and search | done | 2026-12-30 | `b408a2e` to `5430497` | [vector index](docs/M05-vector-index.md) |
+| Word search | done | 2026-12-31 | `14b1675` to `7a51244` | [word search](docs/M06-word-search.md) |
 
 Everything else in the README progress table is not started.
 
@@ -140,9 +141,9 @@ now, because everything before deployment has to work at no cost.
 ### Vector index and search
 
 **How do we know that an index is up to date?**
-Its name contains a hash of the chunks, the model version and the dimension, so the
-search fails if the law or the model has changed. Rejected: a fixed name, where an
-old index would answer with no error.
+Its name contains a hash of the chunks, the model version, the dimension and the way
+of comparing vectors, so the search fails if any of them has changed. Rejected: a
+fixed name, where an old index would answer with no error.
 
 **What happens if storing is interrupted?**
 The records are counted, and an incomplete index is stored again. Rejected: checking
@@ -160,6 +161,30 @@ and saves nothing with 1,039 vectors.
 **Does the search accept filters, as first planned?**
 No. The fields are stored, but nothing needs a filter yet. Rejected: adding to the
 interface something that nobody uses.
+
+### Word search
+
+**Do we write BM25 or use one that exists?**
+We write it, to be able to explain every line. Rejected: a library or the one in
+Qdrant, which would be the first option in production but hides how it works.
+
+**What counts as a word?**
+Letters and digits together, without capitals or accents, but keeping "ñ". Rejected:
+keeping accents, which people leave out when they type; turning "ñ" into "n", which
+mixes different Spanish words; keeping "high-risk" as one word, which a person may
+type without the hyphen.
+
+**Are common words deleted, or plurals joined to singulars?**
+Neither. Rejected: a list of common words, because BM25 already gives them almost no
+weight; cutting the endings of words, until there are questions to measure it.
+
+**Where are the counts of words kept?**
+Nowhere: they are made again at each start, in 0.1 s. Rejected: a file, which could be
+out of date with no error.
+
+**What happens when two chunks tie, or when no word matches?**
+A tie follows the order of the law, and no match gives an empty list. Rejected: an
+order that can vary; filling the list with chunks that score zero.
 
 ## Measured numbers
 
@@ -191,9 +216,14 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Records stored in Qdrant per language | 1,039 | 2026-12-30 | laptop |
 | Position of the right passage, a loan question in everyday words | 68 | 2026-12-30 | laptop, Spanish |
 | Position of the same passage, asked in the words of the law | 19 | 2026-12-30 | laptop, Spanish |
+| Counting the words of all the chunks, both languages | 0.115 s | 2026-12-31 | laptop |
+| One search by words | 1.3 to 2.2 ms | 2026-12-31 | laptop |
+| Position of the right passage by words and by vectors, creditworthiness question | 7, 19 | 2026-12-31 | laptop, Spanish |
+| Position of the right passage by words and by vectors, loan question | 380, 44 | 2026-12-31 | laptop, Spanish |
 
-These positions come from a single question, so they do not measure the quality of
-the search. No quality or cost figure exists yet.
+The loan question of 2026-12-31 has a slightly different wording from the one of the
+day before. These positions come from two questions, so they do not measure the quality
+of the search. No quality or cost figure exists yet.
 
 ## Open items
 
@@ -223,6 +253,9 @@ the search. No quality or cost figure exists yet.
 | The name of an index does not change if the embedding code changes | vector index |
 | An index is accepted by its number of records, without comparing their contents | vector index |
 | Old indexes stay in Qdrant until someone deletes them | vector index |
+| Singular and plural are different words in the search by words | word search |
+| k1 and b have the usual values, not adjusted to this law | word search |
+| The BM25 written here has not been compared with another implementation | word search |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken

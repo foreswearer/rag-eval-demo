@@ -88,9 +88,24 @@ against simulated answers.
 The vectors are stored in Qdrant, one collection per language, and a question is
 compared with every one of them. The name of each collection contains a hash of the
 chunks and the model, so a search on an outdated index fails instead of quoting an
-old version of the law. The first real question went wrong: asked about bank loans,
-the search put the passage on creditworthiness in position 68. The
-[document](docs/M05-vector-index.md) of this part describes that failure.
+old version of the law.
+
+The search by words uses BM25, written here in about 20 lines. It scores a chunk by
+the words it shares with the question: a rare word weighs more, and a long chunk
+weighs less. Rejected: a library, which would hide the part worth explaining.
+
+The two searches fail in different places. This is the position of the passage that
+answers each question, Annex III, point 5, with both questions asked in Spanish:
+
+| Question | By words | By vectors |
+|---|---|---|
+| Is an AI system to evaluate a person's creditworthiness high risk? | 7 | 19 |
+| Can my bank use AI to decide who gets a loan? | 380 | 44 |
+
+The law never uses the word "loan". Two questions do not measure the quality of a
+search, but they show why both are needed. The documents of the
+[vector index](docs/M05-vector-index.md) and the
+[word search](docs/M06-word-search.md) describe these failures.
 
 Evaluation runs at two levels, reported separately:
 
@@ -180,7 +195,8 @@ the tests inside it.
 | Structural chunking | done |
 | Embeddings | done |
 | Vector index and search | done |
-| Hybrid retrieval, reranking | in progress |
+| Search by words with BM25 | done |
+| Fusion of both searches, reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |
