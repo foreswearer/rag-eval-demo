@@ -12,6 +12,8 @@ from math import ceil, log2
 from pathlib import Path
 from time import perf_counter
 
+import torch
+
 from ragdemo.chunking.corpus import configured_chunks, configured_token_counter
 from ragdemo.config import Config, load_config
 from ragdemo.device import configured_device
@@ -31,7 +33,9 @@ from ragdemo.retrieval.__main__ import vector_search, word_search
 from ragdemo.retrieval.fusion import fuse
 from ragdemo.retrieval.settings import retrieval_settings
 
-MODELS = ["minilm", "gte", "bge"]
+# The two candidates. bge is a reference, so it only runs when asked for
+DEFAULT_MODELS = ["minilm", "gte"]
+MODELS = [*DEFAULT_MODELS, "bge"]
 # How many chunks each reranker reads
 DEPTHS = [20, 50]
 
@@ -86,15 +90,24 @@ def run_model(
     reranker: Reranker, cases: Sequence[tuple[CitationCase, list[Hit]]]
 ) -> tuple[list[list[Hit]], list[float]]:
     """Rerank every case and time each one."""
-    # The first run of a model is slower, so it stays out of the measurement
-    case, hits = cases[0]
-    reranker.rerank(case.question, hits, len(hits))
-    outputs, seconds = [], []
+    # The first texts of each length are slower, so a few cases run before measuring
+    for case, hits in cases[:: max(1, len(cases) // 24)]:
+        reranker.rerank(case.question, hits, len(hits))
+    outputs: list[list[Hit]] = []
+    seconds: list[float] = []
     for case, hits in cases:
         start = perf_counter()
         outputs.append(reranker.rerank(case.question, hits, len(hits)))
         seconds.append(perf_counter() - start)
+        if len(seconds) % 20 == 0:
+            print(f"  {len(seconds)} of {len(cases)}, {trace(seconds)}", flush=True)
     return outputs, seconds
+
+
+def trace(seconds: Sequence[float]) -> str:
+    """How it is going: the last times, and the memory that the GPU holds."""
+    memory = torch.xpu.memory_reserved() / 1e9 if torch.xpu.is_available() else 0
+    return f"last 20 median {percentile(seconds[-20:], 0.5):.2f} s, GPU {memory:.1f} GB"
 
 
 def print_quality(title: str, results: Sequence[CaseResult]) -> None:
@@ -132,7 +145,7 @@ def write(path: Path, record: Mapping[str, object]) -> None:
 def main() -> None:
     """Run every model over every case, or only time them over a few."""
     parser = ArgumentParser(prog="python -m ragdemo.evaluation.reranking")
-    parser.add_argument("--models", nargs="+", choices=MODELS, default=MODELS)
+    parser.add_argument("--models", nargs="+", choices=MODELS, default=DEFAULT_MODELS)
     parser.add_argument("--times-only", type=int, metavar="CASES")
     arguments = parser.parse_args()
     # The texts that are cut are counted here, without one warning for each question
@@ -148,6 +161,8 @@ def main() -> None:
         {PASSTHROUGH: rank_of(hits, case.target)} for case, hits in cases
     ]
     times: dict[str, dict[str, object]] = {}
+    results_folder = config.source.parent / "results"
+    header = {"config_hash": config.config_hash, "device": device}
     print(f"\nDevice {device}, {len(cases)} cases, {max(DEPTHS)} chunks for each one")
     for model in arguments.models:
         reranker = configured_reranker(config, model)
@@ -169,10 +184,21 @@ def main() -> None:
             "texts_cut": cut,
             "seconds": [round(second, 3) for second in seconds],
         }
+        # Saved after each model, so that an error in the next one loses nothing
+        write(
+            results_folder / f"reranking_times_{device}.json",
+            header | {"models": times},
+        )
+        if not arguments.times_only:
+            record = [
+                asdict(case) | {"ranks": row}
+                for (case, _), row in zip(cases, ranks, strict=True)
+            ]
+            write(results_folder / "reranking.json", header | {"cases": record})
+        del reranker
+        if device == "xpu":
+            torch.xpu.empty_cache()
 
-    results_folder = config.source.parent / "results"
-    header = {"config_hash": config.config_hash, "device": device}
-    write(results_folder / f"reranking_times_{device}.json", header | {"models": times})
     if arguments.times_only:
         return
     results = [
@@ -182,8 +208,6 @@ def main() -> None:
         print_quality(language, [r for r in results if r.case.language == language])
     print_quality("Every language", results)
     print_comparisons(results)
-    record = [asdict(result.case) | {"ranks": result.ranks} for result in results]
-    write(results_folder / "reranking.json", header | {"cases": record})
 
 
 if __name__ == "__main__":

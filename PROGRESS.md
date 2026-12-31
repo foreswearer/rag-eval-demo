@@ -237,6 +237,12 @@ GTE multilingual, with 306 million parameters, and mMiniLM, with 118 million. BG
 with 568 million, is only a reference, because it would take too long on a CPU. Rejected:
 Jina v2, whose licence excludes commercial use.
 
+**Why was the time measured again?**
+The first attempt left no saved results. The laptop was suspended several times, its memory
+was almost full, and mMiniLM took almost as long as GTE, which is much larger. The limit of 2 seconds did not change. The second time,
+texts are filled up to a few fixed lengths, and some questions run before measuring. This
+was decided before knowing whether any model improves the results.
+
 **When does the reranker stay?** Written before any result.
 1. It is compared with the fusion alone: the cited paragraph in the first 5, over the 238
    cases in both languages.
