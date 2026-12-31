@@ -227,6 +227,33 @@ the CPU alone. Rejected: only the GPU, which GitHub and most readers do not have
 changing to the CPU in silence when the GPU is missing, which would publish CPU times as
 GPU times.
 
+**How many chunks does the reranker read, and how many does it hand over?**
+It reads 50 and hands over 5. The cited paragraph is in the first 20 of the fusion in 50%
+of the cases, and in the first 50 in 67%, which is the most that any reranker could reach.
+Rejected: 20, with a lower maximum; 100, with 78% but twice the time.
+
+**Which models are compared?**
+GTE multilingual, with 306 million parameters, and mMiniLM, with 118 million. BGE v2 m3,
+with 568 million, is only a reference, because it would take too long on a CPU. Rejected:
+Jina v2, whose licence excludes commercial use.
+
+**When does the reranker stay?** Written before any result.
+1. It is compared with the fusion alone: the cited paragraph in the first 5, over the 238
+   cases in both languages.
+2. The 95% interval of the difference must be entirely above zero.
+3. It takes at most 2 seconds in 95 of every 100 questions. It is only used on the devices,
+   CPU or GPU, where it meets this limit.
+4. If both models pass, mMiniLM stays, unless GTE beats it with an interval that is also
+   entirely above zero.
+
+If none passes, the search stays without a reranker and the result is published. Rejected:
+deciding with nDCG@10, as first planned, because 5 chunks are handed over and not 10. It is
+published next to the decision.
+
+**What happens to a text that does not fit in the model?**
+The model cuts it, and a warning says how many were cut. Rejected: cutting it in silence;
+failing, because one long question would then have no answer.
+
 **Where is the device chosen?**
 In an environment variable, because it belongs to the machine. Rejected: `config.toml`,
 which describes the pipeline and is the same for everyone.
@@ -266,6 +293,9 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Local model over all the chunks, Spanish and English | 140.7 s, 117.2 s | 2026-12-29 | laptop, CPU, 8 threads |
 | Chunks per second, Spanish and English | 7.4, 8.9 | 2026-12-29 | laptop, CPU, 8 threads |
 | Loading the local model | 3.4 s | 2026-12-29 | laptop, CPU |
+| Local model over all the chunks, Spanish and English | 19.6 s, 14.6 s | 2026-12-31 | laptop, Intel Arc 140V |
+| Chunks per second, Spanish and English | 53.1, 71.0 | 2026-12-31 | laptop, Intel Arc 140V |
+| Positions that change when the questions are embedded on the GPU | 0 of 476 | 2026-12-31 | laptop, CPU against GPU |
 | 50 products of matrices of 2048 by 2048, CPU and GPU | 3.80 s, 0.52 s | 2026-12-31 | laptop, Intel Arc 140V |
 | Records stored in Qdrant per language | 1,039 | 2026-12-30 | laptop |
 | Position of the right passage, a loan question in everyday words | 68 | 2026-12-30 | laptop, Spanish |
@@ -300,13 +330,11 @@ judged by hand. `python -m ragdemo.evaluation` calculates them again. No cost fi
 |---|---|
 | No licence chosen | interfaces |
 | Contents of `cross_references`: citations or chunk identifiers | interfaces |
-| Models for the reranker and the local generator | interfaces |
+| Model for the local generator | interfaces |
 | No dated prices in the configuration | interfaces |
 | Only the values of the search are validated, not the rest of the configuration | scaffold |
 | Images are pinned by version tag, not by digest | scaffold |
 | Services have no readiness check | scaffold |
-| `top_k` and the reranker's `top_n` are both 20, so the reranker cannot recover a chunk ranked below 20 | scaffold |
-| Speed of the laptop's Intel Arc 140V GPU against its CPU | scaffold |
 | Recitals were written for the 2024 text and may not match an amended article | ingestion |
 | Whether Cellar returns the same bytes months later, not only seconds later | ingestion |
 | Cellar is requested over http, not https | ingestion |

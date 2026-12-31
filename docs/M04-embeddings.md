@@ -223,7 +223,8 @@ speed or the real bill. That is written as an open item.
   code. Nothing builds the Azure client either.
 - `httpx2` is imported in a test but is not listed in `requirements.in`. It is
   installed and pinned because `openai` needs it.
-- The time was measured once, only on the CPU. The laptop's GPU was not tried.
+- The time was measured once. The GPU of the laptop was tried later: 19.6 s in Spanish
+  and 14.6 s in English, between 7 and 8 times faster, with the same ranking.
 
 ### State handed over
 

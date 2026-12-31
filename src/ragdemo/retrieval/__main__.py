@@ -9,6 +9,7 @@ from ragdemo.config import Config, load_config
 from ragdemo.embedding.configured import configured_embedder
 from ragdemo.models import Chunk
 from ragdemo.ports import Retriever
+from ragdemo.reranking.configured import configured_reranker, reranker_names
 from ragdemo.retrieval.dense import DenseRetriever
 from ragdemo.retrieval.fused import FusedRetriever
 from ragdemo.retrieval.settings import (
@@ -56,14 +57,24 @@ def main() -> None:
         "--language", choices=corpus["languages"], default=corpus["primary_language"]
     )
     parser.add_argument("--by", choices=SEARCHES, default=settings.provider)
-    parser.add_argument("--top", type=int, default=5)
+    parser.add_argument(
+        "--rerank",
+        choices=reranker_names(config),
+        default=config.section("reranker")["provider"],
+    )
+    parser.add_argument("--top", type=int, default=settings.top_n)
     arguments = parser.parse_args()
 
     retriever = build_retriever(config, settings, arguments.by)
+    reranker = configured_reranker(config, arguments.rerank)
     print(f"\n{arguments.question}")
-    hits = retriever.retrieve(arguments.question, arguments.language, arguments.top)
-    for hit in hits:
-        print(f"\n{hit.rank}. {hit.chunk.citation} (score {hit.score:.4f})")
+    found = retriever.retrieve(
+        arguments.question, arguments.language, max(settings.top_k, arguments.top)
+    )
+    before = {hit.chunk.chunk_id: hit.rank for hit in found}
+    for hit in reranker.rerank(arguments.question, found, arguments.top):
+        moved = f"was {before[hit.chunk.chunk_id]}, score {hit.score:.4f}"
+        print(f"\n{hit.rank}. {hit.chunk.citation} ({moved})")
         print(f"   {hit.chunk.text[:200]}")
 
 

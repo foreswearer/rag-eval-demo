@@ -82,7 +82,7 @@ approximate. Three rules complete it:
 Embeddings turn each chunk into a vector, with one of two models behind the same
 interface. The local model is fixed to one exact version and refuses a text that
 is too long, instead of cutting it in silence. It takes 4 min 18 s to process the
-law in both languages on a laptop CPU. The Azure model has only been tested
+law in both languages on a laptop CPU, and 34 s on its Intel GPU. The Azure model has only been tested
 against simulated answers.
 
 The vectors are stored in Qdrant, one collection per language, and a question is
@@ -189,6 +189,10 @@ To compare the searches on the citations of the law, and write every case in
 docker compose exec dev python -m ragdemo.evaluation
 ```
 
+`--rerank` adds a second model that reads the question with each of the first 50 chunks
+and puts them in a new order. It can be `gte`, `minilm` or `bge`. Without it, the order
+does not change. Whether it stays depends on a [rule written before measuring](PROGRESS.md).
+
 Models are downloaded once, into `data/models/`, which is not committed.
 
 In VS Code, "Reopen in Container" opens the same environment.
@@ -230,7 +234,7 @@ the tests inside it.
 | Vector index and search | done |
 | Search by words with BM25 | done |
 | Fusion of both searches | done |
-| Reranking | not started |
+| Reranking | in progress |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |

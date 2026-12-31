@@ -31,7 +31,8 @@ url = "http://qdrant:6333"
 [retrieval]
 # words | vectors | both. The search command uses it unless --by says otherwise
 provider = "both"
-top_k = 20
+# Chunks the search hands over to the reranker
+top_k = 50
 # Chunks each search hands over to the fusion. Must be at least top_k
 fusion_depth = 100
 # Reciprocal rank fusion constant
@@ -42,9 +43,23 @@ k1 = 1.2
 b = 0.75
 
 [reranker]
-# cross_encoder | passthrough
+# passthrough, or one of the models below
 provider = "passthrough"
-top_n = 20
+# Chunks handed over at the end, out of the top_k of the search
+top_n = 5
+
+# Each model is fixed to one commit of its repository
+[reranker.models.gte]
+name = "Alibaba-NLP/gte-multilingual-reranker-base"
+revision = "9ba3cad4568fc0c9299265c963d1eb11df23840d"
+
+[reranker.models.minilm]
+name = "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1"
+revision = "1427fd652930e4ba29e8149678df786c240d8825"
+
+[reranker.models.bge]
+name = "BAAI/bge-reranker-v2-m3"
+revision = "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
 
 [generator]
 # ollama | hosted | azure
