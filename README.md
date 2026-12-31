@@ -148,7 +148,7 @@ first time and is skipped while nothing changes:
 docker compose exec dev python -m ragdemo.indexing
 ```
 
-To search the stored law by meaning, in Spanish or English:
+To search the law by meaning, or by words with `--by words`, in Spanish or English:
 
 ```bash
 docker compose exec dev python -m ragdemo.retrieval \
