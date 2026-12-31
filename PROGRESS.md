@@ -15,6 +15,7 @@ measured. The README describes the project; this file records how it got there.
 | Embeddings | done | 2026-12-29 | `59d8bcd` to `45cb188` | [embeddings](docs/M04-embeddings.md) |
 | Vector index and search | done | 2026-12-30 | `b408a2e` to `5430497` | [vector index](docs/M05-vector-index.md) |
 | Word search | done | 2026-12-31 | `14b1675` to `7a51244` | [word search](docs/M06-word-search.md) |
+| Fusion of both searches | done | 2026-12-31 | `f10d0a2` to `d3a13fe` | [fusion](docs/M07-fusion.md) |
 
 Everything else in the README progress table is not started.
 
@@ -186,6 +187,24 @@ out of date with no error.
 A tie follows the order of the law, and no match gives an empty list. Rejected: an
 order that can vary; filling the list with chunks that score zero.
 
+### Fusion of both searches
+
+**How are the two lists joined?**
+By adding `1 / (60 + position)` from each list. Rejected: adding the scores, which are
+on different scales and would need a conversion that one unusual score can distort.
+
+**How many chunks does each search hand over?**
+100, to keep the best 20. Rejected: 20, which loses a chunk that is decent in both
+lists; all of them, which brings the whole law out of Qdrant for every question. The
+measurements lean towards 20 without proving it.
+
+**What happens when two chunks get the same points?**
+The identifier of the chunk decides. Rejected: deciding nothing, which would let one of
+the searches win every tie; the order of the law, which needs the full list of chunks.
+
+**What if more results are asked for than each search hands over?**
+It is an error. Rejected: returning fewer results with no warning.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -220,10 +239,19 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | One search by words | 1.3 to 2.2 ms | 2026-12-31 | laptop |
 | Position of the right passage by words and by vectors, creditworthiness question | 7, 19 | 2026-12-31 | laptop, Spanish |
 | Position of the right passage by words and by vectors, loan question | 380, 44 | 2026-12-31 | laptop, Spanish |
+| Position of the same passage with the fusion, creditworthiness and loan questions | 5, 86 | 2026-12-31 | laptop, Spanish |
+| The same in English: words, vectors, fusion, creditworthiness question | 1, 2, 1 | 2026-12-31 | laptop, English |
+| The same in English: words, vectors, fusion, loan question | 509, 10, 29 | 2026-12-31 | laptop, English |
+| Cited paragraph in the first 20: words, vectors, fusion, 130 cases | 42.3%, 52.3%, 47.7% | 2026-12-31 | laptop, Spanish |
+| Cited paragraph in the first 20: words, vectors, fusion, 130 cases | 45.4%, 46.9%, 46.2% | 2026-12-31 | laptop, English |
+| Fusion minus vectors in the first 20, 95% interval | -8.8 to +3.2 points | 2026-12-31 | laptop, both languages |
+| Fusion with 100 from each search minus fusion with 20, 95% interval | -7.3 to +0.4 points | 2026-12-31 | laptop, both languages |
+| One search by words, by vectors, with the fusion, median | 0.9, 34.9, 35.1 ms | 2026-12-31 | laptop |
 
 The loan question of 2026-12-31 has a slightly different wording from the one of the
-day before. These positions come from two questions, so they do not measure the quality
-of the search. No quality or cost figure exists yet.
+day before. The positions come from two questions, so they do not measure the quality
+of the search. The percentages are provisional: the script that extracted the cases is
+not in the repository, and nobody has checked them by hand. No cost figure exists yet.
 
 ## Open items
 
@@ -256,6 +284,10 @@ of the search. No quality or cost figure exists yet.
 | Singular and plural are different words in the search by words | word search |
 | k1 and b have the usual values, not adjusted to this law | word search |
 | The BM25 written here has not been compared with another implementation | word search |
+| Whether the fusion improves on the vector search alone | fusion |
+| Whether each search should hand over 20 or 100 chunks | fusion |
+| Both searches count the same in the fusion, and other weights have not been tried | fusion |
+| The script of the 260 cases is not in the repository | fusion |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken

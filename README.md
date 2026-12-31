@@ -97,15 +97,22 @@ weighs less. Rejected: a library, which would hide the part worth explaining.
 The two searches fail in different places. This is the position of the passage that
 answers each question, Annex III, point 5, with both questions asked in Spanish:
 
-| Question | By words | By vectors |
-|---|---|---|
-| Is an AI system to evaluate a person's creditworthiness high risk? | 7 | 19 |
-| Can my bank use AI to decide who gets a loan? | 380 | 44 |
+| Question | By words | By vectors | Fusion |
+|---|---|---|---|
+| Is an AI system to evaluate a person's creditworthiness high risk? | 7 | 19 | 5 |
+| Can my bank use AI to decide who gets a loan? | 380 | 44 | 86 |
 
 The law never uses the word "loan". Two questions do not measure the quality of a
-search, but they show why both are needed. The documents of the
+search, but they show how each one fails. The documents of the
 [vector index](docs/M05-vector-index.md) and the
 [word search](docs/M06-word-search.md) describe these failures.
+
+The fusion joins both lists using only the position of each chunk, because their
+scores are on different scales. **It has not been shown to improve on the vector
+search alone.** In a provisional test with 130 citations of the law, in both languages,
+it found the cited paragraph in the first 20 results in 47% of the cases, against 50%
+for the vectors and 44% for the words. The differences are within the margin of error.
+The [fusion document](docs/M07-fusion.md) has the details.
 
 Evaluation runs at two levels, reported separately:
 
@@ -197,7 +204,8 @@ the tests inside it.
 | Embeddings | done |
 | Vector index and search | done |
 | Search by words with BM25 | done |
-| Fusion of both searches, reranking | not started |
+| Fusion of both searches | done |
+| Reranking | not started |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |
