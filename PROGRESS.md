@@ -16,6 +16,7 @@ measured. The README describes the project; this file records how it got there.
 | Vector index and search | done | 2026-12-30 | `b408a2e` to `5430497` | [vector index](docs/M05-vector-index.md) |
 | Word search | done | 2026-12-31 | `14b1675` to `7a51244` | [word search](docs/M06-word-search.md) |
 | Fusion of both searches | done | 2026-12-31 | `f10d0a2` to `d3a13fe` | [fusion](docs/M07-fusion.md) |
+| Reranking | done | 2026-12-31 | `4c1cc2a` to `0611bab` | [reranking](docs/M08-reranking.md) |
 
 Everything else in the README progress table is not started.
 
@@ -234,7 +235,7 @@ Rejected: 20, with a lower maximum; 100, with 78% but twice the time.
 
 **Which models are compared?**
 GTE multilingual, with 306 million parameters, and mMiniLM, with 118 million. BGE v2 m3,
-with 568 million, is only a reference, because it would take too long on a CPU. Rejected:
+with 568 million, was only a reference and its run was stopped before the end. Rejected:
 Jina v2, whose licence excludes commercial use.
 
 **Why was the time measured again?**
@@ -255,6 +256,11 @@ was decided before knowing whether any model improves the results.
 If none passes, the search stays without a reranker and the result is published. Rejected:
 deciding with nDCG@10, as first planned, because 5 chunks are handed over and not 10. It is
 published next to the decision.
+
+**Does a reranker stay?**
+No. mMiniLM puts the cited paragraph in the first 5 less often, and GTE shows no improvement
+and takes too long. The code stays, switched off. Rejected: keeping GTE for its good result
+in one real question.
 
 **What happens to a text that does not fit in the model?**
 The model cuts it, and a warning says how many were cut. Rejected: cutting it in silence;
@@ -299,6 +305,12 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Local model over all the chunks, Spanish and English | 140.7 s, 117.2 s | 2026-12-29 | laptop, CPU, 8 threads |
 | Chunks per second, Spanish and English | 7.4, 8.9 | 2026-12-29 | laptop, CPU, 8 threads |
 | Loading the local model | 3.4 s | 2026-12-29 | laptop, CPU |
+| Cited paragraph in the first 5: no reranker, mMiniLM, GTE, 238 cases | 31.9%, 23.9%, 29.8% | 2026-12-31 | laptop, both languages |
+| nDCG@10: no reranker, mMiniLM, GTE | 0.233, 0.199, 0.236 | 2026-12-31 | laptop, both languages |
+| mMiniLM minus no reranker, first 5, 95% interval | -14.7 to -1.7 points | 2026-12-31 | laptop, both languages |
+| GTE minus no reranker, first 5, 95% interval | -7.6 to +3.1 points | 2026-12-31 | laptop, both languages |
+| Reranking 50 chunks, 95 of 100 questions: mMiniLM, GTE | 1.26 s, 5.82 s | 2026-12-31 | laptop, Intel Arc 140V |
+| Reranking 50 chunks, 95 of 100 questions: mMiniLM | 5.95 s | 2026-12-31 | laptop, CPU, 48 cases |
 | Local model over all the chunks, Spanish and English | 19.6 s, 14.6 s | 2026-12-31 | laptop, Intel Arc 140V |
 | Chunks per second, Spanish and English | 53.1, 71.0 | 2026-12-31 | laptop, Intel Arc 140V |
 | Positions that change when the questions are embedded on the GPU | 0 of 476 | 2026-12-31 | laptop, CPU against GPU |
@@ -364,6 +376,8 @@ judged by hand. `python -m ragdemo.evaluation` calculates them again. No cost fi
 | Both searches count the same in the fusion, and other weights have not been tried | fusion |
 | Only 15 of the 119 citations have been judged by hand, and by one person | fusion |
 | The 238 cases are a development set, and there is no independent test set | fusion |
+| Whether a reranker helps with questions written by people | reranking |
+| Why mMiniLM makes the results worse | reranking |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken

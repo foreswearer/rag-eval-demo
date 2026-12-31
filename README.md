@@ -117,6 +117,19 @@ they compare options, but do not say how good the system is. In a manual review 
 citations, the cited paragraph was a good answer in 8, partly in 5 and not in 2.
 The [fusion document](docs/M07-fusion.md) has the details.
 
+**There is no reranker, because the two that were measured did not earn their place.** The
+rule to decide was committed before measuring: clearly better in the first 5 results, and
+under 2 seconds in 95 of every 100 questions.
+
+| | Cited paragraph in the first 5 | Difference, 95% interval | 95 of 100 questions, GPU |
+|---|---|---|---|
+| Without reranker | 31.9% | | |
+| mMiniLM | 23.9% | -14.7 to -1.7 points | 1.26 s |
+| GTE multilingual | 29.8% | -7.6 to +3.1 points | 5.82 s |
+
+These cases are sentences of the law, not questions written by people, so the result may
+change with those. The [reranking document](docs/M08-reranking.md) explains it.
+
 Evaluation runs at two levels, reported separately:
 
 - **Level A, structural.** Explicit cross-references in the text yield
@@ -191,7 +204,7 @@ docker compose exec dev python -m ragdemo.evaluation
 
 `--rerank` adds a second model that reads the question with each of the first 50 chunks
 and puts them in a new order. It can be `gte`, `minilm` or `bge`. Without it, the order
-does not change. Whether it stays depends on a [rule written before measuring](PROGRESS.md).
+does not change, and that is the default.
 
 Models are downloaded once, into `data/models/`, which is not committed.
 
@@ -234,7 +247,7 @@ the tests inside it.
 | Vector index and search | done |
 | Search by words with BM25 | done |
 | Fusion of both searches | done |
-| Reranking | in progress |
+| Reranking | done, measured and left out |
 | Generation across three backends, API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |
