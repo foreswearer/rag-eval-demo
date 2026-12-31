@@ -112,6 +112,8 @@ scores are on different scales. **It has not been shown to improve on the vector
 search alone.** In a provisional test with 130 citations of the law, in both languages,
 it found the cited paragraph in the first 20 results in 47% of the cases, against 50%
 for the vectors and 44% for the words. The differences are within the margin of error.
+These cases helped to choose values of the configuration, so they are a development set:
+they compare options, but do not say how good the system is.
 The [fusion document](docs/M07-fusion.md) has the details.
 
 Evaluation runs at two levels, reported separately:
@@ -171,11 +173,19 @@ docker compose exec dev python -m ragdemo.indexing
 ```
 
 To search the law in Spanish or English. It joins the search by meaning and the
-search by words. `--by vectors` or `--by words` uses only one of them:
+search by words. `--by vectors` or `--by words` uses only one of them, and `provider`
+in `config.toml` sets which one is used without `--by`:
 
 ```bash
 docker compose exec dev python -m ragdemo.retrieval \
   "Can a bank use AI to decide who gets a loan?" --language en
+```
+
+To compare the searches on the citations of the law, and write every case in
+`results/citations.json`:
+
+```bash
+docker compose exec dev python -m ragdemo.evaluation
 ```
 
 Models are downloaded once, into `data/models/`, which is not committed.

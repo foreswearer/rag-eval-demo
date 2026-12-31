@@ -1,0 +1,4442 @@
+{
+ "config_hash": "acf23ec14f5122d5",
+ "corpus": {
+  "articles_celex": "02024R1689-20260727",
+  "recitals_celex": "32024R1689",
+  "primary_language": "es",
+  "languages": [
+   "es",
+   "en"
+  ]
+ },
+ "embedder": {
+  "provider": "local",
+  "local_model": "intfloat/multilingual-e5-base",
+  "local_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "local_dimension": 768,
+  "azure_model": "text-embedding-3-large",
+  "azure_dimension": 3072
+ },
+ "cases": [
+  {
+   "source": "02024R1689-20260727/anx_I/sct_B/pnt_20",
+   "target": [
+    "2",
+    "1"
+   ],
+   "language": "es",
+   "question": "1), en la medida en que afecte al diseño, la producción y la introducción en el mercado de aeronaves a que se refiere el, por lo que respecta a las aeronaves no tripuladas y sus motores, hélices, componentes y equipos para controlarlas a distancia",
+   "ranks": {
+    "words": 450,
+    "vectors": 2,
+    "both 20": 5,
+    "both 50": 12,
+    "both 100": 24,
+    "both all": 31
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_II",
+   "target": [
+    "5",
+    "1"
+   ],
+   "language": "es",
+   "question": "Delitos a que se refiere el, párrafo primero, inciso iii):",
+   "ranks": {
+    "words": 12,
+    "vectors": 101,
+    "both 20": 22,
+    "both 50": 23,
+    "both 100": 41,
+    "both all": 16
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_IV/pnt_2/pnt_e",
+   "target": [
+    "13",
+    "3"
+   ],
+   "language": "es",
+   "question": "una evaluación de las medidas de supervisión humana necesarias de conformidad con el, incluida una evaluación de las medidas técnicas necesarias para facilitar la interpretación de los resultados de salida de los sistemas de IA por parte de los responsables del despliegue, con arreglo al, ;",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_IV/pnt_9",
+   "target": [
+    "72",
+    "3"
+   ],
+   "language": "es",
+   "question": "Una descripción detallada del sistema establecido para evaluar el funcionamiento del sistema de IA en la fase posterior a la comercialización, de conformidad con el, incluido el plan de vigilancia poscomercialización a que se refiere el, .",
+   "ranks": {
+    "words": 1,
+    "vectors": 3,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VII/pnt_4.7",
+   "target": [
+    "43",
+    "4"
+   ],
+   "language": "es",
+   "question": "El organismo notificado evaluará los cambios previstos y decidirá si estos requieren una nueva evaluación de la conformidad con arreglo al, o si pueden ser objeto de un suplemento al certificado de la Unión de evaluación de la documentación técnica.",
+   "ranks": {
+    "words": 6,
+    "vectors": 66,
+    "both 20": 15,
+    "both 50": 27,
+    "both 100": 21,
+    "both all": 21
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_A",
+   "target": [
+    "49",
+    "1"
+   ],
+   "language": "es",
+   "question": "Con respecto a los sistemas de IA de alto riesgo que vayan a inscribirse en el registro de conformidad con el, se facilitará y se actualizará debidamente la información siguiente:",
+   "ranks": {
+    "words": 33,
+    "vectors": 10,
+    "both 20": 16,
+    "both 50": 12,
+    "both 100": 12,
+    "both all": 12
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_B",
+   "target": [
+    "49",
+    "2"
+   ],
+   "language": "es",
+   "question": "Con respecto a los sistemas de IA que vayan a inscribirse en el registro de conformidad con el, se facilitará y se actualizará debidamente la información siguiente:",
+   "ranks": {
+    "words": 46,
+    "vectors": 7,
+    "both 20": 12,
+    "both 50": 14,
+    "both 100": 14,
+    "both all": 14
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_B",
+   "target": [
+    "6",
+    "3"
+   ],
+   "language": "es",
+   "question": "La condición o condiciones previstas en el, con arreglo a las cuales se considera que el sistema de IA no es de alto riesgo.",
+   "ranks": {
+    "words": 35,
+    "vectors": 3,
+    "both 20": 7,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_C",
+   "target": [
+    "26",
+    "8"
+   ],
+   "language": "es",
+   "question": "Un resumen de la evaluación de impacto relativa a la protección de datos realizada de conformidad con el del Reglamento (UE) 2016/679 o el de la Directiva (UE) 2016/680, tal como se especifica en el, del presente Reglamento, cuando proceda.",
+   "ranks": {
+    "words": 340,
+    "vectors": 874,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 546
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_C",
+   "target": [
+    "49",
+    "3"
+   ],
+   "language": "es",
+   "question": "Con respecto a los sistemas de IA de alto riesgo que vayan a inscribirse en el registro de conformidad con el, se facilitará y se actualizará debidamente la información siguiente:",
+   "ranks": {
+    "words": 25,
+    "vectors": 6,
+    "both 20": 9,
+    "both 50": 8,
+    "both 100": 8,
+    "both all": 8
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_XII",
+   "target": [
+    "53",
+    "1"
+   ],
+   "language": "es",
+   "question": "La información a que se refiere el, incluirá como mínimo la siguiente información:",
+   "ranks": {
+    "words": 29,
+    "vectors": 43,
+    "both 20": null,
+    "both 50": 26,
+    "both 100": 26,
+    "both all": 26
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_XIII",
+   "target": [
+    "51",
+    "1"
+   ],
+   "language": "es",
+   "question": "Con el fin de determinar si un modelo de IA de uso general tiene unas capacidades o unos efectos equivalentes a los contemplados en el, la Comisión tendrá en cuenta los siguientes criterios:",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_10/par_1",
+   "target": [
+    "4a",
+    "1"
+   ],
+   "language": "es",
+   "question": "Los sistemas de IA de alto riesgo que utilizan técnicas que implican el entrenamiento de modelos de IA con datos se desarrollarán a partir de conjuntos de datos de entrenamiento, validación y prueba que cumplan los criterios de calidad a que se refieren los del presente artículo y el, siempre que se utilicen dichos conjuntos de datos.",
+   "ranks": {
+    "words": 30,
+    "vectors": 661,
+    "both 20": null,
+    "both 50": 48,
+    "both 100": 63,
+    "both all": 87
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_10/par_6",
+   "target": [
+    "4a",
+    "1"
+   ],
+   "language": "es",
+   "question": "Para el desarrollo de sistemas de IA de alto riesgo que no emplean técnicas que implican el entrenamiento de modelos de IA, los del presente artículo y el, se aplicarán únicamente a los conjuntos de datos de prueba.",
+   "ranks": {
+    "words": 96,
+    "vectors": 578,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 151,
+    "both all": 205
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_101/par_1",
+   "target": [
+    "93",
+    "3"
+   ],
+   "language": "es",
+   "question": "La Comisión también tendrá en cuenta los compromisos contraídos de conformidad con el, y en los códigos de buenas prácticas pertinentes previstos en el .",
+   "ranks": {
+    "words": 70,
+    "vectors": 123,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 111,
+    "both all": 72
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_101/par_6",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
+   "ranks": {
+    "words": 198,
+    "vectors": 10,
+    "both 20": 18,
+    "both 50": 27,
+    "both 100": 46,
+    "both all": 34
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_111/par_4",
+   "target": [
+    "50",
+    "2"
+   ],
+   "language": "es",
+   "question": "Los proveedores de sistemas de IA, incluidos los sistemas de IA de uso general, que generen contenido sintético de audio, imagen, vídeo o texto y se hayan introducido en el mercado antes del 2 de agosto de 2026 adoptarán las medidas necesarias para cumplir lo dispuesto en el, a más tardar el 2 de diciembre de 2026.",
+   "ranks": {
+    "words": 4,
+    "vectors": 2,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_112/par_4",
+   "target": [
+    "99",
+    "1"
+   ],
+   "language": "es",
+   "question": "b) el estado de las sanciones, en particular, de las multas administrativas a que se refiere el, aplicadas por los Estados miembros a las infracciones de las disposiciones del presente Reglamento;",
+   "ranks": {
+    "words": 3,
+    "vectors": 8,
+    "both 20": 6,
+    "both 50": 6,
+    "both 100": 6,
+    "both all": 6
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_113",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "es",
+   "question": "i) 2 de diciembre de 2027 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y el, y ii) 2 de agosto de 2028 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y al ;",
+   "ranks": {
+    "words": 118,
+    "vectors": 4,
+    "both 20": 8,
+    "both 50": 17,
+    "both 100": 33,
+    "both all": 19
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_113",
+   "target": [
+    "6",
+    "2"
+   ],
+   "language": "es",
+   "question": "i) 2 de diciembre de 2027 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y el, y ii) 2 de agosto de 2028 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y al ;",
+   "ranks": {
+    "words": 292,
+    "vectors": 15,
+    "both 20": 25,
+    "both 50": 31,
+    "both 100": 44,
+    "both all": 52
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_113",
+   "target": [
+    "6",
+    "5"
+   ],
+   "language": "es",
+   "question": "c) el, con excepción de su, será aplicable a partir del:",
+   "ranks": {
+    "words": 529,
+    "vectors": 228,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 388
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_12/par_2",
+   "target": [
+    "26",
+    "5"
+   ],
+   "language": "es",
+   "question": "b) la facilitación de la vigilancia poscomercialización a que se refiere el, y c) la vigilancia del funcionamiento de los sistemas de IA de alto riesgo a que se refiere el, .",
+   "ranks": {
+    "words": 45,
+    "vectors": 71,
+    "both 20": null,
+    "both 50": 70,
+    "both 100": 36,
+    "both all": 44
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_12/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "es",
+   "question": "a) la detección de situaciones que puedan dar lugar a que el sistema de IA de alto riesgo presente un riesgo en el sentido del, o a una modificación sustancial;",
+   "ranks": {
+    "words": 304,
+    "vectors": 206,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 277
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_12/par_3",
+   "target": [
+    "14",
+    "5"
+   ],
+   "language": "es",
+   "question": "d) la identificación de las personas físicas implicadas en la verificación de los resultados que se mencionan en el, .",
+   "ranks": {
+    "words": 1,
+    "vectors": 13,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_13/par_3/pnt_b",
+   "target": [
+    "9",
+    "2"
+   ],
+   "language": "es",
+   "question": "i) su finalidad prevista, ii) el nivel de precisión (incluidos los parámetros para medirla), solidez y ciberseguridad mencionado en el con respecto al cual se haya probado y validado el sistema de IA de alto riesgo y que puede esperarse, así como cualquier circunstancia conocida y previsible que pueda afectar al nivel de precisión, solidez y ciberseguridad esperado, iii) cualquier circunstancia conocida o previsible, asociada a la utilización del sistema de IA de alto riesgo conforme a su finalidad prevista o a un uso indebido razonablemente previsible, que pueda dar lugar a riesgos para la salud y la seguridad o los derechos fundamentales a que se refiere el, iv) en su caso, las capacidades y características técnicas del sistema de IA de alto riesgo para proporcionar información pertinente para explicar sus resultados de salida, v) cuando proceda, su funcionamiento con respecto a determinadas personas o determinados colectivos de personas en relación con los que esté previsto utilizar el sistema, vi) cuando proceda, especificaciones relativas a los datos de entrada, o cualquier otra información pertinente en relación con los conjuntos de datos de entrenamiento, validación y prueba usados, teniendo en cuenta la finalidad prevista del sistema de IA de alto riesgo, vii) en su caso, información que permita a los responsables del despliegue interpretar los resultados de salida del sistema de IA de alto riesgo y utilizarla adecuadamente;",
+   "ranks": {
+    "words": 3,
+    "vectors": 59,
+    "both 20": 9,
+    "both 50": 24,
+    "both 100": 13,
+    "both all": 13
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_16",
+   "target": [
+    "49",
+    "1"
+   ],
+   "language": "es",
+   "question": "i) cumplirán las obligaciones de registro a que se refiere el, ;",
+   "ranks": {
+    "words": 17,
+    "vectors": 80,
+    "both 20": 33,
+    "both 50": 37,
+    "both 100": 20,
+    "both all": 20
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_19/par_1",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "es",
+   "question": "Los proveedores de sistemas de IA de alto riesgo conservarán los archivos de registro a que se refiere el, que los sistemas de IA de alto riesgo generen automáticamente en la medida en que dichos archivos estén bajo su control.",
+   "ranks": {
+    "words": 6,
+    "vectors": 2,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_2/par_13",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "es",
+   "question": "En el caso de los sistemas de IA de alto riesgo a que se refiere el, la aplicación de los requisitos u obligaciones específicos establecidos en los podrá limitarse cuando y en la medida en que:",
+   "ranks": {
+    "words": 246,
+    "vectors": 13,
+    "both 20": 24,
+    "both 50": 28,
+    "both 100": 43,
+    "both all": 37
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_2/par_2",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "es",
+   "question": "A los sistemas de IA clasificados como sistemas de IA de alto riesgo de conformidad con el, y relativos a productos regulados por los actos legislativos de armonización de la Unión enumerados en el, únicamente se les aplicarán el, el y los .",
+   "ranks": {
+    "words": 11,
+    "vectors": 2,
+    "both 20": 6,
+    "both 50": 6,
+    "both 100": 6,
+    "both all": 6
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_20/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando un sistema de IA de alto riesgo presente un riesgo en el sentido del, y el proveedor tenga conocimiento de dicho riesgo, este investigará inmediatamente las causas, en colaboración con el responsable del despliegue que lo haya notificado, en su caso, e informará a las autoridades de vigilancia del mercado competentes respecto al sistema de IA de alto riesgo de que se trate y, cuando proceda, al organismo notificado que haya expedido un certificado para dicho sistema de conformidad con lo dispuesto en el, en particular sobre la naturaleza del incumplimiento y sobre cualquier medida correctora adoptada.",
+   "ranks": {
+    "words": 592,
+    "vectors": 340,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 478
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_21/par_2",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "es",
+   "question": "Previa solicitud motivada de una autoridad competente, los proveedores darán también a dicha autoridad, cuando proceda, acceso a los archivos de registro generados automáticamente del sistema de IA de alto riesgo a que se refiere el, en la medida en que dichos archivos estén bajo su control.",
+   "ranks": {
+    "words": 16,
+    "vectors": 73,
+    "both 20": 25,
+    "both 50": 30,
+    "both 100": 20,
+    "both all": 20
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_22/par_3/pnt_b",
+   "target": [
+    "74",
+    "10"
+   ],
+   "language": "es",
+   "question": "conservar a disposición de las autoridades competentes y de las autoridades u organismos nacionales a que se refiere el, durante un período de diez años a contar desde la introducción en el mercado o la puesta en servicio del sistema de IA de alto riesgo, los datos de contacto del proveedor que haya nombrado al representante autorizado, una copia de la declaración UE de conformidad a que se refiere el, la documentación técnica y, en su caso, el certificado expedido por el organismo notificado;",
+   "ranks": {
+    "words": 70,
+    "vectors": 338,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 110,
+    "both all": 136
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_22/par_3/pnt_c",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "es",
+   "question": "proporcionar a una autoridad competente, previa solicitud motivada, toda la información y la documentación, incluida la mencionada en el presente párrafo, que sean necesarias para demostrar la conformidad de un sistema de IA de alto riesgo con los requisitos establecidos en la, incluido el acceso a los archivos de registro a que se refiere el, generados automáticamente por ese sistema, en la medida en que dichos archivos estén bajo el control del proveedor;",
+   "ranks": {
+    "words": 51,
+    "vectors": 233,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 87,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_22/par_3/pnt_e",
+   "target": [
+    "49",
+    "1"
+   ],
+   "language": "es",
+   "question": "cuando proceda, cumplir las obligaciones de registro a que se refiere el, o si el registro lo lleva a cabo el propio proveedor, garantizar que la información a que se refiere el, es correcta.",
+   "ranks": {
+    "words": 16,
+    "vectors": 12,
+    "both 20": 5,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_23/par_1",
+   "target": [
+    "22",
+    "1"
+   ],
+   "language": "es",
+   "question": "d) el proveedor haya designado a un representante autorizado de conformidad con el, .",
+   "ranks": {
+    "words": 30,
+    "vectors": 9,
+    "both 20": 16,
+    "both 50": 17,
+    "both 100": 17,
+    "both all": 17
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_23/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "es",
+   "question": "Si el sistema de IA de alto riesgo presenta un riesgo en el sentido del, el importador informará de ello al proveedor del sistema, a los representantes autorizados y a las autoridades de vigilancia del mercado.",
+   "ranks": {
+    "words": 486,
+    "vectors": 150,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 259
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_24/par_1",
+   "target": [
+    "23",
+    "3"
+   ],
+   "language": "es",
+   "question": "Antes de comercializar un sistema de IA de alto riesgo, los distribuidores verificarán que este lleve el marcado CE exigido, que vaya acompañado de una copia de la declaración UE de conformidad a que se refiere el y de las instrucciones de uso, y que el proveedor y el importador de dicho sistema, según corresponda, hayan cumplido sus obligaciones establecidas en el, y el, respectivamente.",
+   "ranks": {
+    "words": 417,
+    "vectors": 31,
+    "both 20": null,
+    "both 50": 47,
+    "both 100": 71,
+    "both all": 90
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_24/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "es",
+   "question": "Además, si el sistema de IA de alto riesgo presenta un riesgo en el sentido del, el distribuidor informará de ello al proveedor o importador del sistema, según corresponda.",
+   "ranks": {
+    "words": 398,
+    "vectors": 105,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 203
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_24/par_4",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando un sistema de IA de alto riesgo presente un riesgo en el sentido del, su distribuidor informará inmediatamente de ello al proveedor o al importador del sistema y a las autoridades competentes respecto al sistema de IA de alto riesgo de que se trate y dará detalles, en particular, sobre la no conformidad y las medidas correctoras adoptadas.",
+   "ranks": {
+    "words": 618,
+    "vectors": 162,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 281
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_26/par_5",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando los responsables del despliegue tengan motivos para considerar que utilizar el sistema de IA de alto riesgo conforme a sus instrucciones puede dar lugar a que ese sistema de AI presente un riesgo en el sentido del, informarán, sin demora indebida, al proveedor o distribuidor y a la autoridad de vigilancia del mercado pertinente y suspenderán el uso de ese sistema.",
+   "ranks": {
+    "words": 695,
+    "vectors": 324,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 483
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_27/par_1",
+   "target": [
+    "6",
+    "2"
+   ],
+   "language": "es",
+   "question": "Antes de desplegar uno de los sistemas de IA de alto riesgo a que se refiere el, con excepción de los sistemas de IA de alto riesgo destinados a ser utilizados en el ámbito enumerado en el, los responsables del despliegue que sean organismos de Derecho público, o entidades privadas que prestan servicios públicos, y los responsable del despliegue de sistemas de IA de alto riesgo a que se refiere el, llevarán a cabo una evaluación del impacto que la utilización de dichos sistemas puede tener en los derechos fundamentales.",
+   "ranks": {
+    "words": 135,
+    "vectors": 120,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 117
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_27/par_3",
+   "target": [
+    "46",
+    "1"
+   ],
+   "language": "es",
+   "question": "En el caso contemplado en el, los responsables del despliegue podrán quedar exentos de esta obligación de notificación.",
+   "ranks": {
+    "words": 469,
+    "vectors": 153,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 239
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_29/par_4",
+   "target": [
+    "28",
+    "8"
+   ],
+   "language": "es",
+   "question": "Los organismos notificados que sean designados en virtud de cualquiera de los actos legislativos de armonización de la Unión enumerados en el, y se sometan a un procedimiento de evaluación unificado a que se refiere el, presentarán la solicitud única de evaluación a la autoridad notificante designada en virtud de dichos actos legislativos de armonización de la Unión.",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_30/par_3",
+   "target": [
+    "29",
+    "2"
+   ],
+   "language": "es",
+   "question": "Si la notificación no está basada en el certificado de acreditación a que se refiere el, la autoridad notificante facilitará a la Comisión y a los demás Estados miembros las pruebas documentales que demuestren la competencia del organismo de evaluación de la conformidad y las disposiciones existentes destinadas a garantizar que se supervisará periódicamente al organismo y que este continuará satisfaciendo los requisitos establecidos en el .",
+   "ranks": {
+    "words": 4,
+    "vectors": 3,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_30/par_4",
+   "target": [
+    "29",
+    "2"
+   ],
+   "language": "es",
+   "question": "El organismo de evaluación de la conformidad de que se trate únicamente podrá realizar las actividades de un organismo notificado si la Comisión o los demás Estados miembros no formulan ninguna objeción en el plazo de dos semanas tras la notificación de una autoridad notificante cuando esta incluya el certificado de acreditación a que se refiere el, o de dos meses tras la notificación de la autoridad notificante cuando esta incluya las pruebas documentales a que se refiere el, .",
+   "ranks": {
+    "words": 12,
+    "vectors": 15,
+    "both 20": 7,
+    "both 50": 10,
+    "both 100": 10,
+    "both all": 10
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_30/par_4",
+   "target": [
+    "29",
+    "3"
+   ],
+   "language": "es",
+   "question": "El organismo de evaluación de la conformidad de que se trate únicamente podrá realizar las actividades de un organismo notificado si la Comisión o los demás Estados miembros no formulan ninguna objeción en el plazo de dos semanas tras la notificación de una autoridad notificante cuando esta incluya el certificado de acreditación a que se refiere el, o de dos meses tras la notificación de la autoridad notificante cuando esta incluya las pruebas documentales a que se refiere el, .",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_36/par_1",
+   "target": [
+    "30",
+    "2"
+   ],
+   "language": "es",
+   "question": "La autoridad notificante notificará a la Comisión y a los demás Estados miembros cualquier cambio pertinente en la notificación de un organismo notificado a través del sistema de notificación electrónica a que se refiere el, .",
+   "ranks": {
+    "words": 6,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_37/par_4",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dicho acto de ejecución se adoptará con arreglo al procedimiento de examen contemplado en el, .",
+   "ranks": {
+    "words": 92,
+    "vectors": 10,
+    "both 20": 17,
+    "both 50": 21,
+    "both 100": 11,
+    "both all": 11
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_4/par_2",
+   "target": [
+    "62",
+    "3"
+   ],
+   "language": "es",
+   "question": "A tal fin, la Comisión publicará ejemplos prácticos de cómo cumplir dicha obligación en la plataforma única de información a que se refiere el, .",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_41/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Los actos de ejecución a que se refiere el párrafo primero del presente apartado se adoptarán de conformidad con el procedimiento de examen contemplado en el, .",
+   "ranks": {
+    "words": 118,
+    "vectors": 6,
+    "both 20": 9,
+    "both 50": 18,
+    "both 100": 38,
+    "both all": 23
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_42/par_1",
+   "target": [
+    "10",
+    "4"
+   ],
+   "language": "es",
+   "question": "Se presumirá que los sistemas de IA de alto riesgo que hayan sido entrenados y probados con datos que reflejan el entorno geográfico, conductual, contextual o funcional específico en el que esté previsto su uso cumplen los requisitos pertinentes establecidos en el, .",
+   "ranks": {
+    "words": 2,
+    "vectors": 5,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_42/par_3",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando un sistema de IA de alto riesgo entre en el ámbito de aplicación del Reglamento (UE) 2024/2847 y se cumplan las condiciones establecidas en el, de dicho Reglamento, se considerará que dicho sistema cumple los requisitos de ciberseguridad establecidos en el del presente Reglamento.",
+   "ranks": {
+    "words": 708,
+    "vectors": 663,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 749
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_43/par_1",
+   "target": [
+    "74",
+    "8"
+   ],
+   "language": "es",
+   "question": "No obstante, cuando se prevea la puesta en servicio del sistema de IA de alto riesgo por parte de las autoridades garantes del cumplimiento del Derecho, las autoridades de inmigración o las autoridades de asilo, o por las instituciones, órganos u organismos de la Unión, la autoridad de vigilancia del mercado mencionada en el, según proceda, actuará como organismo notificado.",
+   "ranks": {
+    "words": 63,
+    "vectors": 4,
+    "both 20": 10,
+    "both 50": 24,
+    "both 100": 14,
+    "both all": 14
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_43/par_1",
+   "target": [
+    "74",
+    "9"
+   ],
+   "language": "es",
+   "question": "No obstante, cuando se prevea la puesta en servicio del sistema de IA de alto riesgo por parte de las autoridades garantes del cumplimiento del Derecho, las autoridades de inmigración o las autoridades de asilo, o por las instituciones, órganos u organismos de la Unión, la autoridad de vigilancia del mercado mencionada en el, según proceda, actuará como organismo notificado.",
+   "ranks": {
+    "words": 17,
+    "vectors": 20,
+    "both 20": 4,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_43/par_3/prt_3",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "es",
+   "question": "La clasificación de un producto como sistema de IA de alto riesgo de conformidad con el, no afecta a las opciones relativas al procedimiento de evaluación de la conformidad de que disponen los fabricantes de productos regulados por los actos legislativos de armonización de la Unión enumerados en el, incluida, en su caso, la opción de basarse en normas armonizadas.",
+   "ranks": {
+    "words": 2,
+    "vectors": 5,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_49/par_2",
+   "target": [
+    "6",
+    "3"
+   ],
+   "language": "es",
+   "question": "Antes de introducir en el mercado o poner en servicio un sistema de IA sobre el que el proveedor haya llegado a la conclusión de que no es de alto riesgo de conformidad con el, dicho proveedor o, en su caso, el representante autorizado, registrarán ese sistema y a ellos mismos en la base de datos de la UE a que se refiere el .",
+   "ranks": {
+    "words": 218,
+    "vectors": 398,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 291
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_49/par_4",
+   "target": [
+    "74",
+    "8"
+   ],
+   "language": "es",
+   "question": "Únicamente la Comisión y las autoridades nacionales a que se refiere el, tendrán acceso a las secciones restringidas respectivas de la base de datos de la UE enumeradas en el párrafo primero del presente apartado.",
+   "ranks": {
+    "words": 168,
+    "vectors": 324,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 241
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_4a/par_1",
+   "target": [
+    "10",
+    "2"
+   ],
+   "language": "es",
+   "question": "En la medida en que sea estrictamente necesario para garantizar la detección y corrección de los sesgos asociados a los sistemas de IA de alto riesgo de conformidad con lo dispuesto en el, del presente Reglamento, los proveedores de dichos sistemas podrán tratar excepcionalmente las categorías especiales de datos personales siempre que ofrezcan las garantías adecuadas en relación con los derechos y las libertades fundamentales de las personas físicas.",
+   "ranks": {
+    "words": 10,
+    "vectors": 34,
+    "both 20": 18,
+    "both 50": 14,
+    "both 100": 14,
+    "both all": 14
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_50/par_7",
+   "target": [
+    "56",
+    "6"
+   ],
+   "language": "es",
+   "question": "La Comisión, teniendo en cuenta en la mayor medida posible el dictamen del Consejo de IA, evaluará si la observancia de dichos códigos de buenas prácticas es adecuada para garantizar el cumplimiento de las obligaciones previstas en los del presente artículo, de conformidad con el procedimiento establecido en el, .",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_50/par_7",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Si considera que el código de buenas prácticas es inadecuado, la Comisión podrá adoptar un acto de ejecución que especifique normas comunes para el cumplimiento de dichas obligaciones de conformidad con el procedimiento de examen establecido en el, .",
+   "ranks": {
+    "words": 625,
+    "vectors": 36,
+    "both 20": null,
+    "both 50": 58,
+    "both 100": 67,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_52/par_1",
+   "target": [
+    "51",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando un modelo de IA de uso general cumpla la condición a que se refiere el, el proveedor pertinente lo notificará a la Comisión sin demora y, en cualquier caso, antes de transcurridas dos semanas desde que se cumpla dicho requisito o desde que se sepa que va a cumplirse.",
+   "ranks": {
+    "words": 117,
+    "vectors": 239,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 167
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_52/par_2",
+   "target": [
+    "51",
+    "1"
+   ],
+   "language": "es",
+   "question": "El proveedor de un modelo de IA de uso general que cumpla la condición a que se refiere el, podrá presentar, junto con su notificación, argumentos suficientemente fundamentados que demuestren que, excepcionalmente, aunque el modelo de IA de uso general cumple dicho requisito, no presenta riesgos sistémicos, debido a sus características específicas, y no debe clasificarse, por tanto, como modelo de IA de uso general con riesgo sistémico.",
+   "ranks": {
+    "words": 23,
+    "vectors": 7,
+    "both 20": 15,
+    "both 50": 11,
+    "both 100": 11,
+    "both all": 11
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_52/par_4",
+   "target": [
+    "90",
+    "1"
+   ],
+   "language": "es",
+   "question": "La Comisión podrá determinar que un modelo de IA de uso general presenta riesgos sistémicos, de oficio o a raíz de una alerta cualificada del grupo de expertos científicos con arreglo al, a partir de los criterios establecidos en el .",
+   "ranks": {
+    "words": 6,
+    "vectors": 1,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_53/par_6",
+   "target": [
+    "97",
+    "2"
+   ],
+   "language": "es",
+   "question": "La Comisión estará facultada para adoptar actos delegados con arreglo al, para modificar los en función de los avances tecnológicos.",
+   "ranks": {
+    "words": 20,
+    "vectors": 25,
+    "both 20": 28,
+    "both 50": 18,
+    "both 100": 18,
+    "both all": 18
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_56/par_2",
+   "target": [
+    "53",
+    "1"
+   ],
+   "language": "es",
+   "question": "a) los medios para garantizar que la información a que se refiere el, se mantenga actualizada con respecto a la evolución del mercado y los avances tecnológicos;",
+   "ranks": {
+    "words": 36,
+    "vectors": 7,
+    "both 20": 14,
+    "both 50": 7,
+    "both 100": 7,
+    "both all": 7
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_56/par_9",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
+   "ranks": {
+    "words": 198,
+    "vectors": 11,
+    "both 20": 18,
+    "both 50": 27,
+    "both 100": 46,
+    "both all": 35
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_57/par_17",
+   "target": [
+    "62",
+    "1"
+   ],
+   "language": "es",
+   "question": "La Comisión desarrollará una interfaz única y específica que contenga toda la información pertinente relacionada con los espacios controlados de pruebas para la IA para que las partes interesadas puedan interactuar con los espacios controlados de pruebas para la IA y plantear consultas a las autoridades competentes, así como pedir orientaciones no vinculantes sobre la conformidad de productos, servicios y modelos de negocio innovadores que incorporen tecnologías de IA, de conformidad con el, .",
+   "ranks": {
+    "words": 10,
+    "vectors": 1,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_57/par_3a",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "La Oficina de IA podrá establecer un espacio controlado de pruebas para la IA a escala de la Unión para los sistemas de IA contemplados en el, .",
+   "ranks": {
+    "words": 189,
+    "vectors": 41,
+    "both 20": null,
+    "both 50": 62,
+    "both 100": 76,
+    "both all": 75
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_58/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
+   "ranks": {
+    "words": 198,
+    "vectors": 10,
+    "both 20": 18,
+    "both 50": 27,
+    "both 100": 46,
+    "both all": 34
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_6/par_4",
+   "target": [
+    "49",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dicho proveedor estará sujeto a la obligación de registro establecida en el, .",
+   "ranks": {
+    "words": 7,
+    "vectors": 2,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_6/par_8",
+   "target": [
+    "7",
+    "1"
+   ],
+   "language": "es",
+   "question": "Ninguna modificación de las condiciones establecidas en el, párrafo segundo, adoptada de conformidad con los del presente artículo, reducirá el nivel global de protección de la salud, la seguridad y los derechos fundamentales previsto en el presente Reglamento, y cualquier modificación garantizará la coherencia con los actos delegados adoptados con arreglo al, y tendrá en cuenta la evolución tecnológica y del mercado.",
+   "ranks": {
+    "words": 6,
+    "vectors": 35,
+    "both 20": 12,
+    "both 50": 10,
+    "both 100": 10,
+    "both all": 10
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
+   "ranks": {
+    "words": 198,
+    "vectors": 11,
+    "both 20": 18,
+    "both 50": 27,
+    "both 100": 46,
+    "both all": 34
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "49",
+    "4"
+   ],
+   "language": "es",
+   "question": "el proveedor o proveedor potencial de sistemas de IA de alto riesgo a que se refiere el, en los ámbitos de la garantía del cumplimiento del Derecho, la migración, el asilo y la gestión del control fronterizo, ha registrado las pruebas en condiciones reales en la parte no pública de la base de datos de la UE de conformidad con el, con un número de identificación único para toda la Unión y la información indicada en este;",
+   "ranks": {
+    "words": 4,
+    "vectors": 1,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "49",
+    "5"
+   ],
+   "language": "es",
+   "question": "el proveedor o proveedor potencial de sistemas de IA de alto riesgo a que se refiere el, ha registrado las pruebas en condiciones reales de conformidad con el, ;",
+   "ranks": {
+    "words": 240,
+    "vectors": 162,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 207
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "71",
+    "4"
+   ],
+   "language": "es",
+   "question": "el proveedor o proveedor potencial, con excepción de los proveedores o proveedores potenciales de sistemas de IA de alto riesgo mencionados en el, en los ámbitos de la garantía del cumplimiento del Derecho, la migración, el asilo y la gestión del control fronterizo, así como de los sistemas de IA de alto riesgo mencionados en el del ha registrado las pruebas en condiciones reales de conformidad con el, con un número de identificación único para toda la Unión y la información indicada en el ;",
+   "ranks": {
+    "words": 28,
+    "vectors": 313,
+    "both 20": null,
+    "both 50": 40,
+    "both 100": 56,
+    "both all": 74
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_61/par_1",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "es",
+   "question": "e) el número de identificación único para toda la Unión de la prueba en condiciones reales de conformidad con el, y la información de contacto del proveedor o de su representante legal, de quien se puede obtener más información.",
+   "ranks": {
+    "words": 2,
+    "vectors": 2,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_66/pnt_a",
+   "target": [
+    "74",
+    "11"
+   ],
+   "language": "es",
+   "question": "contribuir a la coordinación entre las autoridades nacionales competentes responsables de la aplicación del presente Reglamento y, en cooperación con las autoridades de vigilancia del mercado de que se trate y previo acuerdo de estas, apoyar las actividades conjuntas de las autoridades de vigilancia del mercado a que se refiere el, ;",
+   "ranks": {
+    "words": 3,
+    "vectors": 8,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_68/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dicho acto de ejecución se adoptará de conformidad con el procedimiento de examen a que se refiere el, .",
+   "ranks": {
+    "words": 166,
+    "vectors": 10,
+    "both 20": 17,
+    "both 50": 22,
+    "both 100": 37,
+    "both all": 25
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_68/par_3",
+   "target": [
+    "74",
+    "11"
+   ],
+   "language": "es",
+   "question": "c) apoyar las actividades transfronterizas de vigilancia del mercado a que se refiere el, sin perjuicio de los poderes de las autoridades de vigilancia del mercado;",
+   "ranks": {
+    "words": 19,
+    "vectors": 54,
+    "both 20": 28,
+    "both 50": 37,
+    "both 100": 27,
+    "both all": 27
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_69/par_2",
+   "target": [
+    "68",
+    "1"
+   ],
+   "language": "es",
+   "question": "Se podrá exigir a los Estados miembros que paguen tasas por el asesoramiento y el apoyo prestado por los expertos, por un importe equivalente a los honorarios aplicables a la Comisión de conformidad con el acto de ejecución a que se refiere el, .",
+   "ranks": {
+    "words": 3,
+    "vectors": 5,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_3",
+   "target": [
+    "49",
+    "3"
+   ],
+   "language": "es",
+   "question": "Los datos enumerados en el, serán introducidos en la base de datos de la UE por el responsable del despliegue que sea una autoridad pública, órgano u organismo, o actúe en su nombre, de conformidad con el, .",
+   "ranks": {
+    "words": 10,
+    "vectors": 4,
+    "both 20": 6,
+    "both 50": 6,
+    "both 100": 6,
+    "both all": 6
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_3",
+   "target": [
+    "49",
+    "4"
+   ],
+   "language": "es",
+   "question": "Los datos enumerados en el, serán introducidos en la base de datos de la UE por el responsable del despliegue que sea una autoridad pública, órgano u organismo, o actúe en su nombre, de conformidad con el, .",
+   "ranks": {
+    "words": 63,
+    "vectors": 16,
+    "both 20": 23,
+    "both 50": 26,
+    "both 100": 21,
+    "both all": 21
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_4",
+   "target": [
+    "49",
+    "4"
+   ],
+   "language": "es",
+   "question": "A excepción de la sección a que se refieren el, y el, la información presente en la base de datos de la UE y registrada de conformidad con lo dispuesto en el será accesible y estará a disposición del público de manera sencilla.",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_4",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "es",
+   "question": "A excepción de la sección a que se refieren el, y el, la información presente en la base de datos de la UE y registrada de conformidad con lo dispuesto en el será accesible y estará a disposición del público de manera sencilla.",
+   "ranks": {
+    "words": 37,
+    "vectors": 43,
+    "both 20": null,
+    "both 50": 18,
+    "both 100": 22,
+    "both all": 23
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_73/par_7",
+   "target": [
+    "77",
+    "1"
+   ],
+   "language": "es",
+   "question": "Tras la recepción de una notificación relativa a un incidente grave a que se refiere el, la autoridad de vigilancia del mercado pertinente informará a las autoridades u organismos públicos nacionales a que se refiere el, .",
+   "ranks": {
+    "words": 4,
+    "vectors": 64,
+    "both 20": 11,
+    "both 50": 28,
+    "both 100": 16,
+    "both all": 16
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_74/par_1",
+   "target": [
+    "2",
+    "1"
+   ],
+   "language": "es",
+   "question": "a) se entenderá que toda referencia a un operador económico con arreglo al Reglamento (UE) 2019/1020 incluye a todos los operadores mencionados en el, del presente Reglamento;",
+   "ranks": {
+    "words": 504,
+    "vectors": 4,
+    "both 20": 10,
+    "both 50": 20,
+    "both 100": 33,
+    "both all": 40
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_74/par_5",
+   "target": [
+    "14",
+    "4"
+   ],
+   "language": "es",
+   "question": "Sin perjuicio de los poderes de las autoridades de vigilancia del mercado en virtud del del Reglamento (UE) 2019/1020, a efectos de garantizar la ejecución efectiva del presente Reglamento, las autoridades de vigilancia del mercado podrán ejercer a distancia los poderes a que se refiere el, de dicho Reglamento, según proceda.",
+   "ranks": {
+    "words": 585,
+    "vectors": 536,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 591
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75/par_1",
+   "target": [
+    "74",
+    "6"
+   ],
+   "language": "es",
+   "question": "i) los sistemas de IA relacionados con productos regulados por los actos legislativos de armonización de la Unión enumerados en el, ii) los sistemas de IA a que se refiere el, iii) los sistemas de IA proporcionados por autoridades garantes del cumplimiento del Derecho, autoridades de gestión de fronteras y entidades financieras, en la medida en que dichos sistemas de IA entren en el ámbito de aplicación del, y iv) los sistemas de IA a que se refiere el, en lo que respecta a la administración de justicia;",
+   "ranks": {
+    "words": 42,
+    "vectors": 17,
+    "both 20": 26,
+    "both 50": 24,
+    "both 100": 25,
+    "both all": 25
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75/par_2a",
+   "target": [
+    "70",
+    "2"
+   ],
+   "language": "es",
+   "question": "Cuando una autoridad de vigilancia del mercado tenga motivos fundados y suficientes para sospechar que un proveedor o un responsable del despliegue de un sistema de IA a que se refiere el del presente artículo ha infringido el presente Reglamento, podrá solicitar a la Oficina de IA, a través del punto de contacto único pertinente designado de conformidad con el, que evalúe la cuestión con el fin de adoptar las medidas de supervisión y de garantía del cumplimiento necesarias para garantizar el rápido cumplimiento del presente Reglamento.",
+   "ranks": {
+    "words": 50,
+    "vectors": 124,
+    "both 20": null,
+    "both 50": 76,
+    "both 100": 88,
+    "both all": 71
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Para llevar a cabo las tareas de supervisión y de garantía del cumplimiento establecidas en el, del presente Reglamento, la Oficina de IA tendrá todos los poderes de una autoridad de vigilancia del mercado previstos en la presente sección y en el, y el, del Reglamento (UE) 2019/1020.",
+   "ranks": {
+    "words": 96,
+    "vectors": 55,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 62,
+    "both all": 70
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_2",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando la Oficina de IA tenga motivos razonables para sospechar que un proveedor o un responsable del despliegue de un sistema de IA a que se refiere el, del presente Reglamento, incumple el presente Reglamento, podrá adoptar una decisión de iniciar una investigación sobre dicho incumplimiento de conformidad con el, del Reglamento (UE) 2019/1020.",
+   "ranks": {
+    "words": 57,
+    "vectors": 32,
+    "both 20": null,
+    "both 50": 50,
+    "both 100": 28,
+    "both all": 30
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "74",
+    "12"
+   ],
+   "language": "es",
+   "question": "La Oficina de IA podrá ejercer los poderes enumerados en el, del Reglamento (UE) 2019/1020 y en el, del presente Reglamento mediante simple solicitud o mediante una decisión.",
+   "ranks": {
+    "words": 32,
+    "vectors": 16,
+    "both 20": 21,
+    "both 50": 15,
+    "both 100": 15,
+    "both all": 15
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "74",
+    "13"
+   ],
+   "language": "es",
+   "question": "La Oficina de IA podrá ejercer los poderes enumerados en el, del Reglamento (UE) 2019/1020 y en el, del presente Reglamento mediante simple solicitud o mediante una decisión.",
+   "ranks": {
+    "words": 442,
+    "vectors": 431,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 477
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "99",
+    "5"
+   ],
+   "language": "es",
+   "question": "Cuando se trate de una simple solicitud, la Oficina de IA indicará asimismo que, aunque no exista obligación de proporcionar la información solicitada, toda respuesta voluntaria deberá ser correcta y no engañosa, e indicará las posibles multas previstas en el, por proporcionar información inexacta o engañosa.",
+   "ranks": {
+    "words": 2,
+    "vectors": 20,
+    "both 20": 5,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_4/prt_1",
+   "target": [
+    "74",
+    "5"
+   ],
+   "language": "es",
+   "question": "A fin de desempeñar las funciones que se le asignan en virtud de la presente sección, la Oficina de IA podrá llevar a cabo todas las inspecciones a distancia o in situ necesarias en virtud de los poderes establecidos en el, del Reglamento (UE) 2019/1020 y en el, del presente Reglamento.",
+   "ranks": {
+    "words": 5,
+    "vectors": 3,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_4/prt_1",
+   "target": [
+    "99",
+    "5"
+   ],
+   "language": "es",
+   "question": "Al llevar a cabo una inspección, la Oficina de IA informará al proveedor de que se trate del objeto y la finalidad de la investigación, de las multas pertinentes a que se refiere el, del presente Reglamento y del derecho a recurrir la decisión ante el Tribunal de Justicia de la Unión Europea.",
+   "ranks": {
+    "words": 449,
+    "vectors": 614,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 601
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_6",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Además de los poderes establecidos en el del presente artículo, la Oficina de IA, en el ejercicio de sus competencias a que se refiere el, podrá:",
+   "ranks": {
+    "words": 140,
+    "vectors": 39,
+    "both 20": null,
+    "both 50": 62,
+    "both 100": 71,
+    "both all": 55
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_7",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Con el fin de ayudarla a supervisar la aplicación y el cumplimiento efectivos de las disposiciones pertinentes del presente Reglamento y de proporcionarle conocimientos especializados o específicos en el ejercicio de sus poderes con arreglo al, la Oficina de IA podrá nombrar a expertos y auditores externos independientes, así como a expertos, equipos de investigación y auditores de las autoridades competentes de los Estados miembros, con el acuerdo de la autoridad de que se trate.",
+   "ranks": {
+    "words": 197,
+    "vectors": 72,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 113,
+    "both all": 106
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75b",
+   "target": [
+    "75a",
+    "2"
+   ],
+   "language": "es",
+   "question": "Si, durante uno de los procedimientos previstos en el, el operador de que se trate ofrece compromisos para garantizar el cumplimiento de las disposiciones pertinentes del presente Reglamento, la Oficina de IA podrá, mediante decisión, hacer que dichos compromisos sean vinculantes para el operador de que se trate y declarar que no existen motivos adicionales para actuar.",
+   "ranks": {
+    "words": 4,
+    "vectors": 5,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando la Oficina de IA constate que un operador que se regule en el, incumple las disposiciones pertinentes del presente Reglamento o los compromisos convertidos en vinculantes en virtud del, adoptará una decisión por la que se declare dicho incumplimiento.",
+   "ranks": {
+    "words": 135,
+    "vectors": 69,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 115,
+    "both all": 78
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Una decisión adoptada en virtud del del presente artículo podrá ir acompañada de la imposición de sanciones de conformidad con el, cuyas disposiciones se aplicarán, mutatis mutandis, a la Oficina de IA en el ejercicio de las tareas de supervisión y de garantía del cumplimiento a que se refiere el, .",
+   "ranks": {
+    "words": 95,
+    "vectors": 55,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 44,
+    "both all": 55
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "99",
+    "3"
+   ],
+   "language": "es",
+   "question": "Una decisión adoptada en virtud del del presente artículo podrá ir acompañada de la imposición de sanciones de conformidad con el, cuyas disposiciones se aplicarán, mutatis mutandis, a la Oficina de IA en el ejercicio de las tareas de supervisión y de garantía del cumplimiento a que se refiere el, .",
+   "ranks": {
+    "words": 57,
+    "vectors": 190,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 92,
+    "both all": 80
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "99",
+    "4"
+   ],
+   "language": "es",
+   "question": "En particular, estarán sujetos a las multas administrativas a que se refiere el, :",
+   "ranks": {
+    "words": 34,
+    "vectors": 6,
+    "both 20": 17,
+    "both 50": 16,
+    "both 100": 16,
+    "both all": 16
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "99",
+    "5"
+   ],
+   "language": "es",
+   "question": "El suministro de información inexacta, incompleta o engañosa a la Oficina de IA en respuesta a una solicitud estará sujeta a las multas administrativas a que se refiere el, .",
+   "ranks": {
+    "words": 1,
+    "vectors": 2,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_5",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "La Oficina de IA podrá adoptar una decisión por la que se impongan multas coercitivas para obligar a los operadores sujetos a sus poderes en virtud del, a:",
+   "ranks": {
+    "words": 236,
+    "vectors": 38,
+    "both 20": null,
+    "both 50": 57,
+    "both 100": 65,
+    "both all": 63
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_5",
+   "target": [
+    "75a",
+    "3"
+   ],
+   "language": "es",
+   "question": "b) atender una solicitud de información ordenada mediante una decisión adoptada en virtud del, ;",
+   "ranks": {
+    "words": 2,
+    "vectors": 35,
+    "both 20": 7,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_5",
+   "target": [
+    "75a",
+    "4"
+   ],
+   "language": "es",
+   "question": "c) someterse a una inspección ordenada mediante una decisión adoptada en virtud del, ;",
+   "ranks": {
+    "words": 2,
+    "vectors": 16,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_8",
+   "target": [
+    "75d",
+    "3"
+   ],
+   "language": "es",
+   "question": "El acto de ejecución a que se refiere el quinquies, especificará los párrafos primero y segundo del presente apartado, incluidas las circunstancias en las que se interrumpirán los plazos de prescripción.",
+   "ranks": {
+    "words": 10,
+    "vectors": 1,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "El del Reglamento (UE) 2019/1020 se aplicará, mutatis mutandis, a los operadores sujetos a la competencia de la Oficina de IA en virtud del, del presente Reglamento, sin perjuicio de los derechos procedimentales más específicos previstos en el presente Reglamento.",
+   "ranks": {
+    "words": 49,
+    "vectors": 17,
+    "both 20": 23,
+    "both 50": 25,
+    "both 100": 25,
+    "both all": 25
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_2",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "es",
+   "question": "Los derechos de defensa y de acceso al expediente de los operadores comprendidos en el ámbito de aplicación del, se respetarán plenamente en los procedimientos.",
+   "ranks": {
+    "words": 205,
+    "vectors": 22,
+    "both 20": null,
+    "both 50": 41,
+    "both 100": 49,
+    "both all": 36
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_2",
+   "target": [
+    "75c",
+    "1"
+   ],
+   "language": "es",
+   "question": "Habida cuenta de la posible adopción de decisiones con arreglo al, dichos operadores tendrán derecho de acceso al expediente de la Oficina de IA en las condiciones de una divulgación negociada, sin perjuicio del interés legítimo del operador u otra persona afectada en la protección de sus secretos comerciales.",
+   "ranks": {
+    "words": 245,
+    "vectors": 409,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 364
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_76/par_2",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "es",
+   "question": "Dichas autoridades podrán permitir, según proceda, que el proveedor o proveedor potencial lleve a cabo pruebas en condiciones reales, como excepción a las condiciones establecidas en el, .",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_76/par_4",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "es",
+   "question": "Cuando una autoridad de vigilancia del mercado haya adoptado una decisión mencionada en el del presente artículo o haya formulado una objeción en el sentido del, la decisión o la objeción deberá estar motivada e indicar las vías de que dispone el proveedor o proveedor potencial para poder impugnar la decisión o la objeción.",
+   "ranks": {
+    "words": 16,
+    "vectors": 178,
+    "both 20": 25,
+    "both 50": 32,
+    "both 100": 52,
+    "both all": 40
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_78/par_3",
+   "target": [
+    "74",
+    "8"
+   ],
+   "language": "es",
+   "question": "Dichas autoridades velarán por que las autoridades de vigilancia del mercado a que se refiere el, según proceda, puedan, previa solicitud, acceder inmediatamente a la documentación u obtener una copia de esta.",
+   "ranks": {
+    "words": 161,
+    "vectors": 97,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 147,
+    "both all": 118
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_78/par_3",
+   "target": [
+    "74",
+    "9"
+   ],
+   "language": "es",
+   "question": "Dichas autoridades velarán por que las autoridades de vigilancia del mercado a que se refiere el, según proceda, puedan, previa solicitud, acceder inmediatamente a la documentación u obtener una copia de esta.",
+   "ranks": {
+    "words": 420,
+    "vectors": 88,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 132,
+    "both all": 171
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_79/par_2",
+   "target": [
+    "77",
+    "1"
+   ],
+   "language": "es",
+   "question": "Cuando se detecten riesgos para los derechos fundamentales, la autoridad de vigilancia del mercado informará también a las autoridades u organismos públicos nacionales pertinentes a que se refiere el, y cooperará plenamente con ellos.",
+   "ranks": {
+    "words": 1,
+    "vectors": 5,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_80/par_1",
+   "target": [
+    "6",
+    "3"
+   ],
+   "language": "es",
+   "question": "Cuando una autoridad de vigilancia del mercado tenga motivos suficientes para considerar que un sistema de IA que el proveedor haya clasificado como no de alto riesgo con arreglo al, sí lo es, dicha autoridad realizará una evaluación del sistema de IA de que se trate por cuanto se refiere a su clasificación como sistema de IA de alto riesgo en función de las condiciones establecidas en el, y las directrices de la Comisión.",
+   "ranks": {
+    "words": 45,
+    "vectors": 192,
+    "both 20": null,
+    "both 50": 66,
+    "both 100": 79,
+    "both all": 74
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_80/par_6",
+   "target": [
+    "79",
+    "5"
+   ],
+   "language": "es",
+   "question": "Cuando el proveedor del sistema de IA afectado no adopte las medidas correctoras adecuadas en el plazo a que se refiere el del presente artículo, se aplicará el, .",
+   "ranks": {
+    "words": 9,
+    "vectors": 4,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_81/par_1",
+   "target": [
+    "79",
+    "5"
+   ],
+   "language": "es",
+   "question": "Cuando, en el plazo de tres meses desde la recepción de la notificación a que se refiere el, o en el plazo de treinta días en caso de que no se respete la prohibición de las prácticas de IA a que se refiere el, la autoridad de vigilancia del mercado de un Estado miembro formule objeciones sobre una medida adoptada por otra autoridad de vigilancia del mercado, o cuando la Comisión considere que la medida es contraria al Derecho de la Unión, la Comisión entablará consultas sin demora indebida con la autoridad de vigilancia del mercado del Estado miembro pertinente y el operador u operadores, y evaluará la medida nacional.",
+   "ranks": {
+    "words": 15,
+    "vectors": 19,
+    "both 20": 10,
+    "both 50": 12,
+    "both 100": 12,
+    "both all": 12
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_82/par_1",
+   "target": [
+    "77",
+    "1"
+   ],
+   "language": "es",
+   "question": "Si, tras efectuar una evaluación con arreglo a lo dispuesto en el y consultar a la autoridad pública nacional a que se refiere el, la autoridad de vigilancia del mercado de un Estado miembro concluye que un sistema de IA de alto riesgo, a pesar de cumplir con el presente Reglamento, presenta sin embargo un riesgo para la salud o la seguridad de las personas, para los derechos fundamentales o para otros aspectos de protección del interés público, pedirá al operador interesado que adopte todas las medidas adecuadas para garantizar que el sistema de IA de que se trate ya no presente ese riesgo cuando se introduzca en el mercado o se ponga en servicio sin demora indebida, dentro de un plazo que dicha autoridad podrá determinar.",
+   "ranks": {
+    "words": 77,
+    "vectors": 298,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 118,
+    "both all": 133
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_88/par_2",
+   "target": [
+    "75",
+    "3"
+   ],
+   "language": "es",
+   "question": "Sin perjuicio de lo dispuesto en el, las autoridades de vigilancia del mercado podrán solicitar a la Comisión que ejerza las facultades previstas en la presente sección, cuando resulte necesario y proporcionado para ayudar a que se lleven a cabo las actividades de su competencia en virtud del presente Reglamento.",
+   "ranks": {
+    "words": 42,
+    "vectors": 56,
+    "both 20": null,
+    "both 50": 61,
+    "both 100": 36,
+    "both all": 36
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_91/par_3",
+   "target": [
+    "68",
+    "2"
+   ],
+   "language": "es",
+   "question": "Cuando el grupo de expertos científicos presente la correspondiente solicitud debidamente motivada, la Comisión podrá dirigir al proveedor de un modelo de IA de uso general una solicitud de información si el acceso a dicha información resulta necesario y proporcionado para que el grupo de expertos científicos pueda llevar a cabo sus cometidos en virtud del, .",
+   "ranks": {
+    "words": 4,
+    "vectors": 13,
+    "both 20": 8,
+    "both 50": 8,
+    "both 100": 8,
+    "both all": 8
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_92/par_1",
+   "target": [
+    "90",
+    "1"
+   ],
+   "language": "es",
+   "question": "a) evaluar si el proveedor cumple sus obligaciones en virtud del presente Reglamento, cuando la información recabada con arreglo al resulte insuficiente, o b) investigar riesgos sistémicos a escala de la Unión de modelos de IA de uso general con riesgo sistémico, en particular a raíz de una alerta cualificada del grupo de expertos científicos de conformidad con el, .",
+   "ranks": {
+    "words": 7,
+    "vectors": 4,
+    "both 20": 6,
+    "both 50": 6,
+    "both 100": 6,
+    "both all": 6
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_92/par_2",
+   "target": [
+    "68",
+    "2"
+   ],
+   "language": "es",
+   "question": "Los expertos independientes que se nombren para realizar estas tareas cumplirán los criterios establecidos en el, .",
+   "ranks": {
+    "words": 9,
+    "vectors": 1,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_92/par_6",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "es",
+   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
+   "ranks": {
+    "words": 198,
+    "vectors": 10,
+    "both 20": 18,
+    "both 50": 27,
+    "both 100": 46,
+    "both all": 34
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_97/par_2",
+   "target": [
+    "2",
+    "13"
+   ],
+   "language": "es",
+   "question": "Los poderes para adoptar actos delegados mencionados en el, y el, se otorgan a la Comisión por un periodo de cinco años a partir del 27 de julio de 2026.",
+   "ranks": {
+    "words": 62,
+    "vectors": 20,
+    "both 20": 34,
+    "both 50": 37,
+    "both 100": 24,
+    "both all": 24
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_97/par_2",
+   "target": [
+    "30",
+    "2"
+   ],
+   "language": "es",
+   "question": "Los poderes para adoptar actos delegados mencionados en el, y el, se otorgan a la Comisión por un periodo de cinco años a partir del 27 de julio de 2026.",
+   "ranks": {
+    "words": 16,
+    "vectors": 249,
+    "both 20": 28,
+    "both 50": 32,
+    "both 100": 52,
+    "both all": 44
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_99/par_4",
+   "target": [
+    "25",
+    "2"
+   ],
+   "language": "es",
+   "question": "d bis) las obligaciones de los proveedores y operadores en virtud del, ;",
+   "ranks": {
+    "words": 81,
+    "vectors": 21,
+    "both 20": null,
+    "both 50": 38,
+    "both 100": 18,
+    "both all": 23
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_99/par_4",
+   "target": [
+    "25",
+    "4"
+   ],
+   "language": "es",
+   "question": "d bis) las obligaciones de los proveedores y operadores en virtud del, ;",
+   "ranks": {
+    "words": 211,
+    "vectors": 204,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 219
+   }
+  },
+  {
+   "source": "32024R1689/rct_41",
+   "target": [
+    "5",
+    "1"
+   ],
+   "language": "es",
+   "question": "De conformidad con lo dispuesto en los del Protocolo n.o 22 sobre la Posición de Dinamarca, anejo al TUE y al TFUE, las normas establecidas en el, párrafo primero, en la medida en que se aplica al uso de sistemas de categorización biométrica para actividades en el ámbito de la cooperación policial y la cooperación judicial en materia penal, el, párrafo primero, en la medida en que se aplican al uso de sistemas de IA comprendidos en el ámbito de aplicación de dicho artículo, el, párrafo primero, y, y el, del presente Reglamento, adoptadas sobre la base del del TFUE que se refieran al tratamiento de datos de carácter personal por los Estados miembros en el ejercicio de las actividades comprendidas en el ámbito de aplicación de la tercera parte, título V, de dicho Tratado, no vincularán a Dinamarca ni le serán aplicables.",
+   "ranks": {
+    "words": 10,
+    "vectors": 22,
+    "both 20": 15,
+    "both 50": 14,
+    "both 100": 15,
+    "both all": 15
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_I/sct_B/pnt_20",
+   "target": [
+    "2",
+    "1"
+   ],
+   "language": "en",
+   "question": "1), in so far as the design, production and placing on the market of aircrafts referred to in, thereof, where it concerns unmanned aircraft and their engines, propellers, parts and equipment to control them remotely, are concerned;",
+   "ranks": {
+    "words": 25,
+    "vectors": 38,
+    "both 20": null,
+    "both 50": 8,
+    "both 100": 9,
+    "both all": 9
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_II",
+   "target": [
+    "5",
+    "1"
+   ],
+   "language": "en",
+   "question": "Criminal offences referred to in, first subparagraph, :",
+   "ranks": {
+    "words": 15,
+    "vectors": 4,
+    "both 20": 5,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_IV/pnt_2/pnt_e",
+   "target": [
+    "13",
+    "3"
+   ],
+   "language": "en",
+   "question": "assessment of the human oversight measures needed in accordance with, including an assessment of the technical measures needed to facilitate the interpretation of the outputs of AI systems by the deployers, in accordance with, ;",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_IV/pnt_9",
+   "target": [
+    "72",
+    "3"
+   ],
+   "language": "en",
+   "question": "A detailed description of the system in place to evaluate the AI system performance in the post-market phase in accordance with, including the post-market monitoring plan referred to in .",
+   "ranks": {
+    "words": 1,
+    "vectors": 4,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VII/pnt_4.7",
+   "target": [
+    "43",
+    "4"
+   ],
+   "language": "en",
+   "question": "The intended changes shall be assessed by the notified body, which shall decide whether those changes require a new conformity assessment in accordance with or whether they could be addressed by means of a supplement to the Union technical documentation assessment certificate.",
+   "ranks": {
+    "words": 3,
+    "vectors": 49,
+    "both 20": 13,
+    "both 50": 15,
+    "both 100": 15,
+    "both all": 15
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_A",
+   "target": [
+    "49",
+    "1"
+   ],
+   "language": "en",
+   "question": "The following information shall be provided and thereafter kept up to date with regard to high-risk AI systems to be registered in accordance with :",
+   "ranks": {
+    "words": 335,
+    "vectors": 27,
+    "both 20": null,
+    "both 50": 52,
+    "both 100": 66,
+    "both all": 74
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_B",
+   "target": [
+    "49",
+    "2"
+   ],
+   "language": "en",
+   "question": "The following information shall be provided and thereafter kept up to date with regard to AI systems to be registered in accordance with :",
+   "ranks": {
+    "words": 928,
+    "vectors": 66,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 120,
+    "both all": 165
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_B",
+   "target": [
+    "6",
+    "3"
+   ],
+   "language": "en",
+   "question": "The condition or conditions under based on which the AI system is considered to be not-high-risk;",
+   "ranks": {
+    "words": 6,
+    "vectors": 11,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_C",
+   "target": [
+    "26",
+    "8"
+   ],
+   "language": "en",
+   "question": "A summary of the data protection impact assessment carried out in accordance with of Regulation (EU) 2016/679 or of Directive (EU) 2016/680 as specified in of this Regulation, where applicable.",
+   "ranks": {
+    "words": 577,
+    "vectors": 580,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 629
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_VIII/sct_C",
+   "target": [
+    "49",
+    "3"
+   ],
+   "language": "en",
+   "question": "The following information shall be provided and thereafter kept up to date with regard to high-risk AI systems to be registered in accordance with :",
+   "ranks": {
+    "words": 382,
+    "vectors": 85,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 138,
+    "both all": 169
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_XII",
+   "target": [
+    "53",
+    "1"
+   ],
+   "language": "en",
+   "question": "The information referred to in, shall contain at least the following:",
+   "ranks": {
+    "words": 35,
+    "vectors": 41,
+    "both 20": null,
+    "both 50": 25,
+    "both 100": 25,
+    "both all": 25
+   }
+  },
+  {
+   "source": "02024R1689-20260727/anx_XIII",
+   "target": [
+    "51",
+    "1"
+   ],
+   "language": "en",
+   "question": "For the purpose of determining that a general-purpose AI model has capabilities or an impact equivalent to those set out in, the Commission shall take into account the following criteria:",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_10/par_1",
+   "target": [
+    "4a",
+    "1"
+   ],
+   "language": "en",
+   "question": "High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in of this Article and in whenever such data sets are used.",
+   "ranks": {
+    "words": 82,
+    "vectors": 588,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 140,
+    "both all": 184
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_10/par_6",
+   "target": [
+    "4a",
+    "1"
+   ],
+   "language": "en",
+   "question": "For the development of high-risk AI systems not using techniques involving the training of AI models, of this Article and shall apply only to the testing data sets.",
+   "ranks": {
+    "words": 151,
+    "vectors": 590,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 287
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_101/par_1",
+   "target": [
+    "93",
+    "3"
+   ],
+   "language": "en",
+   "question": "The Commission shall also into account commitments made in accordance with or made in relevant codes of practice in accordance with .",
+   "ranks": {
+    "words": 56,
+    "vectors": 130,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 99,
+    "both all": 60
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_101/par_6",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 306,
+    "vectors": 45,
+    "both 20": null,
+    "both 50": 78,
+    "both 100": 84,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_111/par_4",
+   "target": [
+    "50",
+    "2"
+   ],
+   "language": "en",
+   "question": "Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with by 2 December 2026.",
+   "ranks": {
+    "words": 2,
+    "vectors": 2,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_112/par_4",
+   "target": [
+    "99",
+    "1"
+   ],
+   "language": "en",
+   "question": "(b) the state of penalties, in particular administrative fines as referred to in, applied by Member States for infringements of this Regulation;",
+   "ranks": {
+    "words": 5,
+    "vectors": 10,
+    "both 20": 7,
+    "both 50": 7,
+    "both 100": 7,
+    "both all": 7
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_113",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "en",
+   "question": "and (ii) 2 August 2028 as regards AI systems classified as high-risk pursuant to and ;",
+   "ranks": {
+    "words": 75,
+    "vectors": 10,
+    "both 20": 18,
+    "both 50": 30,
+    "both 100": 22,
+    "both all": 22
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_113",
+   "target": [
+    "6",
+    "2"
+   ],
+   "language": "en",
+   "question": "(i) 2 December 2027 as regards AI systems classified as high-risk pursuant to and ;",
+   "ranks": {
+    "words": 241,
+    "vectors": 42,
+    "both 20": null,
+    "both 50": 70,
+    "both 100": 81,
+    "both all": 87
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_113",
+   "target": [
+    "6",
+    "5"
+   ],
+   "language": "en",
+   "question": "(c), with the exception of, shall apply from:",
+   "ranks": {
+    "words": 391,
+    "vectors": 335,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 412
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_12/par_2",
+   "target": [
+    "26",
+    "5"
+   ],
+   "language": "en",
+   "question": "and (c) monitoring the operation of high-risk AI systems referred to in .",
+   "ranks": {
+    "words": 14,
+    "vectors": 115,
+    "both 20": 24,
+    "both 50": 28,
+    "both 100": 45,
+    "both all": 25
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_12/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "en",
+   "question": "(a) identifying situations that may result in the high-risk AI system presenting a risk within the meaning of or in a substantial modification;",
+   "ranks": {
+    "words": 19,
+    "vectors": 71,
+    "both 20": 35,
+    "both 50": 38,
+    "both 100": 23,
+    "both all": 24
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_12/par_3",
+   "target": [
+    "14",
+    "5"
+   ],
+   "language": "en",
+   "question": "(d) the identification of the natural persons involved in the verification of the results, as referred to in .",
+   "ranks": {
+    "words": 1,
+    "vectors": 22,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_13/par_3/pnt_b",
+   "target": [
+    "9",
+    "2"
+   ],
+   "language": "en",
+   "question": "(iii) any known or foreseeable circumstance, related to the use of the high-risk AI system in accordance with its intended purpose or under conditions of reasonably foreseeable misuse, which may lead to risks to the health and safety or fundamental rights referred to in ;",
+   "ranks": {
+    "words": 3,
+    "vectors": 13,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_16",
+   "target": [
+    "49",
+    "1"
+   ],
+   "language": "en",
+   "question": "(i) comply with the registration obligations referred to in ;",
+   "ranks": {
+    "words": 8,
+    "vectors": 46,
+    "both 20": 15,
+    "both 50": 8,
+    "both 100": 8,
+    "both all": 8
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_19/par_1",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "en",
+   "question": "Providers of high-risk AI systems shall keep the logs referred to in, automatically generated by their high-risk AI systems, to the extent such logs are under their control.",
+   "ranks": {
+    "words": 8,
+    "vectors": 4,
+    "both 20": 5,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_2/par_13",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "en",
+   "question": "For high-risk AI systems referred to in, the application of specific requirements or obligations laid down in may be limited, where and to the extent that:",
+   "ranks": {
+    "words": 201,
+    "vectors": 18,
+    "both 20": 31,
+    "both 50": 34,
+    "both 100": 49,
+    "both all": 37
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_2/par_2",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "en",
+   "question": "For AI systems classified as high-risk AI systems in accordance with related to products covered by the Union harmonisation legislation listed in of, only, and shall apply.",
+   "ranks": {
+    "words": 11,
+    "vectors": 1,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_20/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where the high-risk AI system presents a risk within the meaning of and the provider becomes aware of that risk, it shall immediately investigate the causes, in collaboration with the reporting deployer, where applicable, and inform the market surveillance authorities competent for the high-risk AI system concerned and, where applicable, the notified body that issued a certificate for that high-risk AI system in accordance with, in particular, of the nature of the non-compliance and of any relevant corrective action taken.",
+   "ranks": {
+    "words": 614,
+    "vectors": 295,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 427
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_21/par_2",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "en",
+   "question": "Upon a reasoned request by a competent authority, providers shall also give the requesting competent authority, as applicable, access to the automatically generated logs of the high-risk AI system referred to in, to the extent such logs are under their control.",
+   "ranks": {
+    "words": 57,
+    "vectors": 32,
+    "both 20": null,
+    "both 50": 51,
+    "both 100": 23,
+    "both all": 24
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_22/par_3/pnt_b",
+   "target": [
+    "74",
+    "10"
+   ],
+   "language": "en",
+   "question": "keep at the disposal of the competent authorities and national authorities or bodies referred to in, for a period of 10 years after the high-risk AI system has been placed on the market or put into service, the contact details of the provider that appointed the authorised representative, a copy of the EU declaration of conformity referred to in, the technical documentation and, if applicable, the certificate issued by the notified body;",
+   "ranks": {
+    "words": 161,
+    "vectors": 322,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 217
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_22/par_3/pnt_c",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "en",
+   "question": "provide a competent authority, upon a reasoned request, with all the information and documentation, including that referred to in of this subparagraph, necessary to demonstrate the conformity of a high-risk AI system with the requirements set out in, including access to the logs, as referred to in, automatically generated by the high-risk AI system, to the extent such logs are under the control of the provider;",
+   "ranks": {
+    "words": 206,
+    "vectors": 186,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 199
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_22/par_3/pnt_e",
+   "target": [
+    "49",
+    "1"
+   ],
+   "language": "en",
+   "question": "where applicable, comply with the registration obligations referred to in, or, if the registration is carried out by the provider itself, ensure that the information referred to in of of is correct.",
+   "ranks": {
+    "words": 7,
+    "vectors": 26,
+    "both 20": 13,
+    "both 50": 6,
+    "both 100": 6,
+    "both all": 6
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_23/par_1",
+   "target": [
+    "22",
+    "1"
+   ],
+   "language": "en",
+   "question": "(d) the provider has appointed an authorised representative in accordance with .",
+   "ranks": {
+    "words": 24,
+    "vectors": 9,
+    "both 20": 18,
+    "both 50": 15,
+    "both 100": 15,
+    "both all": 15
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_23/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where the high-risk AI system presents a risk within the meaning of, the importer shall inform the provider of the system, the authorised representative and the market surveillance authorities to that effect.",
+   "ranks": {
+    "words": 592,
+    "vectors": 92,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 131,
+    "both all": 193
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_24/par_1",
+   "target": [
+    "23",
+    "3"
+   ],
+   "language": "en",
+   "question": "Before making a high-risk AI system available on the market, distributors shall verify that it bears the required CE marking, that it is accompanied by a copy of the EU declaration of conformity referred to in and instructions for use, and that the provider and the importer of that system, as applicable, have complied with their respective obligations as laid down in, and .",
+   "ranks": {
+    "words": 428,
+    "vectors": 23,
+    "both 20": null,
+    "both 50": 36,
+    "both 100": 61,
+    "both all": 78
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_24/par_2",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "en",
+   "question": "Furthermore, where the high-risk AI system presents a risk within the meaning of, the distributor shall inform the provider or the importer of the system, as applicable, to that effect.",
+   "ranks": {
+    "words": 354,
+    "vectors": 46,
+    "both 20": null,
+    "both 50": 77,
+    "both 100": 86,
+    "both all": 106
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_24/par_4",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where the high-risk AI system presents a risk within the meaning of, the distributor shall immediately inform the provider or importer of the system and the authorities competent for the high-risk AI system concerned, giving details, in particular, of the non-compliance and of any corrective actions taken.",
+   "ranks": {
+    "words": 562,
+    "vectors": 98,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 142,
+    "both all": 194
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_26/par_5",
+   "target": [
+    "79",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where deployers have reason to consider that the use of the high-risk AI system in accordance with the instructions may result in that AI system presenting a risk within the meaning of, they shall, without undue delay, inform the provider or distributor and the relevant market surveillance authority, and shall suspend the use of that system.",
+   "ranks": {
+    "words": 248,
+    "vectors": 304,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 282
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_27/par_1",
+   "target": [
+    "6",
+    "2"
+   ],
+   "language": "en",
+   "question": "Prior to deploying a high-risk AI system referred to in, with the exception of high-risk AI systems intended to be used in the area listed in of, deployers that are bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in (b) and (c) of, shall perform an assessment of the impact on fundamental rights that the use of such system may produce.",
+   "ranks": {
+    "words": 291,
+    "vectors": 236,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 269
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_27/par_3",
+   "target": [
+    "46",
+    "1"
+   ],
+   "language": "en",
+   "question": "In the case referred to in, deployers may be exempt from that obligation to notify.",
+   "ranks": {
+    "words": 151,
+    "vectors": 167,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 168
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_29/par_4",
+   "target": [
+    "28",
+    "8"
+   ],
+   "language": "en",
+   "question": "Notified bodies, which are designated pursuant to any of the Union harmonisation legislation listed in of and which undergo the unified assessment procedure referred to in, shall submit the single application for assessment to the notifying authority designated pursuant to that Union harmonisation legislation.",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_30/par_3",
+   "target": [
+    "29",
+    "2"
+   ],
+   "language": "en",
+   "question": "Where a notification is not based on an accreditation certificate as referred to in, the notifying authority shall provide the Commission and the other Member States with documentary evidence which attests to the competence of the conformity assessment body and to the arrangements in place to ensure that that body will be monitored regularly and will continue to satisfy the requirements laid down in .",
+   "ranks": {
+    "words": 3,
+    "vectors": 5,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_30/par_4",
+   "target": [
+    "29",
+    "2"
+   ],
+   "language": "en",
+   "question": "The conformity assessment body concerned may perform the activities of a notified body only where no objections are raised by the Commission or the other Member States within two weeks of a notification by a notifying authority where it includes an accreditation certificate referred to in, or within two months of a notification by the notifying authority where it includes documentary evidence referred to in .",
+   "ranks": {
+    "words": 4,
+    "vectors": 9,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_30/par_4",
+   "target": [
+    "29",
+    "3"
+   ],
+   "language": "en",
+   "question": "The conformity assessment body concerned may perform the activities of a notified body only where no objections are raised by the Commission or the other Member States within two weeks of a notification by a notifying authority where it includes an accreditation certificate referred to in, or within two months of a notification by the notifying authority where it includes documentary evidence referred to in .",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_36/par_1",
+   "target": [
+    "30",
+    "2"
+   ],
+   "language": "en",
+   "question": "The notifying authority shall notify the Commission and the other Member States of any relevant changes to the notification of a notified body via the electronic notification tool referred to in .",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_37/par_4",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "That implementing act shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 300,
+    "vectors": 19,
+    "both 20": 34,
+    "both 50": 40,
+    "both 100": 57,
+    "both all": 52
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_4/par_2",
+   "target": [
+    "62",
+    "3"
+   ],
+   "language": "en",
+   "question": "For that purpose, the Commission shall publish practical examples of how to comply with that obligation on the single information platform referred to in, .",
+   "ranks": {
+    "words": 14,
+    "vectors": 1,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_41/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "The implementing acts referred to in the first subparagraph of this paragraph shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 160,
+    "vectors": 30,
+    "both 20": null,
+    "both 50": 56,
+    "both 100": 70,
+    "both all": 45
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_42/par_1",
+   "target": [
+    "10",
+    "4"
+   ],
+   "language": "en",
+   "question": "High-risk AI systems that have been trained and tested on data reflecting the specific geographical, behavioural, contextual or functional setting within which they are intended to be used shall be presumed to comply with the relevant requirements laid down in .",
+   "ranks": {
+    "words": 2,
+    "vectors": 2,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_42/par_3",
+   "target": [
+    "12",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where high-risk AI systems fall within the scope of Regulation (EU) 2024/2847 and the conditions laid down in of that Regulation are fulfilled, such systems shall be deemed to comply with the cybersecurity requirements set out in of this Regulation.",
+   "ranks": {
+    "words": 790,
+    "vectors": 598,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 739
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_43/par_1",
+   "target": [
+    "74",
+    "8"
+   ],
+   "language": "en",
+   "question": "However, where the high-risk AI system is intended to be put into service by law enforcement, immigration or asylum authorities or by Union institutions, bodies, offices or agencies, the market surveillance authority referred to in, as applicable, shall act as a notified body.",
+   "ranks": {
+    "words": 105,
+    "vectors": 17,
+    "both 20": 28,
+    "both 50": 36,
+    "both 100": 55,
+    "both all": 34
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_43/par_1",
+   "target": [
+    "74",
+    "9"
+   ],
+   "language": "en",
+   "question": "However, where the high-risk AI system is intended to be put into service by law enforcement, immigration or asylum authorities or by Union institutions, bodies, offices or agencies, the market surveillance authority referred to in, as applicable, shall act as a notified body.",
+   "ranks": {
+    "words": 9,
+    "vectors": 13,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_43/par_3/prt_3",
+   "target": [
+    "6",
+    "1"
+   ],
+   "language": "en",
+   "question": "The classification of a product as a high-risk AI system in accordance with does not affect the choice of the conformity assessment procedure provided to the manufacturers of products covered by Union harmonisation legislation listed in of, including, where applicable, an option to rely on harmonised standards.",
+   "ranks": {
+    "words": 1,
+    "vectors": 3,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_49/par_2",
+   "target": [
+    "6",
+    "3"
+   ],
+   "language": "en",
+   "question": "Before placing on the market or putting into service an AI system for which the provider has concluded that it is not high-risk according to, that provider or, where applicable, the authorised representative shall register themselves and that system in the EU database referred to in .",
+   "ranks": {
+    "words": 133,
+    "vectors": 317,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 190
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_49/par_4",
+   "target": [
+    "74",
+    "8"
+   ],
+   "language": "en",
+   "question": "Only the Commission and national authorities referred to in shall have access to the respective restricted sections of the EU database listed in the first subparagraph of this paragraph.",
+   "ranks": {
+    "words": 92,
+    "vectors": 182,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 151,
+    "both all": 131
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_4a/par_1",
+   "target": [
+    "10",
+    "2"
+   ],
+   "language": "en",
+   "question": "To the extent strictly necessary to ensure bias detection and correction in relation to high-risk AI systems in accordance with, of this Regulation, providers of such systems may exceptionally process special categories of personal data, subject to appropriate safeguards for the fundamental rights and freedoms of natural persons.",
+   "ranks": {
+    "words": 48,
+    "vectors": 5,
+    "both 20": 10,
+    "both 50": 13,
+    "both 100": 13,
+    "both all": 13
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_50/par_7",
+   "target": [
+    "56",
+    "6"
+   ],
+   "language": "en",
+   "question": "The Commission, taking utmost account of the opinion of the Board, shall assess whether adherence to those codes of practice is adequate to ensure compliance with the obligations laid down in of this Article, in accordance with the procedure laid down in .",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_50/par_7",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "If it deems the code of practice to be inadequate, the Commission may adopt an implementing act specifying common rules for the implementation of those obligations in accordance with the examination procedure laid down in .",
+   "ranks": {
+    "words": 691,
+    "vectors": 108,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 229
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_52/par_1",
+   "target": [
+    "51",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where a general-purpose AI model meets the condition referred to in, the relevant provider shall notify the Commission without delay and in any event within two weeks after that requirement is met or it becomes known that it will be met.",
+   "ranks": {
+    "words": 12,
+    "vectors": 143,
+    "both 20": 21,
+    "both 50": 28,
+    "both 100": 50,
+    "both all": 34
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_52/par_2",
+   "target": [
+    "51",
+    "1"
+   ],
+   "language": "en",
+   "question": "The provider of a general-purpose AI model that meets the condition referred to in, may present, with its notification, sufficiently substantiated arguments to demonstrate that, exceptionally, although it meets that requirement, the general-purpose AI model does not present, due to its specific characteristics, systemic risks and therefore should not be classified as a general-purpose AI model with systemic risk.",
+   "ranks": {
+    "words": 10,
+    "vectors": 3,
+    "both 20": 5,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_52/par_4",
+   "target": [
+    "90",
+    "1"
+   ],
+   "language": "en",
+   "question": "The Commission may designate a general-purpose AI model as presenting systemic risks, ex officio or following a qualified alert from the scientific panel pursuant to, on the basis of criteria set out in .",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_53/par_6",
+   "target": [
+    "97",
+    "2"
+   ],
+   "language": "en",
+   "question": "The Commission is empowered to adopt delegated acts in accordance with to amend in light of evolving technological developments.",
+   "ranks": {
+    "words": 19,
+    "vectors": 88,
+    "both 20": 23,
+    "both 50": 27,
+    "both 100": 23,
+    "both all": 23
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_56/par_2",
+   "target": [
+    "53",
+    "1"
+   ],
+   "language": "en",
+   "question": "(a) the means to ensure that the information referred to in, is kept up to date in light of market and technological developments;",
+   "ranks": {
+    "words": 21,
+    "vectors": 5,
+    "both 20": 12,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_56/par_9",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 306,
+    "vectors": 45,
+    "both 20": null,
+    "both 50": 78,
+    "both 100": 84,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_57/par_17",
+   "target": [
+    "62",
+    "1"
+   ],
+   "language": "en",
+   "question": "The Commission shall develop a single and dedicated interface containing all relevant information related to AI regulatory sandboxes to allow stakeholders to interact with AI regulatory sandboxes and to raise enquiries with competent authorities, and to seek non-binding guidance on the conformity of innovative products, services, business models embedding AI technologies, in accordance with, .",
+   "ranks": {
+    "words": 16,
+    "vectors": 16,
+    "both 20": 12,
+    "both 50": 13,
+    "both 100": 13,
+    "both all": 13
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_57/par_3a",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "The AI Office may establish an AI regulatory sandbox at Union level for AI systems covered by .",
+   "ranks": {
+    "words": 104,
+    "vectors": 18,
+    "both 20": 29,
+    "both 50": 39,
+    "both 100": 61,
+    "both all": 39
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_58/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 306,
+    "vectors": 45,
+    "both 20": null,
+    "both 50": 78,
+    "both 100": 84,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_6/par_4",
+   "target": [
+    "49",
+    "2"
+   ],
+   "language": "en",
+   "question": "Such provider shall be subject to the registration obligation set out in .",
+   "ranks": {
+    "words": 12,
+    "vectors": 3,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_6/par_8",
+   "target": [
+    "7",
+    "1"
+   ],
+   "language": "en",
+   "question": "Any amendment to the conditions laid down in, second subparagraph, adopted in accordance with of this Article shall not decrease the overall level of protection of health, safety and fundamental rights provided for by this Regulation and shall ensure consistency with the delegated acts adopted pursuant to, and take account of market and technological developments.",
+   "ranks": {
+    "words": 28,
+    "vectors": 52,
+    "both 20": null,
+    "both 50": 47,
+    "both 100": 24,
+    "both all": 24
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 306,
+    "vectors": 46,
+    "both 20": null,
+    "both 50": 79,
+    "both 100": 85,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "49",
+    "4"
+   ],
+   "language": "en",
+   "question": "the provider or prospective provider of high-risk AI systems referred to in of in the areas of law enforcement, migration, asylum and border control management, has registered the testing in real-world conditions in the secure non-public section of the EU database according to, with a Union-wide unique single identification number and with the information specified therein;",
+   "ranks": {
+    "words": 3,
+    "vectors": 6,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "49",
+    "5"
+   ],
+   "language": "en",
+   "question": "the provider or prospective provider of high-risk AI systems referred to in of has registered the testing in real-world conditions in accordance with ;",
+   "ranks": {
+    "words": 65,
+    "vectors": 150,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 100,
+    "both all": 85
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "71",
+    "4"
+   ],
+   "language": "en",
+   "question": "the provider or prospective provider, with the exception of providers or prospective providers of high-risk AI systems referred to in of in the areas of law enforcement, migration, asylum and border control management, and high-risk AI systems referred to in of has registered the testing in real world conditions in accordance with with a Union-wide unique single identification number and with the information specified in ;",
+   "ranks": {
+    "words": 9,
+    "vectors": 457,
+    "both 20": 16,
+    "both 50": 27,
+    "both 100": 50,
+    "both all": 49
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_61/par_1",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "en",
+   "question": "(e) the Union-wide unique single identification number of the testing in real world conditions in accordance with, and the contact details of the provider or its legal representative from whom further information can be obtained.",
+   "ranks": {
+    "words": 2,
+    "vectors": 2,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_66/pnt_a",
+   "target": [
+    "74",
+    "11"
+   ],
+   "language": "en",
+   "question": "contribute to the coordination among national competent authorities responsible for the application of this Regulation and, in cooperation with and subject to the agreement of the market surveillance authorities concerned, support joint activities of market surveillance authorities referred to in ;",
+   "ranks": {
+    "words": 2,
+    "vectors": 7,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_68/par_1",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "That implementing act shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 300,
+    "vectors": 20,
+    "both 20": 35,
+    "both 50": 40,
+    "both 100": 57,
+    "both all": 55
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_68/par_3",
+   "target": [
+    "74",
+    "11"
+   ],
+   "language": "en",
+   "question": "(c) supporting cross-border market surveillance activities as referred to in, without prejudice to the powers of market surveillance authorities;",
+   "ranks": {
+    "words": 27,
+    "vectors": 24,
+    "both 20": null,
+    "both 50": 24,
+    "both 100": 25,
+    "both all": 25
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_69/par_2",
+   "target": [
+    "68",
+    "1"
+   ],
+   "language": "en",
+   "question": "The Member States may be required to pay fees for the advice and support provided by the experts at a rate equivalent to the remuneration fees applicable to the Commission pursuant to the implementing act referred to in .",
+   "ranks": {
+    "words": 2,
+    "vectors": 12,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_3",
+   "target": [
+    "49",
+    "3"
+   ],
+   "language": "en",
+   "question": "The data listed in of shall be entered into the EU database by the deployer who is, or who acts on behalf of, a public authority, agency or body, in accordance with .",
+   "ranks": {
+    "words": 5,
+    "vectors": 6,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_3",
+   "target": [
+    "49",
+    "4"
+   ],
+   "language": "en",
+   "question": "The data listed in of shall be entered into the EU database by the deployer who is, or who acts on behalf of, a public authority, agency or body, in accordance with .",
+   "ranks": {
+    "words": 71,
+    "vectors": 80,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 34,
+    "both all": 45
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_4",
+   "target": [
+    "49",
+    "4"
+   ],
+   "language": "en",
+   "question": "With the exception of the section referred to in and, the information contained in the EU database registered in accordance with shall be accessible and publicly available in a user-friendly manner.",
+   "ranks": {
+    "words": 6,
+    "vectors": 3,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_4",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "en",
+   "question": "With the exception of the section referred to in and, the information contained in the EU database registered in accordance with shall be accessible and publicly available in a user-friendly manner.",
+   "ranks": {
+    "words": 5,
+    "vectors": 71,
+    "both 20": 12,
+    "both 50": 27,
+    "both 100": 18,
+    "both all": 18
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_73/par_7",
+   "target": [
+    "77",
+    "1"
+   ],
+   "language": "en",
+   "question": "Upon receiving a notification related to a serious incident referred to in, the relevant market surveillance authority shall inform the national public authorities or bodies referred to in .",
+   "ranks": {
+    "words": 13,
+    "vectors": 28,
+    "both 20": 25,
+    "both 50": 15,
+    "both 100": 15,
+    "both all": 15
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_74/par_1",
+   "target": [
+    "2",
+    "1"
+   ],
+   "language": "en",
+   "question": "(a) any reference to an economic operator under Regulation (EU) 2019/1020 shall be understood as including all operators identified in of this Regulation;",
+   "ranks": {
+    "words": 540,
+    "vectors": 63,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 103,
+    "both all": 147
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_74/par_5",
+   "target": [
+    "14",
+    "4"
+   ],
+   "language": "en",
+   "question": "Without prejudice to the powers of market surveillance authorities under of Regulation (EU) 2019/1020, for the purpose of ensuring the effective enforcement of this Regulation, market surveillance authorities may exercise the powers referred to in, of that Regulation remotely, as appropriate.",
+   "ranks": {
+    "words": 766,
+    "vectors": 418,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 559
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75/par_1",
+   "target": [
+    "74",
+    "6"
+   ],
+   "language": "en",
+   "question": "(iii) AI systems provided by law enforcement authorities, border management authorities and financial institutions, insofar as those AI systems fall under ;",
+   "ranks": {
+    "words": 13,
+    "vectors": 4,
+    "both 20": 5,
+    "both 50": 5,
+    "both 100": 5,
+    "both all": 5
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75/par_2a",
+   "target": [
+    "70",
+    "2"
+   ],
+   "language": "en",
+   "question": "Where a market surveillance authority has well-founded and sufficient reasons to suspect that a provider or a deployer of an AI system referred to in of this Article has infringed this Regulation, it may request, through the relevant single point of contact designated in accordance with, the AI Office to assess the matter in order to take the necessary supervisory and enforcement measures to ensure prompt compliance with this Regulation.",
+   "ranks": {
+    "words": 22,
+    "vectors": 145,
+    "both 20": null,
+    "both 50": 40,
+    "both 100": 67,
+    "both all": 45
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "When exercising its tasks of supervision and enforcement laid down in of this Regulation, the AI Office shall have all the powers of a market surveillance authority provided for in this Section and in and of Regulation (EU) 2019/1020.",
+   "ranks": {
+    "words": 55,
+    "vectors": 16,
+    "both 20": 24,
+    "both 50": 36,
+    "both 100": 29,
+    "both all": 29
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_2",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where the AI Office has reasonable grounds to suspect non-compliance with this Regulation by a provider or a deployer of an AI system referred to in of this Regulation, it may adopt a decision to start an investigation into that non-compliance in accordance with, of Regulation (EU) 2019/1020.",
+   "ranks": {
+    "words": 78,
+    "vectors": 8,
+    "both 20": 17,
+    "both 50": 31,
+    "both 100": 24,
+    "both all": 24
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "74",
+    "12"
+   ],
+   "language": "en",
+   "question": "The AI Office may exercise the powers listed in, of Regulation (EU) 2019/1020 and of this Regulation by simple request or by decision.",
+   "ranks": {
+    "words": 26,
+    "vectors": 12,
+    "both 20": 18,
+    "both 50": 14,
+    "both 100": 14,
+    "both all": 14
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "74",
+    "13"
+   ],
+   "language": "en",
+   "question": "The AI Office may exercise the powers listed in, of Regulation (EU) 2019/1020 and of this Regulation by simple request or by decision.",
+   "ranks": {
+    "words": 349,
+    "vectors": 277,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 311
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "99",
+    "5"
+   ],
+   "language": "en",
+   "question": "Where the request is a simple request, the AI Office shall additionally indicate that although there is no obligation to provide the information requested, in the case of a voluntary reply, the information must be correct and not misleading, and indicate the potential fines provided for in for supplying incorrect or misleading information.",
+   "ranks": {
+    "words": 2,
+    "vectors": 35,
+    "both 20": 9,
+    "both 50": 7,
+    "both 100": 7,
+    "both all": 7
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_4/prt_1",
+   "target": [
+    "74",
+    "5"
+   ],
+   "language": "en",
+   "question": "In order to carry out the tasks assigned to it under this Section, the AI Office may conduct all necessary remote or on-site inspections pursuant to the powers laid down in, of Regulation (EU) 2019/1020 and of this Regulation.",
+   "ranks": {
+    "words": 17,
+    "vectors": 13,
+    "both 20": 12,
+    "both 50": 12,
+    "both 100": 12,
+    "both all": 12
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_4/prt_1",
+   "target": [
+    "99",
+    "5"
+   ],
+   "language": "en",
+   "question": "When conducting an inspection, the AI Office shall inform the provider concerned of the subject matter and purpose of the investigation, the relevant fines referred to in of this Regulation, and the right to have the decision reviewed by the Court of Justice of the European Union.",
+   "ranks": {
+    "words": 276,
+    "vectors": 640,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 434
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_6",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "In addition to the powers set out in of this Article, the AI Office, in the exercise of its competences referred to in, may:",
+   "ranks": {
+    "words": 244,
+    "vectors": 19,
+    "both 20": 33,
+    "both 50": 38,
+    "both 100": 49,
+    "both all": 46
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_7",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "To assist it in monitoring the effective implementation and compliance with the relevant provisions of this Regulation and to provide it with specific expertise or knowledge in the exercise of its competences under, the AI Office may appoint independent external experts and auditors, as well as experts, investigative teams and auditors from the Member State’s competent authorities with the agreement of the authority concerned.",
+   "ranks": {
+    "words": 203,
+    "vectors": 24,
+    "both 20": null,
+    "both 50": 44,
+    "both 100": 58,
+    "both all": 51
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75b",
+   "target": [
+    "75a",
+    "2"
+   ],
+   "language": "en",
+   "question": "If, during proceedings under, the operator concerned offers commitments to ensure compliance with the relevant provisions of this Regulation, the AI Office may, by decision, make those commitments binding on the operator concerned and declare that there are no further grounds for action.",
+   "ranks": {
+    "words": 6,
+    "vectors": 4,
+    "both 20": 4,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where the AI Office finds that an operator falling within the scope of does not comply with the relevant provisions of this Regulation or with commitments made binding pursuant to, it shall adopt a decision establishing such non-compliance.",
+   "ranks": {
+    "words": 347,
+    "vectors": 39,
+    "both 20": null,
+    "both 50": 60,
+    "both 100": 73,
+    "both all": 95
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "A decision adopted pursuant to of this Article may be accompanied by the imposition of penalties in accordance with, which provisions shall apply mutatis mutandis to the AI Office in the execution of its supervision and enforcement tasks referred to in .",
+   "ranks": {
+    "words": 30,
+    "vectors": 28,
+    "both 20": null,
+    "both 50": 14,
+    "both 100": 15,
+    "both all": 15
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "99",
+    "3"
+   ],
+   "language": "en",
+   "question": "A decision adopted pursuant to of this Article may be accompanied by the imposition of penalties in accordance with, which provisions shall apply mutatis mutandis to the AI Office in the execution of its supervision and enforcement tasks referred to in .",
+   "ranks": {
+    "words": 104,
+    "vectors": 44,
+    "both 20": null,
+    "both 50": 67,
+    "both 100": 71,
+    "both all": 48
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "99",
+    "4"
+   ],
+   "language": "en",
+   "question": "In particular, the following shall be subject to administrative fines as referred to in :",
+   "ranks": {
+    "words": 18,
+    "vectors": 8,
+    "both 20": 13,
+    "both 50": 13,
+    "both 100": 13,
+    "both all": 13
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_4",
+   "target": [
+    "99",
+    "5"
+   ],
+   "language": "en",
+   "question": "The supply of incorrect, incomplete or misleading information to the AI Office in reply to a request shall be subject to administrative fines as referred to in .",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_5",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "The AI Office may adopt a decision imposing periodic penalty payments to compel the operators subject to its competence pursuant to to the following:",
+   "ranks": {
+    "words": 87,
+    "vectors": 29,
+    "both 20": null,
+    "both 50": 44,
+    "both 100": 30,
+    "both all": 32
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_5",
+   "target": [
+    "75a",
+    "3"
+   ],
+   "language": "en",
+   "question": "(b) to comply with an information request ordered by a decision adopted under ;",
+   "ranks": {
+    "words": 3,
+    "vectors": 19,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_5",
+   "target": [
+    "75a",
+    "4"
+   ],
+   "language": "en",
+   "question": "(c) to submit to an inspection ordered by a decision pursuant to ;",
+   "ranks": {
+    "words": 1,
+    "vectors": 23,
+    "both 20": 6,
+    "both 50": 4,
+    "both 100": 4,
+    "both all": 4
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75c/par_8",
+   "target": [
+    "75d",
+    "3"
+   ],
+   "language": "en",
+   "question": "The implementing act referred to in shall specify the first and second subparagraphs of this paragraph, including the circumstances in which the limitation periods shall be interrupted.",
+   "ranks": {
+    "words": 107,
+    "vectors": 3,
+    "both 20": 7,
+    "both 50": 20,
+    "both 100": 36,
+    "both all": 18
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "of Regulation (EU) 2019/1020 shall apply mutatis mutandis to operators subject to the AI Office’s competence pursuant to of this Regulation, without prejudice to more specific procedural rights provided for in this Regulation.",
+   "ranks": {
+    "words": 73,
+    "vectors": 14,
+    "both 20": 19,
+    "both 50": 27,
+    "both 100": 24,
+    "both all": 24
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_2",
+   "target": [
+    "75",
+    "1"
+   ],
+   "language": "en",
+   "question": "The rights of defence and of access to the file of operators falling within the scope of shall be fully respected in proceedings.",
+   "ranks": {
+    "words": 523,
+    "vectors": 255,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 409
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_2",
+   "target": [
+    "75c",
+    "1"
+   ],
+   "language": "en",
+   "question": "In view of the possible adoption of decisions on the basis of, those operators shall be entitled to have access to the AI Office file under the terms of a negotiated disclosure, subject to the legitimate interest of the operator or other person concerned in the protection of their business secrets.",
+   "ranks": {
+    "words": 251,
+    "vectors": 354,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 321
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_76/par_2",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "en",
+   "question": "Those authorities may, as appropriate, allow the testing in real world conditions to be conducted by the provider or prospective provider, in derogation from the conditions set out in, .",
+   "ranks": {
+    "words": 2,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_76/par_4",
+   "target": [
+    "60",
+    "4"
+   ],
+   "language": "en",
+   "question": "Where a market surveillance authority has taken a decision referred to in of this Article, or has issued an objection within the meaning of, the decision or the objection shall indicate the grounds therefor and how the provider or prospective provider can challenge the decision or objection.",
+   "ranks": {
+    "words": 13,
+    "vectors": 123,
+    "both 20": 20,
+    "both 50": 25,
+    "both 100": 45,
+    "both all": 33
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_78/par_3",
+   "target": [
+    "74",
+    "8"
+   ],
+   "language": "en",
+   "question": "Those authorities shall ensure that the market surveillance authorities referred to in, as applicable, can, upon request, immediately access the documentation or obtain a copy thereof.",
+   "ranks": {
+    "words": 107,
+    "vectors": 104,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 102
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_78/par_3",
+   "target": [
+    "74",
+    "9"
+   ],
+   "language": "en",
+   "question": "Those authorities shall ensure that the market surveillance authorities referred to in, as applicable, can, upon request, immediately access the documentation or obtain a copy thereof.",
+   "ranks": {
+    "words": 292,
+    "vectors": 46,
+    "both 20": null,
+    "both 50": 68,
+    "both 100": 78,
+    "both all": 100
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_79/par_2",
+   "target": [
+    "77",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where risks to fundamental rights are identified, the market surveillance authority shall also inform and fully cooperate with the relevant national public authorities or bodies referred to in .",
+   "ranks": {
+    "words": 1,
+    "vectors": 4,
+    "both 20": 2,
+    "both 50": 2,
+    "both 100": 2,
+    "both all": 2
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_80/par_1",
+   "target": [
+    "6",
+    "3"
+   ],
+   "language": "en",
+   "question": "Where a market surveillance authority has sufficient reason to consider that an AI system classified by the provider as non-high-risk pursuant to is indeed high-risk, the market surveillance authority shall carry out an evaluation of the AI system concerned in respect of its classification as a high-risk AI system based on the conditions set out in and the Commission guidelines.",
+   "ranks": {
+    "words": 99,
+    "vectors": 146,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 137,
+    "both all": 108
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_80/par_6",
+   "target": [
+    "79",
+    "5"
+   ],
+   "language": "en",
+   "question": "Where the provider of the AI system concerned does not take adequate corrective action within the period referred to in of this Article, shall apply.",
+   "ranks": {
+    "words": 1,
+    "vectors": 2,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_81/par_1",
+   "target": [
+    "79",
+    "5"
+   ],
+   "language": "en",
+   "question": "Where, within three months of receipt of the notification referred to in, or within 30 days in the case of non-compliance with the prohibition of the AI practices referred to in, objections are raised by the market surveillance authority of a Member State to a measure taken by another market surveillance authority, or where the Commission considers the measure to be contrary to Union law, the Commission shall without undue delay enter into consultation with the market surveillance authority of the relevant Member State and the operator or operators, and shall evaluate the national measure.",
+   "ranks": {
+    "words": 11,
+    "vectors": 15,
+    "both 20": 10,
+    "both 50": 10,
+    "both 100": 10,
+    "both all": 10
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_82/par_1",
+   "target": [
+    "77",
+    "1"
+   ],
+   "language": "en",
+   "question": "Where, having performed an evaluation under, after consulting the relevant national public authority referred to in, the market surveillance authority of a Member State finds that although a high-risk AI system complies with this Regulation, it nevertheless presents a risk to the health or safety of persons, to fundamental rights, or to other aspects of public interest protection, it shall require the relevant operator to take all appropriate measures to ensure that the AI system concerned, when placed on the market or put into service, no longer presents that risk without undue delay, within a period it may prescribe.",
+   "ranks": {
+    "words": 70,
+    "vectors": 146,
+    "both 20": null,
+    "both 50": null,
+    "both 100": 108,
+    "both all": 92
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_88/par_2",
+   "target": [
+    "75",
+    "3"
+   ],
+   "language": "en",
+   "question": "Without prejudice to, market surveillance authorities may request the Commission to exercise the powers laid down in this Section, where that is necessary and proportionate to assist with the fulfilment of their tasks under this Regulation.",
+   "ranks": {
+    "words": 58,
+    "vectors": 45,
+    "both 20": null,
+    "both 50": 70,
+    "both 100": 34,
+    "both all": 40
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_91/par_3",
+   "target": [
+    "68",
+    "2"
+   ],
+   "language": "en",
+   "question": "Upon a duly substantiated request from the scientific panel, the Commission may issue a request for information to a provider of a general-purpose AI model, where the access to information is necessary and proportionate for the fulfilment of the tasks of the scientific panel under .",
+   "ranks": {
+    "words": 7,
+    "vectors": 13,
+    "both 20": 6,
+    "both 50": 6,
+    "both 100": 6,
+    "both all": 6
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_92/par_1",
+   "target": [
+    "90",
+    "1"
+   ],
+   "language": "en",
+   "question": "or (b) to investigate systemic risks at Union level of general-purpose AI models with systemic risk, in particular following a qualified alert from the scientific panel in accordance with, .",
+   "ranks": {
+    "words": 1,
+    "vectors": 1,
+    "both 20": 1,
+    "both 50": 1,
+    "both 100": 1,
+    "both all": 1
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_92/par_2",
+   "target": [
+    "68",
+    "2"
+   ],
+   "language": "en",
+   "question": "Independent experts appointed for this task shall meet the criteria outlined in .",
+   "ranks": {
+    "words": 7,
+    "vectors": 1,
+    "both 20": 3,
+    "both 50": 3,
+    "both 100": 3,
+    "both all": 3
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_92/par_6",
+   "target": [
+    "98",
+    "2"
+   ],
+   "language": "en",
+   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
+   "ranks": {
+    "words": 306,
+    "vectors": 45,
+    "both 20": null,
+    "both 50": 78,
+    "both 100": 84,
+    "both all": 93
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_97/par_2",
+   "target": [
+    "2",
+    "13"
+   ],
+   "language": "en",
+   "question": "The power to adopt delegated acts referred to in and shall be conferred on the Commission for a period of five years from 27 July 2026.",
+   "ranks": {
+    "words": 21,
+    "vectors": 13,
+    "both 20": 22,
+    "both 50": 9,
+    "both 100": 9,
+    "both all": 9
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_97/par_2",
+   "target": [
+    "30",
+    "2"
+   ],
+   "language": "en",
+   "question": "The power to adopt delegated acts referred to in and shall be conferred on the Commission for a period of five years from 27 July 2026.",
+   "ranks": {
+    "words": 8,
+    "vectors": 85,
+    "both 20": 15,
+    "both 50": 31,
+    "both 100": 29,
+    "both all": 29
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_99/par_4",
+   "target": [
+    "25",
+    "2"
+   ],
+   "language": "en",
+   "question": "(da) obligations of providers and operators pursuant to ;",
+   "ranks": {
+    "words": 95,
+    "vectors": 8,
+    "both 20": 15,
+    "both 50": 23,
+    "both 100": 14,
+    "both all": 14
+   }
+  },
+  {
+   "source": "02024R1689-20260727/art_99/par_4",
+   "target": [
+    "25",
+    "4"
+   ],
+   "language": "en",
+   "question": "(da) obligations of providers and operators pursuant to ;",
+   "ranks": {
+    "words": 158,
+    "vectors": 165,
+    "both 20": null,
+    "both 50": null,
+    "both 100": null,
+    "both all": 170
+   }
+  },
+  {
+   "source": "32024R1689/rct_41",
+   "target": [
+    "5",
+    "1"
+   ],
+   "language": "en",
+   "question": "In accordance with of Protocol No 22 on the position of Denmark, annexed to the TEU and to the TFEU, Denmark is not bound by rules laid down in, first subparagraph, to the extent it applies to the use of biometric categorisation systems for activities in the field of police cooperation and judicial cooperation in criminal matters, first subparagraph, to the extent it applies to the use of AI systems covered by that provision, first subparagraph, and of this Regulation adopted on the basis of TFEU, or subject to their application, which relate to the processing of personal data by the Member States when carrying out activities falling within the scope of or of Title V of Part Three of the TFEU.",
+   "ranks": {
+    "words": 18,
+    "vectors": 6,
+    "both 20": 9,
+    "both 50": 9,
+    "both 100": 9,
+    "both all": 9
+   }
+  }
+ ]
+}

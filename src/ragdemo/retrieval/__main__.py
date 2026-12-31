@@ -11,6 +11,11 @@ from ragdemo.models import Chunk
 from ragdemo.ports import Retriever
 from ragdemo.retrieval.dense import DenseRetriever
 from ragdemo.retrieval.fused import FusedRetriever
+from ragdemo.retrieval.settings import (
+    SEARCHES,
+    RetrievalSettings,
+    retrieval_settings,
+)
 from ragdemo.retrieval.sparse import SparseRetriever
 
 
@@ -26,35 +31,35 @@ def vector_search(config: Config, chunks: list[Chunk]) -> DenseRetriever:
     return DenseRetriever(client, configured_embedder(config), chunks)
 
 
-def build_retriever(config: Config, by: str) -> Retriever:
+def build_retriever(config: Config, settings: RetrievalSettings, by: str) -> Retriever:
     """Build only what the chosen search needs."""
     chunks = configured_chunks(config, configured_token_counter(config))
     if by == "words":
         return word_search(config, chunks)
     if by == "vectors":
         return vector_search(config, chunks)
-    retrieval = config.section("retrieval")
     return FusedRetriever(
         [word_search(config, chunks), vector_search(config, chunks)],
-        k=retrieval["fusion_k"],
-        depth=retrieval["fusion_depth"],
+        k=settings.fusion_k,
+        depth=settings.fusion_depth,
     )
 
 
 def main() -> None:
     """Print the best chunks for a question."""
     config = load_config()
+    settings = retrieval_settings(config)
     corpus = config.section("corpus")
     parser = ArgumentParser(prog="python -m ragdemo.retrieval")
     parser.add_argument("question")
     parser.add_argument(
         "--language", choices=corpus["languages"], default=corpus["primary_language"]
     )
-    parser.add_argument("--by", choices=["vectors", "words", "both"], default="both")
+    parser.add_argument("--by", choices=SEARCHES, default=settings.provider)
     parser.add_argument("--top", type=int, default=5)
     arguments = parser.parse_args()
 
-    retriever = build_retriever(config, arguments.by)
+    retriever = build_retriever(config, settings, arguments.by)
     print(f"\n{arguments.question}")
     hits = retriever.retrieve(arguments.question, arguments.language, arguments.top)
     for hit in hits:

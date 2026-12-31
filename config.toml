@@ -29,8 +29,8 @@ azure_dimension = 3072
 url = "http://qdrant:6333"
 
 [retrieval]
-# dense | sparse | fused
-provider = "fused"
+# words | vectors | both. The search command uses it unless --by says otherwise
+provider = "both"
 top_k = 20
 # Chunks each search hands over to the fusion. Must be at least top_k
 fusion_depth = 100

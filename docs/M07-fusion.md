@@ -83,7 +83,9 @@ Conditions:
   k = 60. It only serves to order the results of one question.
 - An empty list from one search leaves the order of the other as it was.
 
-The values are in `config.toml`: `fusion_k = 60` and `fusion_depth = 100`.
+The values are in `config.toml`: `fusion_k = 60` and `fusion_depth = 100`. They are
+checked before searching, and a value that does not fit is an error. `provider` in the
+same section says which search the command uses when it gets no `--by`.
 
 ## 4. Build log
 
@@ -217,8 +219,10 @@ What this says:
 - These questions are written in the language of the law. They say nothing about
   questions in everyday words, which is where the fusion failed above.
 
-These numbers are provisional. The script that extracted the citations is not in the
-repository, and nobody has checked the cases by hand.
+These numbers are provisional, because nobody has checked the cases by hand. A cited
+paragraph is not always the one that best answers the sentence. To calculate them again:
+`python -m ragdemo.evaluation`. Every case, with the position of its paragraph in each
+search, is in `results/citations.json`.
 
 ### Time
 
@@ -268,13 +272,13 @@ as a good result.
 ### Open
 
 - Whether the fusion improves on the vector search alone is not known.
-- Whether each search should hand over 20 or 100 is not settled. The data lean
-  towards 20.
+- Whether each search should hand over 20 or 100 is not settled. In the first 20
+  results the data lean towards 20, and in the first 5 slightly towards 100.
 - Both searches count the same. Giving more weight to one has not been tried.
 - k has the usual value, not adjusted to this law.
 - The 260 cases have been used to look at the choice between 20 and 100, so they are
   not a clean test of that choice.
-- The script of the 260 cases is not in the repository.
+- Nobody has checked the 260 cases by hand.
 
 ### State handed over
 

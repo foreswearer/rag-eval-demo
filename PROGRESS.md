@@ -205,6 +205,20 @@ the searches win every tie; the order of the law, which needs the full list of c
 **What if more results are asked for than each search hands over?**
 It is an error. Rejected: returning fewer results with no warning.
 
+### Reranking
+
+**Where does the comparison of the searches live?**
+In the repository, as a command that also writes every case to a file. Rejected: a
+script run once, whose numbers nobody else can check.
+
+**When are the values of the search checked?**
+Before searching, all of them together. Rejected: letting each part find out, which
+gives an error late, or a wrong result and no error.
+
+**Which names do the configuration and the command use for the searches?**
+The same ones: `words`, `vectors` and `both`. Rejected: `sparse`, `dense` and `fused` in
+one place and plain words in the other, as before.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -250,8 +264,8 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 
 The loan question of 2026-12-31 has a slightly different wording from the one of the
 day before. The positions come from two questions, so they do not measure the quality
-of the search. The percentages are provisional: the script that extracted the cases is
-not in the repository, and nobody has checked them by hand. No cost figure exists yet.
+of the search. The percentages are provisional, because nobody has checked the cases by
+hand. `python -m ragdemo.evaluation` calculates them again. No cost figure exists yet.
 
 ## Open items
 
@@ -261,7 +275,7 @@ not in the repository, and nobody has checked them by hand. No cost figure exist
 | Contents of `cross_references`: citations or chunk identifiers | interfaces |
 | Models for the reranker and the local generator | interfaces |
 | No dated prices in the configuration | interfaces |
-| Configuration values are not validated, only their sections | scaffold |
+| Only the values of the search are validated, not the rest of the configuration | scaffold |
 | Images are pinned by version tag, not by digest | scaffold |
 | Services have no readiness check | scaffold |
 | `top_k` and the reranker's `top_n` are both 20, so the reranker cannot recover a chunk ranked below 20 | scaffold |
@@ -287,7 +301,8 @@ not in the repository, and nobody has checked them by hand. No cost figure exist
 | Whether the fusion improves on the vector search alone | fusion |
 | Whether each search should hand over 20 or 100 chunks | fusion |
 | Both searches count the same in the fusion, and other weights have not been tried | fusion |
-| The script of the 260 cases is not in the repository | fusion |
+| Nobody has checked the 260 cases by hand, and a cited paragraph is not always the best answer | fusion |
+| The 260 cases are a development set, and there is no independent test set | fusion |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken
