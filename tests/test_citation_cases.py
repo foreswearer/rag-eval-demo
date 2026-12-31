@@ -1,5 +1,7 @@
 """The cases taken from the law, and the way they are counted."""
 
+import json
+
 import pytest
 
 from ragdemo.evaluation.citations import (
@@ -17,7 +19,7 @@ from ragdemo.evaluation.scoring import (
     without_source,
 )
 from ragdemo.models import Chunk, Hit, Language
-from tests.test_build import corpus_chunks
+from tests.test_build import ROOT, corpus_chunks
 
 
 @pytest.mark.parametrize(
@@ -65,6 +67,14 @@ def test_the_repeated_formula_is_not_a_question(language: Language) -> None:
     ]
     # The only one left also says what the implementing act is about
     assert sources == ["art_50/par_7"]
+
+
+def test_the_manual_review_judges_cases_that_exist() -> None:
+    review = json.loads((ROOT / "results/citation_review.json").read_text("utf-8"))
+    judged = {(case["source"], tuple(case["target"])) for case in review["cases"]}
+    cases = shared_cases(corpus_chunks(), ["en"])["en"]
+    assert len(judged) == 15
+    assert judged <= {(case.source, case.target) for case in cases}
 
 
 def hit(position: str, rank: int) -> Hit:

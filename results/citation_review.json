@@ -1,0 +1,158 @@
+{
+ "question": "Is the cited paragraph a good answer to the sentence?",
+ "read": "one-line summaries in English, written by an AI assistant",
+ "reviewer": "Ramiro Rego",
+ "sample": "the first 15 of random.Random(2026).sample(sorted citations, 30)",
+ "cases": [
+  {
+   "source": "02024R1689-20260727/art_112/par_4",
+   "target": [
+    "99",
+    "1"
+   ],
+   "sentence_read": "The state of the penalties, in particular fines, applied by Member States for breaking this law.",
+   "paragraph_read": "Member States must set penalties for breaking this law. They must be effective, proportionate and dissuasive.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_29/par_4",
+   "target": [
+    "28",
+    "8"
+   ],
+   "sentence_read": "Bodies that follow the unified assessment procedure send a single application to their notifying authority.",
+   "paragraph_read": "Authorities must let a body that applies under this law and a product law use a single application and a unified assessment.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "49",
+    "4"
+   ],
+   "sentence_read": "Providers of AI for law enforcement, migration or borders have registered their real-world testing in the secure non-public section of the EU database.",
+   "paragraph_read": "AI for law enforcement, migration and borders is registered in a secure non-public section of the EU database, with only certain data.",
+   "answer": "partly"
+  },
+  {
+   "source": "02024R1689-20260727/art_60/par_4/pnt_c",
+   "target": [
+    "49",
+    "5"
+   ],
+   "sentence_read": "The provider of a high-risk system of Annex III, point 2 (critical infrastructure) has registered its real-world testing.",
+   "paragraph_read": "High-risk systems of Annex III, point 2 (critical infrastructure) are registered at national level.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_3",
+   "target": [
+    "74",
+    "13"
+   ],
+   "sentence_read": "The AI Office may use the listed powers by simple request or by decision.",
+   "paragraph_read": "Market surveillance authorities get access to source code when it is necessary and other checks are not enough.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_88/par_2",
+   "target": [
+    "75",
+    "3"
+   ],
+   "sentence_read": "Market surveillance authorities may ask the Commission to use the powers of this Section, when they need it for their tasks.",
+   "paragraph_read": "If an authority cannot get information about a general-purpose model, it may ask the AI Office to obtain it.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_101/par_1",
+   "target": [
+    "93",
+    "3"
+   ],
+   "sentence_read": "The Commission also takes into account the commitments made, or those in codes of practice.",
+   "paragraph_read": "If a provider offers commitments to reduce a systemic risk, the Commission may make them binding and close the matter.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_21/par_2",
+   "target": [
+    "12",
+    "1"
+   ],
+   "sentence_read": "Providers must give an authority that asks access to the logs of their high-risk system.",
+   "paragraph_read": "High-risk systems must be able to record events (logs) automatically.",
+   "answer": "partly"
+  },
+  {
+   "source": "02024R1689-20260727/art_74/par_1",
+   "target": [
+    "2",
+    "1"
+   ],
+   "sentence_read": "In the EU regulation on product surveillance, \"economic operator\" includes all the operators of this law.",
+   "paragraph_read": "This law applies to providers, deployers, importers, distributors, product manufacturers, representatives and affected persons.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_75a/par_1",
+   "target": [
+    "75",
+    "1"
+   ],
+   "sentence_read": "When the AI Office supervises and enforces this law, it has all the powers of a market surveillance authority.",
+   "paragraph_read": "Only the AI Office supervises certain systems, with exceptions: those built on a general-purpose model of the same provider, and those in very large platforms or search engines.",
+   "answer": "partly"
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_3",
+   "target": [
+    "49",
+    "3"
+   ],
+   "sentence_read": "Deployers that are public authorities enter the data of Annex VIII, Section C in the EU database.",
+   "paragraph_read": "Before using a high-risk system, public authorities must register themselves and its use in the EU database.",
+   "answer": "yes"
+  },
+  {
+   "source": "02024R1689-20260727/art_50/par_7",
+   "target": [
+    "56",
+    "6"
+   ],
+   "sentence_read": "The Commission assesses whether following the codes of practice is enough to comply with certain obligations of this article.",
+   "paragraph_read": "The Commission and the Board monitor the codes of practice, and the Commission publishes whether they are adequate.",
+   "answer": "partly"
+  },
+  {
+   "source": "02024R1689-20260727/art_75d/par_2",
+   "target": [
+    "75c",
+    "1"
+   ],
+   "sentence_read": "Before a possible decision, operators may see the file of the AI Office, respecting business secrets.",
+   "paragraph_read": "If an operator does not comply, the AI Office adopts a decision that says so.",
+   "answer": "no"
+  },
+  {
+   "source": "02024R1689-20260727/art_71/par_4",
+   "target": [
+    "49",
+    "4"
+   ],
+   "sentence_read": "The information in the EU database is public and easy to use, except for one section.",
+   "paragraph_read": "AI for law enforcement, migration and borders is registered in a secure non-public section of the EU database, with only certain data.",
+   "answer": "partly"
+  },
+  {
+   "source": "02024R1689-20260727/art_69/par_2",
+   "target": [
+    "68",
+    "1"
+   ],
+   "sentence_read": "Member States may have to pay for the advice of the experts, at the same rates as the Commission.",
+   "paragraph_read": "The Commission sets up a scientific panel of independent experts to support enforcement.",
+   "answer": "no"
+  }
+ ]
+}

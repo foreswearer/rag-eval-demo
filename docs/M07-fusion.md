@@ -251,9 +251,25 @@ nearly all failures, so the percentages go up. With the 238 cases left:
 The conclusions are the same: no difference is proven. But the data no longer lean
 towards 20 or against the fusion. Most of that came from the bad cases.
 
-These numbers are provisional, because nobody has checked the remaining cases by hand. A
-cited paragraph is not always the one that best answers the sentence. To calculate them
-again: `python -m ragdemo.evaluation`. Every case, with the position of its paragraph in
+### Is the cited paragraph a good answer?
+
+I judged 15 of the 119 citations, drawn at random, without seeing where the search had
+placed each paragraph. I read a one-line summary of each side, written by an AI
+assistant, with the full text one click away.
+
+| Answer | Citations | Percentage | 95% interval |
+|---|---|---|---|
+| Yes | 8 | 53% | 30% to 75% |
+| Partly | 5 | 33% | 15% to 58% |
+| No | 2 | 13% | 4% to 38% |
+
+The limit was set before the review: with 20% or more of "no", these cases would not be
+used to decide on a reranker. They pass, but with 15 citations the interval does not
+exclude a real value above 20%. No case was removed because of these answers. They are in
+`results/citation_review.json`.
+
+So these cases compare options, and a percentage of 50% does not mean that half of the
+answers are wrong. To calculate the numbers again: `python -m ragdemo.evaluation`. Every case, with the position of its paragraph in
 each search, is in `results/citations.json`.
 
 ### Time
@@ -310,7 +326,7 @@ as a good result.
 - k has the usual value, not adjusted to this law.
 - The 260 cases have been used to look at the choice between 20 and 100, so they are
   not a clean test of that choice.
-- Nobody has checked by hand the 238 cases that are left.
+- Only 15 of the 119 citations have been judged by hand, and by one person.
 
 ### State handed over
 

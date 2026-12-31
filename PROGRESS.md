@@ -270,12 +270,13 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Without them, first 20: words, vectors, fusion, 119 cases | 49.6%, 49.6%, 49.6% | 2026-12-31 | laptop, English |
 | Without them, fusion minus vectors, 95% interval | -5.3 to +6.7 points | 2026-12-31 | laptop, both languages |
 | Without them, fusion with 100 minus fusion with 20, 95% interval | -4.4 to +2.5 points | 2026-12-31 | laptop, both languages |
+| Manual review of 15 citations: good answer, partly, no | 8, 5, 2 | 2026-12-31 | by hand |
 | One search by words, by vectors, with the fusion, median | 0.9, 34.9, 35.1 ms | 2026-12-31 | laptop |
 
 The loan question of 2026-12-31 has a slightly different wording from the one of the
 day before. The positions come from two questions, so they do not measure the quality
-of the search. The percentages are provisional, because nobody has checked the cases by
-hand. `python -m ragdemo.evaluation` calculates them again. No cost figure exists yet.
+of the search. The percentages are provisional: only 15 of the citations have been
+judged by hand. `python -m ragdemo.evaluation` calculates them again. No cost figure exists yet.
 
 ## Open items
 
@@ -311,7 +312,7 @@ hand. `python -m ragdemo.evaluation` calculates them again. No cost figure exist
 | Whether the fusion improves on the vector search alone | fusion |
 | Whether each search should hand over 20 or 100 chunks | fusion |
 | Both searches count the same in the fusion, and other weights have not been tried | fusion |
-| Nobody has checked by hand the 238 cases that are left, and a cited paragraph is not always the best answer | fusion |
+| Only 15 of the 119 citations have been judged by hand, and by one person | fusion |
 | The 238 cases are a development set, and there is no independent test set | fusion |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
