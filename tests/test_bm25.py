@@ -57,6 +57,12 @@ def test_scores_of_the_words_add_up() -> None:
         assert both[position] == pytest.approx(parts)
 
 
+def test_a_word_repeated_in_the_question_counts_each_time() -> None:
+    texts = ["loan bank", "risk"]
+    once, twice = scores(texts, "loan"), scores(texts, "loan loan")
+    assert twice == {0: pytest.approx(2 * once[0])}
+
+
 def test_texts_without_any_word_of_the_question_are_left_out() -> None:
     assert set(scores(["loan", "risk"], "loan")) == {0}
     assert scores(["loan", "risk"], "giraffe") == {}

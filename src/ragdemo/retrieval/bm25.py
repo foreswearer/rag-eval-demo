@@ -17,6 +17,8 @@ def bm25_scores(
 ) -> dict[int, float]:
     """Score every text that contains at least one word of the question.
 
+    A word written twice in the question counts twice, as in standard BM25.
+
     k1 sets how much repeating a word helps. b sets how much length is corrected,
     from 0 (nothing) to 1 (in full).
     """
