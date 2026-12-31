@@ -30,18 +30,35 @@ CITATION: dict[Language, re.Pattern[str]] = {
     ),
 }
 
-# What follows a citation of another law, such as "of Regulation (EU) 2016/679"
+# What follows a citation of another law, such as "of Regulation (EU) 2016/679",
+# "of that Regulation" or "thereof"
 OTHER_LAW: dict[Language, re.Pattern[str]] = {
     "en": re.compile(
         r"[^.;]{0,70}?\b(?:of|to|in) (?:Council |Commission )?"
         r"(?:Implementing |Delegated )?"
         r"(?:Regulation|Directive|Decision|the Charter|the Treaty|TEU|TFEU)"
         r"|[^.;]{0,25}(?:TEU|TFEU)"
+        r"|[^.;]{0,70}?(?:\bof that (?:Regulation|Directive)|\bthereof)\b"
     ),
     "es": re.compile(
         r"[^.;]{0,70}?\b(?:del|de la|de los|de las) "
         r"(?:Reglamento \(|Reglamento de|Directiva|Decisión|Carta|Tratado|TUE|TFUE)"
         r"|[^.;]{0,25}(?:TUE|TFUE)"
+        r"|[^.;]{0,70}?\bde dich[oa] (?:Reglamento|Directiva)\b"
+    ),
+}
+
+# A closing sentence repeated across the law. It is the same whatever the subject,
+# so without its citation it asks nothing
+FORMULA: dict[Language, re.Pattern[str]] = {
+    "en": re.compile(
+        r"(?:Those|That|The) implementing acts? .{0,80}?"
+        r"shall be adopted in accordance with the examination procedure"
+    ),
+    "es": re.compile(
+        r"(?:Dichos?|Los) actos? de ejecución .{0,80}?"
+        r"se adoptarán? (?:de conformidad con el|con arreglo al) "
+        r"procedimiento de examen"
     ),
 }
 
@@ -113,7 +130,7 @@ def cases_in(chunks: Sequence[Chunk], language: Language) -> list[CitationCase]:
         for sentence in re.split(r"(?<=[.;:])\s+", chunk.text):
             cited = cited_places(sentence, language)
             # A sentence that lists many paragraphs is not a question about any
-            if len(cited) > 2:
+            if len(cited) > 2 or FORMULA[language].match(sentence):
                 continue
             question = without_places(sentence, language)
             for target in (cited & existing) - {place_of(chunk.chunk_id)}:

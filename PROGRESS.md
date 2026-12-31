@@ -196,7 +196,7 @@ on different scales and would need a conversion that one unusual score can disto
 **How many chunks does each search hand over?**
 100, to keep the best 20. Rejected: 20, which loses a chunk that is decent in both
 lists; all of them, which brings the whole law out of Qdrant for every question. The
-measurements lean towards 20 without proving it.
+first measurement leaned towards 20 without proving it, mostly because of bad cases.
 
 **What happens when two chunks get the same points?**
 The identifier of the chunk decides. Rejected: deciding nothing, which would let one of
@@ -210,6 +210,11 @@ It is an error. Rejected: returning fewer results with no warning.
 **Where does the comparison of the searches live?**
 In the repository, as a command that also writes every case to a file. Rejected: a
 script run once, whose numbers nobody else can check.
+
+**What happens to a bad case?**
+It is removed by a written rule about its text, and the numbers before and after are
+published. Rejected: removing cases one by one, which could end up removing the failures;
+keeping citations known to be wrong.
 
 **When are the values of the search checked?**
 Before searching, all of them together. Rejected: letting each part find out, which
@@ -260,6 +265,11 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Cited paragraph in the first 20: words, vectors, fusion, 130 cases | 45.4%, 46.9%, 46.2% | 2026-12-31 | laptop, English |
 | Fusion minus vectors in the first 20, 95% interval | -8.8 to +3.2 points | 2026-12-31 | laptop, both languages |
 | Fusion with 100 from each search minus fusion with 20, 95% interval | -7.3 to +0.4 points | 2026-12-31 | laptop, both languages |
+| Citations removed from the 130: closing formula, another law | 8, 3 | 2026-12-31 | corpus files |
+| Without them, first 20: words, vectors, fusion, 119 cases | 46.2%, 49.6%, 51.3% | 2026-12-31 | laptop, Spanish |
+| Without them, first 20: words, vectors, fusion, 119 cases | 49.6%, 49.6%, 49.6% | 2026-12-31 | laptop, English |
+| Without them, fusion minus vectors, 95% interval | -5.3 to +6.7 points | 2026-12-31 | laptop, both languages |
+| Without them, fusion with 100 minus fusion with 20, 95% interval | -4.4 to +2.5 points | 2026-12-31 | laptop, both languages |
 | One search by words, by vectors, with the fusion, median | 0.9, 34.9, 35.1 ms | 2026-12-31 | laptop |
 
 The loan question of 2026-12-31 has a slightly different wording from the one of the
@@ -301,8 +311,8 @@ hand. `python -m ragdemo.evaluation` calculates them again. No cost figure exist
 | Whether the fusion improves on the vector search alone | fusion |
 | Whether each search should hand over 20 or 100 chunks | fusion |
 | Both searches count the same in the fusion, and other weights have not been tried | fusion |
-| Nobody has checked the 260 cases by hand, and a cited paragraph is not always the best answer | fusion |
-| The 260 cases are a development set, and there is no independent test set | fusion |
+| Nobody has checked by hand the 238 cases that are left, and a cited paragraph is not always the best answer | fusion |
+| The 238 cases are a development set, and there is no independent test set | fusion |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken

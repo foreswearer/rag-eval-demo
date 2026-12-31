@@ -219,10 +219,42 @@ What this says:
 - These questions are written in the language of the law. They say nothing about
   questions in everyday words, which is where the fusion failed above.
 
-These numbers are provisional, because nobody has checked the cases by hand. A cited
-paragraph is not always the one that best answers the sentence. To calculate them again:
-`python -m ragdemo.evaluation`. Every case, with the position of its paragraph in each
-search, is in `results/citations.json`.
+### The same comparison without 11 bad cases
+
+A later look at the cases found two defects, and 11 of the 130 citations were removed:
+
+- **8 closing sentences that ask nothing**, such as "Those implementing acts shall be
+  adopted in accordance with the examination procedure referred to in". The sentence is
+  the same whatever the subject.
+- **3 citations of another law**, such as "Article 12(1) of that Regulation", which had
+  been taken for this one.
+
+Both rules look only at the text of the sentence, never at the position of the answer.
+But the rules were written after seeing some positions, and the removed cases were
+nearly all failures, so the percentages go up. With the 238 cases left:
+
+| | Spanish, 5 | 10 | 20 | English, 5 | 10 | 20 |
+|---|---|---|---|---|---|---|
+| Words | 24.4 | 36.1 | 46.2 | 26.1 | 36.1 | 49.6 |
+| Vectors | 29.4 | 37.0 | 49.6 | 26.1 | 35.3 | 49.6 |
+| Fusion, 20 each | 28.6 | 40.3 | 49.6 | 31.9 | 38.7 | 52.9 |
+| Fusion, 50 each | 30.3 | 37.8 | 48.7 | 33.6 | 40.3 | 48.7 |
+| Fusion, 100 each | 30.3 | 37.8 | 51.3 | 33.6 | 40.3 | 49.6 |
+| Fusion, all | 30.3 | 37.8 | 52.1 | 33.6 | 40.3 | 50.4 |
+
+| Fusion with 100 against | Finds, and the other does not | Loses | Difference in points | 95% interval |
+|---|---|---|---|---|
+| Fusion with 20 | 8 | 10 | -0.8 | -4.4 to +2.5 |
+| Words | 18 | 12 | +2.5 | -2.9 to +7.9 |
+| Vectors | 19 | 17 | +0.8 | -5.3 to +6.7 |
+
+The conclusions are the same: no difference is proven. But the data no longer lean
+towards 20 or against the fusion. Most of that came from the bad cases.
+
+These numbers are provisional, because nobody has checked the remaining cases by hand. A
+cited paragraph is not always the one that best answers the sentence. To calculate them
+again: `python -m ragdemo.evaluation`. Every case, with the position of its paragraph in
+each search, is in `results/citations.json`.
 
 ### Time
 
@@ -245,8 +277,8 @@ results, and I accept that.
 
 **Does the fusion improve the search?**
 
-I have not been able to show it. On 260 cases taken from the citations of the law, it
-finds slightly fewer than the vector search alone in the first 20, and the interval
+I have not been able to show it. On 238 cases taken from the citations of the law, it
+finds about as many as the vector search alone in the first 20, and the interval
 includes zero. I published it as it is. I keep the fusion as a hypothesis, because
 those cases use the language of the law, and each search can still be used alone.
 
@@ -272,13 +304,13 @@ as a good result.
 ### Open
 
 - Whether the fusion improves on the vector search alone is not known.
-- Whether each search should hand over 20 or 100 is not settled. In the first 20
-  results the data lean towards 20, and in the first 5 slightly towards 100.
+- Whether each search should hand over 20 or 100 is not settled. Without the bad cases,
+  the data do not lean towards either.
 - Both searches count the same. Giving more weight to one has not been tried.
 - k has the usual value, not adjusted to this law.
 - The 260 cases have been used to look at the choice between 20 and 100, so they are
   not a clean test of that choice.
-- Nobody has checked the 260 cases by hand.
+- Nobody has checked by hand the 238 cases that are left.
 
 ### State handed over
 

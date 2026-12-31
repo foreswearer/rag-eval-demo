@@ -19,23 +19,6 @@
  },
  "cases": [
   {
-   "source": "02024R1689-20260727/anx_I/sct_B/pnt_20",
-   "target": [
-    "2",
-    "1"
-   ],
-   "language": "es",
-   "question": "1), en la medida en que afecte al diseño, la producción y la introducción en el mercado de aeronaves a que se refiere el, por lo que respecta a las aeronaves no tripuladas y sus motores, hélices, componentes y equipos para controlarlas a distancia",
-   "ranks": {
-    "words": 450,
-    "vectors": 2,
-    "both 20": 5,
-    "both 50": 12,
-    "both 100": 24,
-    "both all": 31
-   }
-  },
-  {
    "source": "02024R1689-20260727/anx_II",
    "target": [
     "5",
@@ -271,23 +254,6 @@
     "both 50": null,
     "both 100": 111,
     "both all": 72
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_101/par_6",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
-   "ranks": {
-    "words": 198,
-    "vectors": 10,
-    "both 20": 18,
-    "both 50": 27,
-    "both 100": 46,
-    "both all": 34
    }
   },
   {
@@ -818,23 +784,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_37/par_4",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dicho acto de ejecución se adoptará con arreglo al procedimiento de examen contemplado en el, .",
-   "ranks": {
-    "words": 92,
-    "vectors": 10,
-    "both 20": 17,
-    "both 50": 21,
-    "both 100": 11,
-    "both all": 11
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_4/par_2",
    "target": [
     "62",
@@ -852,23 +801,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_41/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Los actos de ejecución a que se refiere el párrafo primero del presente apartado se adoptarán de conformidad con el procedimiento de examen contemplado en el, .",
-   "ranks": {
-    "words": 118,
-    "vectors": 6,
-    "both 20": 9,
-    "both 50": 18,
-    "both 100": 38,
-    "both all": 23
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_42/par_1",
    "target": [
     "10",
@@ -883,23 +815,6 @@
     "both 50": 2,
     "both 100": 2,
     "both all": 2
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_42/par_3",
-   "target": [
-    "12",
-    "1"
-   ],
-   "language": "es",
-   "question": "Cuando un sistema de IA de alto riesgo entre en el ámbito de aplicación del Reglamento (UE) 2024/2847 y se cumplan las condiciones establecidas en el, de dicho Reglamento, se considerará que dicho sistema cumple los requisitos de ciberseguridad establecidos en el del presente Reglamento.",
-   "ranks": {
-    "words": 708,
-    "vectors": 663,
-    "both 20": null,
-    "both 50": null,
-    "both 100": null,
-    "both all": 749
    }
   },
   {
@@ -1124,23 +1039,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_56/par_9",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
-   "ranks": {
-    "words": 198,
-    "vectors": 11,
-    "both 20": 18,
-    "both 50": 27,
-    "both 100": 46,
-    "both all": 35
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_57/par_17",
    "target": [
     "62",
@@ -1175,23 +1073,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_58/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
-   "ranks": {
-    "words": 198,
-    "vectors": 10,
-    "both 20": 18,
-    "both 50": 27,
-    "both 100": 46,
-    "both all": 34
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_6/par_4",
    "target": [
     "49",
@@ -1223,23 +1104,6 @@
     "both 50": 10,
     "both 100": 10,
     "both all": 10
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_60/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
-   "ranks": {
-    "words": 198,
-    "vectors": 11,
-    "both 20": 18,
-    "both 50": 27,
-    "both 100": 46,
-    "both all": 34
    }
   },
   {
@@ -1325,23 +1189,6 @@
     "both 50": 3,
     "both 100": 3,
     "both all": 3
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_68/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dicho acto de ejecución se adoptará de conformidad con el procedimiento de examen a que se refiere el, .",
-   "ranks": {
-    "words": 166,
-    "vectors": 10,
-    "both 20": 17,
-    "both 50": 22,
-    "both 100": 37,
-    "both all": 25
    }
   },
   {
@@ -1478,23 +1325,6 @@
     "both 50": 20,
     "both 100": 33,
     "both all": 40
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_74/par_5",
-   "target": [
-    "14",
-    "4"
-   ],
-   "language": "es",
-   "question": "Sin perjuicio de los poderes de las autoridades de vigilancia del mercado en virtud del del Reglamento (UE) 2019/1020, a efectos de garantizar la ejecución efectiva del presente Reglamento, las autoridades de vigilancia del mercado podrán ejercer a distancia los poderes a que se refiere el, de dicho Reglamento, según proceda.",
-   "ranks": {
-    "words": 585,
-    "vectors": 536,
-    "both 20": null,
-    "both 50": null,
-    "both 100": null,
-    "both all": 591
    }
   },
   {
@@ -2127,23 +1957,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_92/par_6",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "es",
-   "question": "Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el, .",
-   "ranks": {
-    "words": 198,
-    "vectors": 10,
-    "both 20": 18,
-    "both 50": 27,
-    "both 100": 46,
-    "both all": 34
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_97/par_2",
    "target": [
     "2",
@@ -2226,23 +2039,6 @@
     "both 50": 14,
     "both 100": 15,
     "both all": 15
-   }
-  },
-  {
-   "source": "02024R1689-20260727/anx_I/sct_B/pnt_20",
-   "target": [
-    "2",
-    "1"
-   ],
-   "language": "en",
-   "question": "1), in so far as the design, production and placing on the market of aircrafts referred to in, thereof, where it concerns unmanned aircraft and their engines, propellers, parts and equipment to control them remotely, are concerned;",
-   "ranks": {
-    "words": 25,
-    "vectors": 38,
-    "both 20": null,
-    "both 50": 8,
-    "both 100": 9,
-    "both all": 9
    }
   },
   {
@@ -2481,23 +2277,6 @@
     "both 50": null,
     "both 100": 99,
     "both all": 60
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_101/par_6",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 306,
-    "vectors": 45,
-    "both 20": null,
-    "both 50": 78,
-    "both 100": 84,
-    "both all": 93
    }
   },
   {
@@ -3028,23 +2807,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_37/par_4",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "That implementing act shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 300,
-    "vectors": 19,
-    "both 20": 34,
-    "both 50": 40,
-    "both 100": 57,
-    "both all": 52
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_4/par_2",
    "target": [
     "62",
@@ -3062,23 +2824,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_41/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "The implementing acts referred to in the first subparagraph of this paragraph shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 160,
-    "vectors": 30,
-    "both 20": null,
-    "both 50": 56,
-    "both 100": 70,
-    "both all": 45
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_42/par_1",
    "target": [
     "10",
@@ -3093,23 +2838,6 @@
     "both 50": 2,
     "both 100": 2,
     "both all": 2
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_42/par_3",
-   "target": [
-    "12",
-    "1"
-   ],
-   "language": "en",
-   "question": "Where high-risk AI systems fall within the scope of Regulation (EU) 2024/2847 and the conditions laid down in of that Regulation are fulfilled, such systems shall be deemed to comply with the cybersecurity requirements set out in of this Regulation.",
-   "ranks": {
-    "words": 790,
-    "vectors": 598,
-    "both 20": null,
-    "both 50": null,
-    "both 100": null,
-    "both all": 739
    }
   },
   {
@@ -3334,23 +3062,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_56/par_9",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 306,
-    "vectors": 45,
-    "both 20": null,
-    "both 50": 78,
-    "both 100": 84,
-    "both all": 93
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_57/par_17",
    "target": [
     "62",
@@ -3385,23 +3096,6 @@
    }
   },
   {
-   "source": "02024R1689-20260727/art_58/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 306,
-    "vectors": 45,
-    "both 20": null,
-    "both 50": 78,
-    "both 100": 84,
-    "both all": 93
-   }
-  },
-  {
    "source": "02024R1689-20260727/art_6/par_4",
    "target": [
     "49",
@@ -3433,23 +3127,6 @@
     "both 50": 47,
     "both 100": 24,
     "both all": 24
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_60/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 306,
-    "vectors": 46,
-    "both 20": null,
-    "both 50": 79,
-    "both 100": 85,
-    "both all": 93
    }
   },
   {
@@ -3535,23 +3212,6 @@
     "both 50": 3,
     "both 100": 3,
     "both all": 3
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_68/par_1",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "That implementing act shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 300,
-    "vectors": 20,
-    "both 20": 35,
-    "both 50": 40,
-    "both 100": 57,
-    "both all": 55
    }
   },
   {
@@ -3688,23 +3348,6 @@
     "both 50": null,
     "both 100": 103,
     "both all": 147
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_74/par_5",
-   "target": [
-    "14",
-    "4"
-   ],
-   "language": "en",
-   "question": "Without prejudice to the powers of market surveillance authorities under of Regulation (EU) 2019/1020, for the purpose of ensuring the effective enforcement of this Regulation, market surveillance authorities may exercise the powers referred to in, of that Regulation remotely, as appropriate.",
-   "ranks": {
-    "words": 766,
-    "vectors": 418,
-    "both 20": null,
-    "both 50": null,
-    "both 100": null,
-    "both all": 559
    }
   },
   {
@@ -4334,23 +3977,6 @@
     "both 50": 3,
     "both 100": 3,
     "both all": 3
-   }
-  },
-  {
-   "source": "02024R1689-20260727/art_92/par_6",
-   "target": [
-    "98",
-    "2"
-   ],
-   "language": "en",
-   "question": "Those implementing acts shall be adopted in accordance with the examination procedure referred to in .",
-   "ranks": {
-    "words": 306,
-    "vectors": 45,
-    "both 20": null,
-    "both 50": 78,
-    "both 100": 84,
-    "both all": 93
    }
   },
   {

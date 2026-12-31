@@ -109,9 +109,9 @@ search, but they show how each one fails. The documents of the
 
 The fusion joins both lists using only the position of each chunk, because their
 scores are on different scales. **It has not been shown to improve on the vector
-search alone.** In a provisional test with 130 citations of the law, in both languages,
-it found the cited paragraph in the first 20 results in 47% of the cases, against 50%
-for the vectors and 44% for the words. The differences are within the margin of error.
+search alone.** In a provisional test with 119 citations of the law, in both languages,
+it found the cited paragraph in the first 20 results in 50% of the cases, the same as
+the vectors, against 48% for the words. The differences are within the margin of error.
 These cases helped to choose values of the configuration, so they are a development set:
 they compare options, but do not say how good the system is.
 The [fusion document](docs/M07-fusion.md) has the details.
