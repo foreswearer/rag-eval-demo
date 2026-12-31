@@ -19,7 +19,7 @@ CORPUS = load_config(ROOT / "config.toml").section("corpus")
     [
         ("The Bank", ["the", "bank"]),
         ("crédito", ["credito"]),
-        ("tamaño", ["tamano"]),
+        ("TAMAÑO", ["tamaño"]),
         ("high-risk AI", ["high", "risk", "ai"]),
         ("Article 6(3), point (a)", ["article", "6", "3", "point", "a"]),
         ("not the risk", ["not", "the", "risk"]),
