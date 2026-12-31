@@ -193,6 +193,20 @@ Models are downloaded once, into `data/models/`, which is not committed.
 
 In VS Code, "Reopen in Container" opens the same environment.
 
+### With an Intel GPU
+
+Optional, for Windows with WSL2. The models run on the GPU, and the commands above do not
+change:
+
+```bash
+echo "COMPOSE_FILE=compose.yaml:compose.gpu.yaml" >> .env
+docker compose up -d --build
+```
+
+To go back to the CPU, remove that line and run `docker compose up -d`. If the GPU is not
+found, the program fails instead of using the CPU without saying so. VS Code always opens
+the CPU environment.
+
 Every push builds this development image on GitHub and runs ruff, mypy and
 the tests inside it.
 

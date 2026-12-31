@@ -48,7 +48,8 @@ wheel of the pinned version to compute its hash.
 **Where does PyTorch run?**
 On the CPU. The default Linux build brings the CUDA libraries, useless without
 an NVIDIA card. Rejected as baseline: the Intel GPU build, which needs a second
-lock file and hardware that GitHub runners do not have.
+lock file and hardware that GitHub runners do not have. It was added later as an option,
+described in the README.
 
 **Where does GitHub check the code?**
 Inside the development image. Rejected: Python installed on the runner. It is
@@ -294,10 +295,10 @@ need the dependencies.
 **Your laptop has an Intel GPU that PyTorch supports. Why use the CPU?**
 
 Because the baseline has to run where others can repeat it, and GitHub runners
-have no such GPU. It would also need a second lock file. I have not measured the
-gain, so I do not claim that it is small. If it is measured, the device will be
-an explicit setting that fails when it is missing, because a silent fallback
-would publish CPU times as GPU times.
+have no such GPU. It would also need a second lock file. I added the GPU
+later, when a test with matrices was 7 times faster on it. The CPU is still the
+default, and the program fails if the GPU is asked for and missing, because a silent
+fallback would publish CPU times as GPU times.
 
 ## 8. Points to defend
 

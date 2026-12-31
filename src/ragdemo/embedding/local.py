@@ -59,7 +59,7 @@ class LocalEmbedder:
                 )
 
 
-def load_local_embedder(model: str, revision: str) -> LocalEmbedder:
-    """Load the model on the CPU. The first time, it downloads 1.1 GB."""
-    loaded = SentenceTransformer(model, revision=revision, device="cpu")
+def load_local_embedder(model: str, revision: str, device: str) -> LocalEmbedder:
+    """Load the model on this device. The first time, it downloads 1.1 GB."""
+    loaded = SentenceTransformer(model, revision=revision, device=device)
     return LocalEmbedder(loaded, f"{model}@{revision}")

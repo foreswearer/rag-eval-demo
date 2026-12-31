@@ -1,0 +1,6 @@
+# The same program with PyTorch for Intel GPUs, called XPU.
+# requirements-gpu.txt starts as a copy of requirements.txt before it is compiled,
+# so every other package keeps the same version.
+-r requirements.in
+--extra-index-url https://download.pytorch.org/whl/xpu
+torch==2.16.0+xpu

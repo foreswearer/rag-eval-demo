@@ -1,0 +1,15 @@
+# Changes to compose.yaml for an Intel GPU under WSL2. To use it always, write in .env:
+#   COMPOSE_FILE=compose.yaml:compose.gpu.yaml
+services:
+  dev:
+    image: ragdemo-gpu
+    build:
+      dockerfile: .devcontainer/Dockerfile.gpu
+    environment:
+      RAGDEMO_DEVICE: xpu
+      LD_LIBRARY_PATH: /usr/lib/wsl/lib
+    # The GPU of Windows, and the libraries to reach it
+    devices:
+      - /dev/dxg
+    volumes:
+      - /usr/lib/wsl:/usr/lib/wsl

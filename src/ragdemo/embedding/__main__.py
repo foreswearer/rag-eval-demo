@@ -6,6 +6,7 @@ import torch
 
 from ragdemo.chunking.corpus import configured_chunks, configured_token_counter
 from ragdemo.config import load_config
+from ragdemo.device import configured_device
 from ragdemo.embedding.local import load_local_embedder
 
 
@@ -16,9 +17,12 @@ def main() -> None:
     chunks = configured_chunks(config, count_tokens)
     section = config.section("embedder")
     start = perf_counter()
-    embedder = load_local_embedder(section["local_model"], section["local_revision"])
+    device = configured_device()
+    embedder = load_local_embedder(
+        section["local_model"], section["local_revision"], device
+    )
     print(f"model loaded in {perf_counter() - start:.1f} s")
-    print(f"{torch.get_num_threads()} CPU threads, dimension {embedder.dimension}")
+    print(f"device {device}, {torch.get_num_threads()} CPU threads")
     # The first run of a model is slower, so it stays out of the measurement
     embedder.embed_query("warm up")
     for language in config.section("corpus")["languages"]:

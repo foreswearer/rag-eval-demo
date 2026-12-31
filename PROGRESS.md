@@ -220,6 +220,21 @@ keeping citations known to be wrong.
 Before searching, all of them together. Rejected: letting each part find out, which
 gives an error late, or a wrong result and no error.
 
+**Where do the models run?**
+On the CPU by default, and on an Intel GPU when the environment says so. A first test
+with plain matrices was 7 times faster on the GPU. This revises the earlier choice of
+the CPU alone. Rejected: only the GPU, which GitHub and most readers do not have;
+changing to the CPU in silence when the GPU is missing, which would publish CPU times as
+GPU times.
+
+**Where is the device chosen?**
+In an environment variable, because it belongs to the machine. Rejected: `config.toml`,
+which describes the pipeline and is the same for everyone.
+
+**How are two PyTorch builds kept in step?**
+With two version lists that a test compares: only PyTorch and its GPU libraries can
+differ. Rejected: one list, which cannot choose between two builds of one package.
+
 **Which names do the configuration and the command use for the searches?**
 The same ones: `words`, `vectors` and `both`. Rejected: `sparse`, `dense` and `fused` in
 one place and plain words in the other, as before.
@@ -251,6 +266,7 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Local model over all the chunks, Spanish and English | 140.7 s, 117.2 s | 2026-12-29 | laptop, CPU, 8 threads |
 | Chunks per second, Spanish and English | 7.4, 8.9 | 2026-12-29 | laptop, CPU, 8 threads |
 | Loading the local model | 3.4 s | 2026-12-29 | laptop, CPU |
+| 50 products of matrices of 2048 by 2048, CPU and GPU | 3.80 s, 0.52 s | 2026-12-31 | laptop, Intel Arc 140V |
 | Records stored in Qdrant per language | 1,039 | 2026-12-30 | laptop |
 | Position of the right passage, a loan question in everyday words | 68 | 2026-12-30 | laptop, Spanish |
 | Position of the same passage, asked in the words of the law | 19 | 2026-12-30 | laptop, Spanish |

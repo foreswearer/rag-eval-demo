@@ -1,0 +1,32 @@
+# Development image for a laptop with an Intel GPU, under Windows and WSL2.
+# Optional: the project runs without it, and GitHub uses the other Dockerfile.
+# Ubuntu, because Intel publishes its GPU libraries for it and not for Debian.
+FROM ubuntu:26.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        ca-certificates git openssh-client software-properties-common \
+    && add-apt-repository -y ppa:kobuk-team/intel-graphics \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends libze1 intel-opencl-icd \
+    && (apt-get install -y --no-install-recommends intel-level-zero-gpu \
+        || apt-get install -y --no-install-recommends libze-intel-gpu1) \
+    && rm -rf /var/lib/apt/lists/*
+
+# Ubuntu 26.04 has a newer Python, so uv installs the version of the project
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
+ENV UV_PYTHON_INSTALL_DIR=/opt/python UV_NO_CACHE=1 VIRTUAL_ENV=/opt/venv
+RUN uv venv --python 3.12 /opt/venv
+ENV PATH=/opt/venv/bin:$PATH
+
+WORKDIR /tmp/requirements
+COPY requirements-gpu.txt ./
+RUN uv pip install --require-hashes --index-strategy unsafe-best-match \
+    -r requirements-gpu.txt
+COPY requirements-dev.txt ./
+RUN uv pip install --require-hashes -r requirements-dev.txt
+
+# Same uid as the default WSL2 user. The Ubuntu image may already have it
+RUN id 1000 || useradd --create-home --uid 1000 --shell /bin/bash dev
+USER 1000
