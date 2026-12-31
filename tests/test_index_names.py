@@ -3,7 +3,9 @@
 from dataclasses import replace
 
 import pytest
+from qdrant_client.models import Distance
 
+from ragdemo.indexing import names
 from ragdemo.indexing.names import index_name
 from ragdemo.models import Chunk
 
@@ -39,6 +41,12 @@ def test_any_change_gives_another_name(
     chunk: Chunk, model: str, dimension: int
 ) -> None:
     assert index_name([chunk], model, dimension) != index_name([CHUNK], MODEL, 768)
+
+
+def test_another_distance_gives_another_name(monkeypatch: pytest.MonkeyPatch) -> None:
+    before = index_name([CHUNK], MODEL, 768)
+    monkeypatch.setattr(names, "DISTANCE", Distance.DOT)
+    assert index_name([CHUNK], MODEL, 768) != before
 
 
 def test_two_languages_or_none_are_an_error() -> None:

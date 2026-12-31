@@ -5,13 +5,18 @@ import json
 from collections.abc import Sequence
 from dataclasses import asdict
 
+from qdrant_client.models import Distance
+
 from ragdemo.models import Chunk
+
+# Qdrant normalises the vectors, whichever model they come from
+DISTANCE = Distance.COSINE
 
 
 def index_name(chunks: Sequence[Chunk], model_id: str, dimension: int) -> str:
     """Language, model and a fingerprint of everything that was indexed.
 
-    A different text, model version or vector length gives a different name.
+    A different text, model version, vector length or distance gives a different name.
     """
     languages = {chunk.language for chunk in chunks}
     if len(languages) != 1:
@@ -19,6 +24,7 @@ def index_name(chunks: Sequence[Chunk], model_id: str, dimension: int) -> str:
     contents = {
         "model": model_id,
         "dimension": dimension,
+        "distance": DISTANCE.value,
         "chunks": [asdict(chunk) for chunk in chunks],
     }
     raw = json.dumps(contents, ensure_ascii=False, sort_keys=True).encode("utf-8")

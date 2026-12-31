@@ -5,9 +5,9 @@ from dataclasses import asdict
 from uuid import NAMESPACE_URL, uuid5
 
 from qdrant_client import QdrantClient
-from qdrant_client.models import Distance, PointStruct, VectorParams
+from qdrant_client.models import PointStruct, VectorParams
 
-from ragdemo.indexing.names import index_name
+from ragdemo.indexing.names import DISTANCE, index_name
 from ragdemo.models import Chunk
 from ragdemo.ports import Embedder
 
@@ -40,8 +40,7 @@ def store_index(
     client.delete_collection(name)
     client.create_collection(
         name,
-        # Qdrant normalises the vectors, whichever model they come from
-        vectors_config=VectorParams(size=embedder.dimension, distance=Distance.COSINE),
+        vectors_config=VectorParams(size=embedder.dimension, distance=DISTANCE),
     )
     client.upload_points(
         name,
