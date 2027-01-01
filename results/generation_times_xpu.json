@@ -1,0 +1,832 @@
+{
+ "config_hash": "712af3221ba66c4e",
+ "device": "xpu",
+ "models": {
+  "qwen3.5:9b": {
+   "first_answer_seconds": 33.7,
+   "answers": 40,
+   "median_seconds": 31.0,
+   "p95_seconds": 44.6,
+   "median_input_tokens": 4143,
+   "median_output_tokens": 223,
+   "unusable": 0,
+   "abstained": 0,
+   "citations_hold": 38,
+   "cases": [
+    {
+     "question": "Explain what the law says about this: Delitos a que se refiere el, párrafo primero, inciso iii):",
+     "language": "es",
+     "seconds": 4.114785987971118,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": false,
+     "input_tokens": 4298,
+     "output_tokens": 63
+    },
+    {
+     "question": "Explain what the law says about this: Con respecto a los sistemas de IA que vayan a inscribirse en el registro de conformidad con el, se facilitará y se actualizará debidamente la información siguiente:",
+     "language": "es",
+     "seconds": 31.00190520702745,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4305,
+     "output_tokens": 324
+    },
+    {
+     "question": "Explain what the law says about this: Los sistemas de IA de alto riesgo que utilizan técnicas que implican el entrenamiento de modelos de IA con datos se desarrollarán a partir de conjuntos de datos de entrenamiento, validación y prueba que cumplan los criterios de calidad a que se refieren los del presente artículo y el, siempre que se utilicen dichos conjuntos de datos.",
+     "language": "es",
+     "seconds": 26.98203555998043,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4866,
+     "output_tokens": 238
+    },
+    {
+     "question": "Explain what the law says about this: i) 2 de diciembre de 2027 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y el, y ii) 2 de agosto de 2028 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y al ;",
+     "language": "es",
+     "seconds": 34.71634087502025,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": false,
+     "input_tokens": 5140,
+     "output_tokens": 334
+    },
+    {
+     "question": "Explain what the law says about this: i) cumplirán las obligaciones de registro a que se refiere el, ;",
+     "language": "es",
+     "seconds": 28.791427906020544,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4351,
+     "output_tokens": 278
+    },
+    {
+     "question": "Explain what the law says about this: conservar a disposición de las autoridades competentes y de las autoridades u organismos nacionales a que se refiere el, durante un período de diez años a contar desde la introducción en el mercado o la puesta en servicio del sistema de IA de alto riesgo, los datos de contacto del proveedor que haya nombrado al representante autorizado, una copia de la declaración UE de conformidad a que se refiere el, la documentación técnica y, en su caso, el certificado expedido por el organismo notificado;",
+     "language": "es",
+     "seconds": 27.911204334988724,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5673,
+     "output_tokens": 226
+    },
+    {
+     "question": "Explain what the law says about this: Además, si el sistema de IA de alto riesgo presenta un riesgo en el sentido del, el distribuidor informará de ello al proveedor o importador del sistema, según corresponda.",
+     "language": "es",
+     "seconds": 17.633085395005764,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3937,
+     "output_tokens": 134
+    },
+    {
+     "question": "Explain what the law says about this: Si la notificación no está basada en el certificado de acreditación a que se refiere el, la autoridad notificante facilitará a la Comisión y a los demás Estados miembros las pruebas documentales que demuestren la competencia del organismo de evaluación de la conformidad y las disposiciones existentes destinadas a garantizar que se supervisará periódicamente al organismo y que este continuará satisfaciendo los requisitos establecidos en el .",
+     "language": "es",
+     "seconds": 22.485868639982073,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3355,
+     "output_tokens": 223
+    },
+    {
+     "question": "Explain what the law says about this: No obstante, cuando se prevea la puesta en servicio del sistema de IA de alto riesgo por parte de las autoridades garantes del cumplimiento del Derecho, las autoridades de inmigración o las autoridades de asilo, o por las instituciones, órganos u organismos de la Unión, la autoridad de vigilancia del mercado mencionada en el, según proceda, actuará como organismo notificado.",
+     "language": "es",
+     "seconds": 28.58193900799961,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4581,
+     "output_tokens": 268
+    },
+    {
+     "question": "Explain what the law says about this: La Comisión, teniendo en cuenta en la mayor medida posible el dictamen del Consejo de IA, evaluará si la observancia de dichos códigos de buenas prácticas es adecuada para garantizar el cumplimiento de las obligaciones previstas en los del presente artículo, de conformidad con el procedimiento establecido en el, .",
+     "language": "es",
+     "seconds": 23.006132042995887,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4391,
+     "output_tokens": 192
+    },
+    {
+     "question": "Explain what the law says about this: a) los medios para garantizar que la información a que se refiere el, se mantenga actualizada con respecto a la evolución del mercado y los avances tecnológicos;",
+     "language": "es",
+     "seconds": 25.581752236001194,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5113,
+     "output_tokens": 208
+    },
+    {
+     "question": "Explain what the law says about this: el proveedor o proveedor potencial de sistemas de IA de alto riesgo a que se refiere el, ha registrado las pruebas en condiciones reales de conformidad con el, ;",
+     "language": "es",
+     "seconds": 26.889222536003217,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4537,
+     "output_tokens": 242
+    },
+    {
+     "question": "Explain what the law says about this: Los datos enumerados en el, serán introducidos en la base de datos de la UE por el responsable del despliegue que sea una autoridad pública, órgano u organismo, o actúe en su nombre, de conformidad con el, .",
+     "language": "es",
+     "seconds": 30.26595705599175,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4610,
+     "output_tokens": 264
+    },
+    {
+     "question": "Explain what the law says about this: i) los sistemas de IA relacionados con productos regulados por los actos legislativos de armonización de la Unión enumerados en el, ii) los sistemas de IA a que se refiere el, iii) los sistemas de IA proporcionados por autoridades garantes del cumplimiento del Derecho, autoridades de gestión de fronteras y entidades financieras, en la medida en que dichos sistemas de IA entren en el ámbito de aplicación del, y iv) los sistemas de IA a que se refiere el, en lo que respecta a la administración de justicia;",
+     "language": "es",
+     "seconds": 45.231743156007724,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4085,
+     "output_tokens": 320
+    },
+    {
+     "question": "Explain what the law says about this: Cuando se trate de una simple solicitud, la Oficina de IA indicará asimismo que, aunque no exista obligación de proporcionar la información solicitada, toda respuesta voluntaria deberá ser correcta y no engañosa, e indicará las posibles multas previstas en el, por proporcionar información inexacta o engañosa.",
+     "language": "es",
+     "seconds": 44.59644837200176,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4687,
+     "output_tokens": 296
+    },
+    {
+     "question": "Explain what the law says about this: Cuando la Oficina de IA constate que un operador que se regule en el, incumple las disposiciones pertinentes del presente Reglamento o los compromisos convertidos en vinculantes en virtud del, adoptará una decisión por la que se declare dicho incumplimiento.",
+     "language": "es",
+     "seconds": 38.37875120600802,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4696,
+     "output_tokens": 224
+    },
+    {
+     "question": "Explain what the law says about this: b) atender una solicitud de información ordenada mediante una decisión adoptada en virtud del, ;",
+     "language": "es",
+     "seconds": 30.313980804989114,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5074,
+     "output_tokens": 139
+    },
+    {
+     "question": "Explain what the law says about this: Dichas autoridades podrán permitir, según proceda, que el proveedor o proveedor potencial lleve a cabo pruebas en condiciones reales, como excepción a las condiciones establecidas en el, .",
+     "language": "es",
+     "seconds": 27.12580774401431,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3502,
+     "output_tokens": 157
+    },
+    {
+     "question": "Explain what the law says about this: Cuando el proveedor del sistema de IA afectado no adopte las medidas correctoras adecuadas en el plazo a que se refiere el del presente artículo, se aplicará el, .",
+     "language": "es",
+     "seconds": 32.5101152290008,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3993,
+     "output_tokens": 191
+    },
+    {
+     "question": "Explain what the law says about this: Los expertos independientes que se nombren para realizar estas tareas cumplirán los criterios establecidos en el, .",
+     "language": "es",
+     "seconds": 36.34484766301466,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3271,
+     "output_tokens": 265
+    },
+    {
+     "question": "Explain what the law says about this: Criminal offences referred to in, first subparagraph, :",
+     "language": "en",
+     "seconds": 37.249385260016425,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4271,
+     "output_tokens": 223
+    },
+    {
+     "question": "Explain what the law says about this: The following information shall be provided and thereafter kept up to date with regard to AI systems to be registered in accordance with :",
+     "language": "en",
+     "seconds": 40.59918153399485,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4597,
+     "output_tokens": 252
+    },
+    {
+     "question": "Explain what the law says about this: High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in of this Article and in whenever such data sets are used.",
+     "language": "en",
+     "seconds": 31.315566891018534,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4097,
+     "output_tokens": 182
+    },
+    {
+     "question": "Explain what the law says about this: (i) 2 December 2027 as regards AI systems classified as high-risk pursuant to and ;",
+     "language": "en",
+     "seconds": 26.319901038019452,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3295,
+     "output_tokens": 158
+    },
+    {
+     "question": "Explain what the law says about this: (i) comply with the registration obligations referred to in ;",
+     "language": "en",
+     "seconds": 35.80927479400998,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3740,
+     "output_tokens": 241
+    },
+    {
+     "question": "Explain what the law says about this: keep at the disposal of the competent authorities and national authorities or bodies referred to in, for a period of 10 years after the high-risk AI system has been placed on the market or put into service, the contact details of the provider that appointed the authorised representative, a copy of the EU declaration of conformity referred to in, the technical documentation and, if applicable, the certificate issued by the notified body;",
+     "language": "en",
+     "seconds": 47.70739036597661,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4734,
+     "output_tokens": 328
+    },
+    {
+     "question": "Explain what the law says about this: Furthermore, where the high-risk AI system presents a risk within the meaning of, the distributor shall inform the provider or the importer of the system, as applicable, to that effect.",
+     "language": "en",
+     "seconds": 31.931433364981785,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3629,
+     "output_tokens": 205
+    },
+    {
+     "question": "Explain what the law says about this: Where a notification is not based on an accreditation certificate as referred to in, the notifying authority shall provide the Commission and the other Member States with documentary evidence which attests to the competence of the conformity assessment body and to the arrangements in place to ensure that that body will be monitored regularly and will continue to satisfy the requirements laid down in .",
+     "language": "en",
+     "seconds": 32.01336104699294,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3115,
+     "output_tokens": 227
+    },
+    {
+     "question": "Explain what the law says about this: However, where the high-risk AI system is intended to be put into service by law enforcement, immigration or asylum authorities or by Union institutions, bodies, offices or agencies, the market surveillance authority referred to in, as applicable, shall act as a notified body.",
+     "language": "en",
+     "seconds": 30.637178701988887,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4143,
+     "output_tokens": 176
+    },
+    {
+     "question": "Explain what the law says about this: The Commission, taking utmost account of the opinion of the Board, shall assess whether adherence to those codes of practice is adequate to ensure compliance with the obligations laid down in of this Article, in accordance with the procedure laid down in .",
+     "language": "en",
+     "seconds": 29.092384540999774,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3410,
+     "output_tokens": 185
+    },
+    {
+     "question": "Explain what the law says about this: (a) the means to ensure that the information referred to in, is kept up to date in light of market and technological developments;",
+     "language": "en",
+     "seconds": 35.547136076987954,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4673,
+     "output_tokens": 204
+    },
+    {
+     "question": "Explain what the law says about this: the provider or prospective provider of high-risk AI systems referred to in of has registered the testing in real-world conditions in accordance with ;",
+     "language": "en",
+     "seconds": 29.62995654399856,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3335,
+     "output_tokens": 193
+    },
+    {
+     "question": "Explain what the law says about this: The data listed in of shall be entered into the EU database by the deployer who is, or who acts on behalf of, a public authority, agency or body, in accordance with .",
+     "language": "en",
+     "seconds": 28.330496723006945,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3818,
+     "output_tokens": 163
+    },
+    {
+     "question": "Explain what the law says about this: (iii) AI systems provided by law enforcement authorities, border management authorities and financial institutions, insofar as those AI systems fall under ;",
+     "language": "en",
+     "seconds": 40.624256781011354,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4175,
+     "output_tokens": 275
+    },
+    {
+     "question": "Explain what the law says about this: Where the request is a simple request, the AI Office shall additionally indicate that although there is no obligation to provide the information requested, in the case of a voluntary reply, the information must be correct and not misleading, and indicate the potential fines provided for in for supplying incorrect or misleading information.",
+     "language": "en",
+     "seconds": 33.798131693998585,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4108,
+     "output_tokens": 207
+    },
+    {
+     "question": "Explain what the law says about this: Where the AI Office finds that an operator falling within the scope of does not comply with the relevant provisions of this Regulation or with commitments made binding pursuant to, it shall adopt a decision establishing such non-compliance.",
+     "language": "en",
+     "seconds": 34.42351852499996,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3189,
+     "output_tokens": 247
+    },
+    {
+     "question": "Explain what the law says about this: (b) to comply with an information request ordered by a decision adopted under ;",
+     "language": "en",
+     "seconds": 31.094211190997157,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4485,
+     "output_tokens": 166
+    },
+    {
+     "question": "Explain what the law says about this: Those authorities may, as appropriate, allow the testing in real world conditions to be conducted by the provider or prospective provider, in derogation from the conditions set out in, .",
+     "language": "en",
+     "seconds": 23.58039310100139,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 2928,
+     "output_tokens": 147
+    },
+    {
+     "question": "Explain what the law says about this: Where the provider of the AI system concerned does not take adequate corrective action within the period referred to in of this Article, shall apply.",
+     "language": "en",
+     "seconds": 31.670498637016863,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3063,
+     "output_tokens": 224
+    },
+    {
+     "question": "Explain what the law says about this: Independent experts appointed for this task shall meet the criteria outlined in .",
+     "language": "en",
+     "seconds": 37.39314838600694,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3225,
+     "output_tokens": 276
+    }
+   ]
+  },
+  "qwen3.5:4b": {
+   "first_answer_seconds": 25.7,
+   "answers": 40,
+   "median_seconds": 15.5,
+   "p95_seconds": 20.9,
+   "median_input_tokens": 4143,
+   "median_output_tokens": 193,
+   "unusable": 0,
+   "abstained": 0,
+   "citations_hold": 36,
+   "cases": [
+    {
+     "question": "Explain what the law says about this: Delitos a que se refiere el, párrafo primero, inciso iii):",
+     "language": "es",
+     "seconds": 5.5299625789921265,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": false,
+     "input_tokens": 4298,
+     "output_tokens": 115
+    },
+    {
+     "question": "Explain what the law says about this: Con respecto a los sistemas de IA que vayan a inscribirse en el registro de conformidad con el, se facilitará y se actualizará debidamente la información siguiente:",
+     "language": "es",
+     "seconds": 17.644640416983748,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4305,
+     "output_tokens": 216
+    },
+    {
+     "question": "Explain what the law says about this: Los sistemas de IA de alto riesgo que utilizan técnicas que implican el entrenamiento de modelos de IA con datos se desarrollarán a partir de conjuntos de datos de entrenamiento, validación y prueba que cumplan los criterios de calidad a que se refieren los del presente artículo y el, siempre que se utilicen dichos conjuntos de datos.",
+     "language": "es",
+     "seconds": 21.089731785003096,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4866,
+     "output_tokens": 260
+    },
+    {
+     "question": "Explain what the law says about this: i) 2 de diciembre de 2027 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y el, y ii) 2 de agosto de 2028 en lo que respecta a los sistemas de IA clasificados como de alto riesgo en virtud del, y al ;",
+     "language": "es",
+     "seconds": 19.891757297998993,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5140,
+     "output_tokens": 223
+    },
+    {
+     "question": "Explain what the law says about this: i) cumplirán las obligaciones de registro a que se refiere el, ;",
+     "language": "es",
+     "seconds": 15.367654397996375,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4351,
+     "output_tokens": 169
+    },
+    {
+     "question": "Explain what the law says about this: conservar a disposición de las autoridades competentes y de las autoridades u organismos nacionales a que se refiere el, durante un período de diez años a contar desde la introducción en el mercado o la puesta en servicio del sistema de IA de alto riesgo, los datos de contacto del proveedor que haya nombrado al representante autorizado, una copia de la declaración UE de conformidad a que se refiere el, la documentación técnica y, en su caso, el certificado expedido por el organismo notificado;",
+     "language": "es",
+     "seconds": 18.758196964976378,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5673,
+     "output_tokens": 176
+    },
+    {
+     "question": "Explain what the law says about this: Además, si el sistema de IA de alto riesgo presenta un riesgo en el sentido del, el distribuidor informará de ello al proveedor o importador del sistema, según corresponda.",
+     "language": "es",
+     "seconds": 11.212845097004902,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3937,
+     "output_tokens": 85
+    },
+    {
+     "question": "Explain what the law says about this: Si la notificación no está basada en el certificado de acreditación a que se refiere el, la autoridad notificante facilitará a la Comisión y a los demás Estados miembros las pruebas documentales que demuestren la competencia del organismo de evaluación de la conformidad y las disposiciones existentes destinadas a garantizar que se supervisará periódicamente al organismo y que este continuará satisfaciendo los requisitos establecidos en el .",
+     "language": "es",
+     "seconds": 14.845085700013442,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3355,
+     "output_tokens": 203
+    },
+    {
+     "question": "Explain what the law says about this: No obstante, cuando se prevea la puesta en servicio del sistema de IA de alto riesgo por parte de las autoridades garantes del cumplimiento del Derecho, las autoridades de inmigración o las autoridades de asilo, o por las instituciones, órganos u organismos de la Unión, la autoridad de vigilancia del mercado mencionada en el, según proceda, actuará como organismo notificado.",
+     "language": "es",
+     "seconds": 13.159776845015585,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": false,
+     "input_tokens": 4581,
+     "output_tokens": 119
+    },
+    {
+     "question": "Explain what the law says about this: La Comisión, teniendo en cuenta en la mayor medida posible el dictamen del Consejo de IA, evaluará si la observancia de dichos códigos de buenas prácticas es adecuada para garantizar el cumplimiento de las obligaciones previstas en los del presente artículo, de conformidad con el procedimiento establecido en el, .",
+     "language": "es",
+     "seconds": 16.135122661013156,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": false,
+     "input_tokens": 4391,
+     "output_tokens": 193
+    },
+    {
+     "question": "Explain what the law says about this: a) los medios para garantizar que la información a que se refiere el, se mantenga actualizada con respecto a la evolución del mercado y los avances tecnológicos;",
+     "language": "es",
+     "seconds": 18.299384846992325,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5113,
+     "output_tokens": 202
+    },
+    {
+     "question": "Explain what the law says about this: el proveedor o proveedor potencial de sistemas de IA de alto riesgo a que se refiere el, ha registrado las pruebas en condiciones reales de conformidad con el, ;",
+     "language": "es",
+     "seconds": 14.902958402992226,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4537,
+     "output_tokens": 158
+    },
+    {
+     "question": "Explain what the law says about this: Los datos enumerados en el, serán introducidos en la base de datos de la UE por el responsable del despliegue que sea una autoridad pública, órgano u organismo, o actúe en su nombre, de conformidad con el, .",
+     "language": "es",
+     "seconds": 15.533694091020152,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4610,
+     "output_tokens": 172
+    },
+    {
+     "question": "Explain what the law says about this: i) los sistemas de IA relacionados con productos regulados por los actos legislativos de armonización de la Unión enumerados en el, ii) los sistemas de IA a que se refiere el, iii) los sistemas de IA proporcionados por autoridades garantes del cumplimiento del Derecho, autoridades de gestión de fronteras y entidades financieras, en la medida en que dichos sistemas de IA entren en el ámbito de aplicación del, y iv) los sistemas de IA a que se refiere el, en lo que respecta a la administración de justicia;",
+     "language": "es",
+     "seconds": 20.96115316002397,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4085,
+     "output_tokens": 321
+    },
+    {
+     "question": "Explain what the law says about this: Cuando se trate de una simple solicitud, la Oficina de IA indicará asimismo que, aunque no exista obligación de proporcionar la información solicitada, toda respuesta voluntaria deberá ser correcta y no engañosa, e indicará las posibles multas previstas en el, por proporcionar información inexacta o engañosa.",
+     "language": "es",
+     "seconds": 15.329063621000387,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4687,
+     "output_tokens": 166
+    },
+    {
+     "question": "Explain what the law says about this: Cuando la Oficina de IA constate que un operador que se regule en el, incumple las disposiciones pertinentes del presente Reglamento o los compromisos convertidos en vinculantes en virtud del, adoptará una decisión por la que se declare dicho incumplimiento.",
+     "language": "es",
+     "seconds": 17.01195668798755,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4696,
+     "output_tokens": 201
+    },
+    {
+     "question": "Explain what the law says about this: b) atender una solicitud de información ordenada mediante una decisión adoptada en virtud del, ;",
+     "language": "es",
+     "seconds": 17.260643725981936,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 5074,
+     "output_tokens": 188
+    },
+    {
+     "question": "Explain what the law says about this: Dichas autoridades podrán permitir, según proceda, que el proveedor o proveedor potencial lleve a cabo pruebas en condiciones reales, como excepción a las condiciones establecidas en el, .",
+     "language": "es",
+     "seconds": 11.469364744989434,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3502,
+     "output_tokens": 124
+    },
+    {
+     "question": "Explain what the law says about this: Cuando el proveedor del sistema de IA afectado no adopte las medidas correctoras adecuadas en el plazo a que se refiere el del presente artículo, se aplicará el, .",
+     "language": "es",
+     "seconds": 9.415905978006776,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3993,
+     "output_tokens": 57
+    },
+    {
+     "question": "Explain what the law says about this: Los expertos independientes que se nombren para realizar estas tareas cumplirán los criterios establecidos en el, .",
+     "language": "es",
+     "seconds": 13.496923652011901,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3271,
+     "output_tokens": 185
+    },
+    {
+     "question": "Explain what the law says about this: Criminal offences referred to in, first subparagraph, :",
+     "language": "en",
+     "seconds": 14.638090257998556,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": false,
+     "input_tokens": 4271,
+     "output_tokens": 160
+    },
+    {
+     "question": "Explain what the law says about this: The following information shall be provided and thereafter kept up to date with regard to AI systems to be registered in accordance with :",
+     "language": "en",
+     "seconds": 18.883377143996768,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4597,
+     "output_tokens": 250
+    },
+    {
+     "question": "Explain what the law says about this: High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in of this Article and in whenever such data sets are used.",
+     "language": "en",
+     "seconds": 15.803029193019029,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4097,
+     "output_tokens": 200
+    },
+    {
+     "question": "Explain what the law says about this: (i) 2 December 2027 as regards AI systems classified as high-risk pursuant to and ;",
+     "language": "en",
+     "seconds": 11.10966927401023,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3295,
+     "output_tokens": 126
+    },
+    {
+     "question": "Explain what the law says about this: (i) comply with the registration obligations referred to in ;",
+     "language": "en",
+     "seconds": 16.224474484013626,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3740,
+     "output_tokens": 226
+    },
+    {
+     "question": "Explain what the law says about this: keep at the disposal of the competent authorities and national authorities or bodies referred to in, for a period of 10 years after the high-risk AI system has been placed on the market or put into service, the contact details of the provider that appointed the authorised representative, a copy of the EU declaration of conformity referred to in, the technical documentation and, if applicable, the certificate issued by the notified body;",
+     "language": "en",
+     "seconds": 19.395279668999137,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4734,
+     "output_tokens": 258
+    },
+    {
+     "question": "Explain what the law says about this: Furthermore, where the high-risk AI system presents a risk within the meaning of, the distributor shall inform the provider or the importer of the system, as applicable, to that effect.",
+     "language": "en",
+     "seconds": 15.660151562013198,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3629,
+     "output_tokens": 221
+    },
+    {
+     "question": "Explain what the law says about this: Where a notification is not based on an accreditation certificate as referred to in, the notifying authority shall provide the Commission and the other Member States with documentary evidence which attests to the competence of the conformity assessment body and to the arrangements in place to ensure that that body will be monitored regularly and will continue to satisfy the requirements laid down in .",
+     "language": "en",
+     "seconds": 15.041938224021578,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3115,
+     "output_tokens": 228
+    },
+    {
+     "question": "Explain what the law says about this: However, where the high-risk AI system is intended to be put into service by law enforcement, immigration or asylum authorities or by Union institutions, bodies, offices or agencies, the market surveillance authority referred to in, as applicable, shall act as a notified body.",
+     "language": "en",
+     "seconds": 18.018547468993347,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4143,
+     "output_tokens": 239
+    },
+    {
+     "question": "Explain what the law says about this: The Commission, taking utmost account of the opinion of the Board, shall assess whether adherence to those codes of practice is adequate to ensure compliance with the obligations laid down in of this Article, in accordance with the procedure laid down in .",
+     "language": "en",
+     "seconds": 14.967613852000795,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3410,
+     "output_tokens": 191
+    },
+    {
+     "question": "Explain what the law says about this: (a) the means to ensure that the information referred to in, is kept up to date in light of market and technological developments;",
+     "language": "en",
+     "seconds": 20.876354146981612,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4673,
+     "output_tokens": 259
+    },
+    {
+     "question": "Explain what the law says about this: the provider or prospective provider of high-risk AI systems referred to in of has registered the testing in real-world conditions in accordance with ;",
+     "language": "en",
+     "seconds": 15.56565211401903,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3335,
+     "output_tokens": 229
+    },
+    {
+     "question": "Explain what the law says about this: The data listed in of shall be entered into the EU database by the deployer who is, or who acts on behalf of, a public authority, agency or body, in accordance with .",
+     "language": "en",
+     "seconds": 14.273986820975551,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3818,
+     "output_tokens": 181
+    },
+    {
+     "question": "Explain what the law says about this: (iii) AI systems provided by law enforcement authorities, border management authorities and financial institutions, insofar as those AI systems fall under ;",
+     "language": "en",
+     "seconds": 16.62269571601064,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4175,
+     "output_tokens": 217
+    },
+    {
+     "question": "Explain what the law says about this: Where the request is a simple request, the AI Office shall additionally indicate that although there is no obligation to provide the information requested, in the case of a voluntary reply, the information must be correct and not misleading, and indicate the potential fines provided for in for supplying incorrect or misleading information.",
+     "language": "en",
+     "seconds": 14.3028440939961,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4108,
+     "output_tokens": 159
+    },
+    {
+     "question": "Explain what the law says about this: Where the AI Office finds that an operator falling within the scope of does not comply with the relevant provisions of this Regulation or with commitments made binding pursuant to, it shall adopt a decision establishing such non-compliance.",
+     "language": "en",
+     "seconds": 13.821316702000331,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3189,
+     "output_tokens": 196
+    },
+    {
+     "question": "Explain what the law says about this: (b) to comply with an information request ordered by a decision adopted under ;",
+     "language": "en",
+     "seconds": 18.562248269008705,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 4485,
+     "output_tokens": 194
+    },
+    {
+     "question": "Explain what the law says about this: Those authorities may, as appropriate, allow the testing in real world conditions to be conducted by the provider or prospective provider, in derogation from the conditions set out in, .",
+     "language": "en",
+     "seconds": 9.617206472001271,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 2928,
+     "output_tokens": 87
+    },
+    {
+     "question": "Explain what the law says about this: Where the provider of the AI system concerned does not take adequate corrective action within the period referred to in of this Article, shall apply.",
+     "language": "en",
+     "seconds": 15.86091578300693,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3063,
+     "output_tokens": 221
+    },
+    {
+     "question": "Explain what the law says about this: Independent experts appointed for this task shall meet the criteria outlined in .",
+     "language": "en",
+     "seconds": 14.32333938300144,
+     "usable": true,
+     "abstained": false,
+     "citations_hold": true,
+     "input_tokens": 3225,
+     "output_tokens": 187
+    }
+   ]
+  }
+ }
+}
