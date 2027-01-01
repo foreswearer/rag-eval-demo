@@ -117,7 +117,7 @@ they compare options, but do not say how good the system is. In a manual review 
 citations, the cited paragraph was a good answer in 8, partly in 5 and not in 2.
 The [fusion document](docs/M07-fusion.md) has the details.
 
-**There is no reranker, because the two that were measured did not earn their place.** The
+**There is no reranker, because the three that were measured did not earn their place.** The
 rule to decide was committed before measuring: clearly better in the first 5 results, and
 under 2 seconds in 95 of every 100 questions.
 
@@ -126,6 +126,7 @@ under 2 seconds in 95 of every 100 questions.
 | Without reranker | 31.9% | | |
 | mMiniLM | 23.9% | -14.7 to -1.7 points | 1.26 s |
 | GTE multilingual | 29.8% | -7.6 to +3.1 points | 5.82 s |
+| Qwen3 Reranker 0.6B | 29.8% | -8.0 to +3.4 points | 6.25 s |
 
 These cases are sentences of the law, not questions written by people, so the result may
 change with those. The [reranking document](docs/M08-reranking.md) explains it.

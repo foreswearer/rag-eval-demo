@@ -16,7 +16,7 @@ measured. The README describes the project; this file records how it got there.
 | Vector index and search | done | 2026-12-30 | `b408a2e` to `5430497` | [vector index](docs/M05-vector-index.md) |
 | Word search | done | 2026-12-31 | `14b1675` to `7a51244` | [word search](docs/M06-word-search.md) |
 | Fusion of both searches | done | 2026-12-31 | `f10d0a2` to `d3a13fe` | [fusion](docs/M07-fusion.md) |
-| Reranking | done | 2026-12-31 | `4c1cc2a` to `0611bab` | [reranking](docs/M08-reranking.md) |
+| Reranking | done | 2027-01-01 | `4c1cc2a` to `d839157` | [reranking](docs/M08-reranking.md) |
 
 Everything else in the README progress table is not started.
 
@@ -262,8 +262,8 @@ deciding with nDCG@10, as first planned, because 5 chunks are handed over and no
 published next to the decision.
 
 **Does a reranker stay?**
-No. mMiniLM puts the cited paragraph in the first 5 less often, and GTE shows no improvement
-and takes too long. The code stays, switched off. Rejected: keeping GTE for its good result
+No. mMiniLM puts the cited paragraph in the first 5 less often. GTE and Qwen show no
+improvement and take too long. The code stays, switched off. Rejected: keeping GTE for its good result
 in one real question.
 
 **What happens to a text that does not fit in the model?**
@@ -314,6 +314,8 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | mMiniLM minus no reranker, first 5, 95% interval | -14.7 to -1.7 points | 2026-12-31 | laptop, both languages |
 | GTE minus no reranker, first 5, 95% interval | -7.6 to +3.1 points | 2026-12-31 | laptop, both languages |
 | Reranking 50 chunks, 95 of 100 questions: mMiniLM, GTE | 1.26 s, 5.82 s | 2026-12-31 | laptop, Intel Arc 140V |
+| Qwen: first 5, nDCG@10, 95 of 100 questions | 29.8%, 0.241, 6.25 s | 2027-01-01 | laptop, Intel Arc 140V, 238 cases |
+| Qwen minus no reranker, first 5, 95% interval | -8.0 to +3.4 points | 2027-01-01 | laptop, both languages |
 | Reranking 50 chunks, 95 of 100 questions: mMiniLM | 5.95 s | 2026-12-31 | laptop, CPU, 48 cases |
 | Local model over all the chunks, Spanish and English | 19.6 s, 14.6 s | 2026-12-31 | laptop, Intel Arc 140V |
 | Chunks per second, Spanish and English | 53.1, 71.0 | 2026-12-31 | laptop, Intel Arc 140V |

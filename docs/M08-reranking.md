@@ -6,7 +6,7 @@ The search hands over chunks in an order that is only approximate. A reranker re
 first ones again, together with the question, and puts them in a new order.
 
 This module builds one and measures if it is worth having. **The answer is no: neither of
-the two models tested improves the results, so the search works without one.** The code
+the three models tested improves the results, so the search works without one.** The code
 stays, switched off, because the measurement can be repeated with other models.
 
 ## 2. Architecture
@@ -37,6 +37,9 @@ multilingual has 306 million parameters and reads long texts. mMiniLM has 118 mi
 reads 512 tokens, question included. Jina v2 was left out by its licence. BGE v2 m3, with
 568 million, was going to be a reference, but its run was stopped before the end because
 it could not meet the time limit. The cost is not knowing how a larger model would do.
+Qwen3 Reranker, with 596 million, was added a day later, after seeing the other results. It
+is a language model: the score is how much more it leans towards "yes" than "no" when asked
+if the chunk answers the question.
 
 **When does a reranker stay?**
 If the results are seen first, some table always gives a reason to keep it. So the rule
@@ -139,7 +142,7 @@ weights. They made the results clearly worse, as a model that knows nothing shou
 
 ## 6. Results
 
-Measured on 2026-12-31, on a laptop with an Intel Core Ultra 7 258V and its Arc 140V GPU,
+Measured on 2026-12-31, and Qwen on 2027-01-01, on a laptop with an Intel Core Ultra 7 258V and its Arc 140V GPU,
 over 238 cases, 119 in each language.
 
 ### Quality
@@ -154,6 +157,8 @@ points the higher it is among the first 10.
 | mMiniLM, reads 50 | 8.8 | 18.5 | 23.9 | 33.6 | 0.199 |
 | GTE, reads 20 | 11.3 | 23.1 | 30.7 | 41.2 | 0.247 |
 | GTE, reads 50 | 10.1 | 21.8 | 29.8 | 40.3 | 0.236 |
+| Qwen, reads 20 | 12.2 | 21.8 | 29.8 | 38.2 | 0.239 |
+| Qwen, reads 50 | 11.8 | 23.1 | 29.8 | 39.1 | 0.241 |
 
 Difference with the search alone, in the first 5:
 
@@ -161,6 +166,7 @@ Difference with the search alone, in the first 5:
 |---|---|---|
 | mMiniLM, reads 50 | -8.0 | -14.7 to -1.7 |
 | GTE, reads 50 | -2.1 | -7.6 to +3.1 |
+| Qwen, reads 50 | -2.1 | -8.0 to +3.4 |
 
 First 5 by language:
 
@@ -169,6 +175,7 @@ First 5 by language:
 | Without reranker | 30.3 | 33.6 |
 | mMiniLM, reads 50 | 21.0 | 26.9 |
 | GTE, reads 50 | 26.1 | 33.6 |
+| Qwen, reads 50 | 29.4 | 30.3 |
 
 ### Time for one question, 50 chunks
 
@@ -176,7 +183,12 @@ First 5 by language:
 |---|---|---|---|---|
 | mMiniLM | GPU | 0.94 s | 1.26 s | 238 |
 | GTE | GPU | 4.55 s | 5.82 s | 238 |
+| Qwen | GPU | 4.54 s | 6.25 s | 238 |
 | mMiniLM | CPU | 4.80 s | 5.95 s | 48 |
+
+Qwen runs with its numbers in half precision, as it is stored, and the others in full
+precision, so their times do not compare the models alone. The laptop was paused once during
+the Qwen run.
 
 GTE on the CPU was stopped after 20 cases, with a median of 20 s, because it already failed
 on the GPU. The search without a reranker takes 0.035 s.
@@ -187,6 +199,7 @@ on the GPU. The search without a reranker takes 0.035 s.
 |---|---|---|
 | mMiniLM | no, it makes them worse | only on the GPU |
 | GTE | not shown | no |
+| Qwen | not shown | no |
 
 **None passes, so the search has no reranker.**
 
@@ -198,20 +211,20 @@ on the GPU. The search without a reranker takes 0.035 s.
 - The cited paragraph is not always the best answer. A model that puts a better one first
   is counted as wrong. In the manual review, 7 of 15 citations were not a full answer.
 - With 238 cases, a difference of 2 points like that of GTE cannot be told from chance.
-- Two models were measured. The result is about them and this law, not about rerankers.
+- Three models were measured. The result is about them and this law, not about rerankers.
 
 ### A reason to doubt this result
 
 The 15 citations reviewed by hand give 30 cases, 15 in each language. Cases with the cited
 paragraph in the first 5, by the answer given in the review:
 
-| The cited paragraph was | Cases | Without reranker | mMiniLM | GTE |
-|---|---|---|---|---|
-| A good answer | 16 | 3 | 6 | 6 |
-| Partly | 10 | 6 | 4 | 6 |
-| Not an answer | 4 | 2 | 0 | 1 |
+| The cited paragraph was | Cases | Without reranker | mMiniLM | GTE | Qwen |
+|---|---|---|---|---|---|
+| A good answer | 16 | 3 | 6 | 6 | 6 |
+| Partly | 10 | 6 | 4 | 6 | 4 |
+| Not an answer | 4 | 2 | 0 | 1 | 0 |
 
-Where the case was good, both models did better than the search. This fits with a test that
+Where the case was good, all the models did better than the search. This fits with a test that
 punishes them unfairly. But there are very few cases, and this was looked at after knowing
 the result, so it is a reason to measure again with better questions, not evidence.
 
@@ -219,9 +232,9 @@ the result, so it is a reason to measure again with better questions, not eviden
 
 **Why does your system have no reranker, if everyone uses one?**
 
-Because I measured two and neither earned its place. The fast one put the right paragraph
+Because I measured three and none earned its place. The fast one put the right paragraph
 in the first 5 less often, 24% against 32%, and the interval is entirely below zero. The
-better one showed no improvement and took almost 6 seconds. I had written the rule before
+two better ones showed no improvement and took about 6 seconds. I had written the rule before
 measuring, so I could not talk myself into keeping it.
 
 **Why would a model that reads both texts do worse than a simple search?**
@@ -229,7 +242,7 @@ measuring, so I could not talk myself into keeping it.
 I know that it does, but I have not proved why. mMiniLM was trained with web questions
 translated by a machine, and my test uses sentences of a law, so it may not suit them. My
 test also counts a mistake when the model prefers a better paragraph than the cited one.
-In the few cases that I had judged as good, both models did better than the search. That
+In the few cases that I had judged as good, the models did better than the search. That
 is a clue, not proof, and only questions written by people would settle it.
 
 **What would make you change your mind?**
