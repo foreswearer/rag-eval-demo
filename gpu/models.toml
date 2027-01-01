@@ -1,0 +1,12 @@
+# Language models for the server on the Intel GPU, each fixed to one exact version.
+# Q4_K_M: each number of the model takes about 4 bits instead of 16.
+
+[[models]]
+repository = "unsloth/Qwen3.5-4B-GGUF"
+revision = "e87f176479d0855a907a41277aca2f8ee7a09523"
+file = "Qwen3.5-4B-Q4_K_M.gguf"
+
+[[models]]
+repository = "unsloth/Qwen3.5-9B-GGUF"
+revision = "3885219b6810b007914f3a7950a8d1b469d598a5"
+file = "Qwen3.5-9B-Q4_K_M.gguf"

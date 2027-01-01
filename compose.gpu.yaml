@@ -7,9 +7,29 @@ services:
       dockerfile: .devcontainer/Dockerfile.gpu
     environment:
       RAGDEMO_DEVICE: xpu
+      RAGDEMO_LLM_URL: http://llama:8080/v1
       LD_LIBRARY_PATH: /usr/lib/wsl/lib
     # The GPU of Windows, and the libraries to reach it
     devices:
       - /dev/dxg
     volumes:
       - /usr/lib/wsl:/usr/lib/wsl
+
+  # Local language model on the GPU, in place of Ollama. Same protocol.
+  llama:
+    image: ghcr.io/ggml-org/llama.cpp:server-intel-b13880
+    # The libraries of Windows are added to those of the image, not put in their place
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - >
+        export LD_LIBRARY_PATH=/usr/lib/wsl/lib:$$LD_LIBRARY_PATH;
+        exec /app/llama-server --models-preset /llama.ini --models-max 1
+    environment:
+      # Models over 4 GB in one piece
+      UR_L0_ENABLE_RELAXED_ALLOCATION_LIMITS: 1
+    devices:
+      - /dev/dxg
+    volumes:
+      - /usr/lib/wsl:/usr/lib/wsl
+      - ./data/models:/models:ro
+      - ./gpu/llama.ini:/llama.ini:ro

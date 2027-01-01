@@ -12,6 +12,10 @@ services:
       PYTHONPATH: /workspace/src
       # Models survive when the container is recreated. data/ is not committed.
       HF_HOME: /workspace/data/models
+      # Server of the local language model
+      RAGDEMO_LLM_URL: http://ollama:11434/v1
+      # Optional key of the hosted model, from the file .env, which is not committed
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
     volumes:
       - .:/workspace
     depends_on:
@@ -29,6 +33,9 @@ services:
   # Local LLM server, CPU only. Models are pulled into the volume.
   ollama:
     image: ollama/ollama:0.40.26
+    environment:
+      # Its default is 4,096 tokens, and it cuts a longer text without saying so
+      OLLAMA_CONTEXT_LENGTH: 16384
     ports:
       - "127.0.0.1:11434:11434"
     volumes:

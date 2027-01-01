@@ -45,8 +45,8 @@ b = 0.75
 [reranker]
 # passthrough, or one of the models below
 provider = "passthrough"
-# Chunks handed over at the end, out of the top_k of the search
-top_n = 5
+# Chunks handed over to the generator, out of the top_k of the search
+top_n = 20
 
 # Each model is fixed to one commit of its repository. dtype is the precision of its
 # numbers: float32, or bfloat16 if the model is stored that way and would be too slow
@@ -71,9 +71,26 @@ revision = "e61197ed45024b0ed8a2d74b80b4d909f1255473"
 dtype = "bfloat16"
 
 [generator]
-# ollama | hosted | azure
-provider = "ollama"
+# local | hosted
+provider = "local"
+# An answer that reaches this length is an error, not a cut text
+max_output_tokens = 1024
+# The same seed gives the same answer, as far as the server allows it
+seed = 7
+
+# Ollama on the CPU, or llama.cpp on an Intel GPU, with the same model name.
+# The address is in RAGDEMO_LLM_URL, because it belongs to the machine
+[generator.local]
+model = "qwen3.5:4b"
+reasoning = "none"
+
+# Groq, on its free plan. The key is in the environment variable that key_var names
+[generator.hosted]
+url = "https://api.groq.com/openai/v1"
+key_var = "GROQ_API_KEY"
+model = "openai/gpt-oss-120b"
+reasoning = "low"
 
 [judge]
-# ollama | hosted | azure
+# local | hosted | azure
 provider = "hosted"

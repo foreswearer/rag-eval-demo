@@ -131,6 +131,13 @@ under 2 seconds in 95 of every 100 questions.
 These cases are sentences of the law, not questions written by people, so the result may
 change with those. The [reranking document](docs/M08-reranking.md) explains it.
 
+**The generator answers only with what the search finds.** It reads 20 passages, numbered. The
+model cites the numbers and the program writes the place of the law, so it cannot invent an
+article, and a number that does not exist is detected. If the passages answer a part of the
+question, it says what is missing. If they answer nothing, it does not answer.
+
+This checks that a citation exists, not that the passage supports the answer.
+
 Evaluation runs at two levels, reported separately:
 
 - **Level A, structural.** Explicit cross-references in the text yield
@@ -203,6 +210,17 @@ To compare the searches on the citations of the law, and write every case in
 docker compose exec dev python -m ragdemo.evaluation
 ```
 
+To ask a question and get an answer with its citations. The model is downloaded once:
+
+```bash
+docker compose exec ollama ollama pull qwen3.5:4b
+docker compose exec dev python -m ragdemo.generation \
+  "Can a bank use AI to decide who gets a loan?" --language en
+```
+
+`--provider hosted` uses a larger model on [Groq](https://console.groq.com), which has a free
+plan. It needs a key, in a file `.env` that is not committed: `GROQ_API_KEY=...`
+
 `--rerank` adds a second model that reads the question with each of the first 50 chunks
 and puts them in a new order. It can be `gte`, `minilm` or `bge`. Without it, the order
 does not change, and that is the default.
@@ -214,11 +232,19 @@ In VS Code, "Reopen in Container" opens the same environment.
 ### With an Intel GPU
 
 Optional, for Windows with WSL2. The models run on the GPU, and the commands above do not
-change:
+change, except that the language models are downloaded with the third one and not with Ollama:
 
 ```bash
 echo "COMPOSE_FILE=compose.yaml:compose.gpu.yaml" >> .env
-docker compose up -d --build
+docker compose up -d --build dev
+docker compose exec dev python -m ragdemo.generation.download
+docker compose up -d
+```
+
+To measure how long each language model takes to answer:
+
+```bash
+docker compose exec dev python -m ragdemo.evaluation.generation
 ```
 
 To go back to the CPU, remove that line and run `docker compose up -d`. If the GPU is not
@@ -233,6 +259,7 @@ the tests inside it.
 | `dev` | Python 3.12 with every dependency pinned by version and hash |
 | `qdrant` | Vector store |
 | `ollama` | Local language model server, CPU only |
+| `llama` | Local language model server on an Intel GPU, optional |
 
 ## Progress
 
@@ -249,7 +276,8 @@ the tests inside it.
 | Search by words with BM25 | done |
 | Fusion of both searches | done |
 | Reranking | done, measured and left out |
-| Generation across three backends, API | not started |
+| Generation across three backends | in progress |
+| API | not started |
 | Evaluation levels A and B, faithfulness | not started |
 | Cost and latency, run artifacts | not started |
 | Image with baked index, Azure deployment | not started |

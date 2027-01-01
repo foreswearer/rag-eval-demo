@@ -17,6 +17,7 @@ measured. The README describes the project; this file records how it got there.
 | Word search | done | 2026-12-31 | `14b1675` to `7a51244` | [word search](docs/M06-word-search.md) |
 | Fusion of both searches | done | 2026-12-31 | `f10d0a2` to `d3a13fe` | [fusion](docs/M07-fusion.md) |
 | Reranking | done | 2027-01-01 | `4c1cc2a` to `d839157` | [reranking](docs/M08-reranking.md) |
+| Generation of answers | in progress | 2027-01-01 | | |
 
 Everything else in the README progress table is not started.
 
@@ -282,6 +283,51 @@ differ. Rejected: one list, which cannot choose between two builds of one packag
 The same ones: `words`, `vectors` and `both`. Rejected: `sparse`, `dense` and `fused` in
 one place and plain words in the other, as before.
 
+### Generation of answers
+
+**How many passages does the model read?**
+20. The cited paragraph is in the first 5 of the fusion in 32% of the 238 cases, in the
+first 10 in 39% and in the first 20 in 50%. This replaces the 5 chosen with a reranker in
+mind. Rejected: 5, which loses too many; 50, with 67%, which does not fit in the limit per
+minute of the free service. The cost is a slower answer with more passages that do not matter.
+
+**What does it do when the passages are not enough?**
+It answers what they support and says what is missing. If they support nothing, it does not
+answer. Rejected: letting the model use what it knows, which gives answers without a source;
+all or nothing, which loses useful partial answers.
+
+**How does the model cite?**
+With the number of the passage, and the program writes the place of the law. Rejected:
+letting the model write the article, which it could invent.
+
+**What happens to a citation of a passage that does not exist?**
+It stays in sight and the answer is marked. Rejected: deleting it, which would hide the
+failure; an error, which would stop a measurement because of one answer.
+
+**What happens to an answer that is cut or empty?**
+It is an error, and the measurement counts it. Rejected: accepting it, because half an
+answer about a law can say the opposite of the whole one.
+
+**Where does the local model run?**
+On an Intel GPU with llama.cpp in a container, or on the CPU with Ollama. Both speak the same
+protocol and use the same name for the model. Without a GPU, the first one fails instead of
+using the CPU. Rejected: Ollama installed on Windows, because nothing is installed on the host.
+
+**Which local model stays?** Written before any result.
+1. Qwen3.5 with 9 and with 4 billion parameters, both with 4 bits per number, answer the
+   same 40 questions with 20 passages each.
+2. The larger one stays if 95 of every 100 answers take at most 30 seconds. An answer that
+   is cut or empty counts as late. The search and the loading of the model do not count.
+3. If not, the smaller one stays, even if it also takes longer, and its time is published.
+
+The rule measures time and not quality, because the questions are sentences of the law.
+Rejected: choosing by quality now, without questions written by people.
+
+**Which free service is used?**
+Groq, with the open model gpt-oss-120b. Its limits are published and the model can be run
+elsewhere. Rejected: Google Gemini, which does not publish its limits, and whose free plan
+cannot serve an application to other people in Europe.
+
 ## Measured numbers
 
 Laptop: Intel Core Ultra 7 258V, 32 GB RAM, Windows 11, Docker Desktop on WSL2.
@@ -341,6 +387,7 @@ Runner: GitHub-hosted, `ubuntu-24.04`.
 | Without them, fusion minus vectors, 95% interval | -5.3 to +6.7 points | 2026-12-31 | laptop, both languages |
 | Without them, fusion with 100 minus fusion with 20, 95% interval | -4.4 to +2.5 points | 2026-12-31 | laptop, both languages |
 | Manual review of 15 citations: good answer, partly, no | 8, 5, 2 | 2026-12-31 | by hand |
+| Tokens of a question with 20 passages, median and maximum, estimated by characters | 4,200, 6,300 | 2027-01-01 | search by words, 236 cases |
 | One search by words, by vectors, with the fusion, median | 0.9, 34.9, 35.1 ms | 2026-12-31 | laptop |
 
 The loan question of 2026-12-31 has a slightly different wording from the one of the
@@ -354,7 +401,6 @@ judged by hand. `python -m ragdemo.evaluation` calculates them again. No cost fi
 |---|---|
 | No licence chosen | interfaces |
 | Contents of `cross_references`: citations or chunk identifiers | interfaces |
-| Model for the local generator | interfaces |
 | No dated prices in the configuration | interfaces |
 | Only the values of the search are validated, not the rest of the configuration | scaffold |
 | Images are pinned by version tag, not by digest | scaffold |
@@ -384,6 +430,11 @@ judged by hand. `python -m ragdemo.evaluation` calculates them again. No cost fi
 | The 238 cases are a development set, and there is no independent test set | fusion |
 | Whether a reranker helps with questions written by people | reranking |
 | Why mMiniLM makes the results worse | reranking |
+| The generator has not been tested with Azure, and nothing builds that client | generation |
+| The free plan of Groq allows 100 requests and 200,000 tokens a day, about 45 questions | generation |
+| A passage cited for something that it does not say is not detected | generation |
+| Ollama and llama.cpp use different files of the same model, so their answers can differ | generation |
+| `huggingface_hub` is imported directly but not listed in `requirements.in` | generation |
 | Annex III, point 5 covers four subjects in one vector, which may weaken each of them | vector index |
 
 ## Known broken

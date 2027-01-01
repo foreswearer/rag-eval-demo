@@ -74,8 +74,8 @@ class Generator(Protocol):
     Three implementations behind one OpenAI-compatible SDK: a local
     model, a free hosted provider, and Azure OpenAI.
 
-    Contract: cites only chunks present in the given context, and sets
-    abstained when the context does not answer the question.
+    Contract: an answer never hides a citation that was not in the given
+    context, and sets abstained when the context does not answer the question.
     """
 
     @property

@@ -68,6 +68,18 @@ class Answer:
     model_id: str
     input_tokens: int
     output_tokens: int
+    # Numbers that the model cited and were not in the context
+    unknown_citations: tuple[int, ...] = ()
+
+    @property
+    def citations_hold(self) -> bool:
+        """Whether it cites something, and everything it cites was in the context.
+
+        It does not say whether the passages support the answer.
+        """
+        if self.abstained:
+            return True
+        return bool(self.cited_chunk_ids) and not self.unknown_citations
 
 
 @dataclass(frozen=True, slots=True)
