@@ -1,5 +1,5 @@
 {
- "config_hash": "ae383081ed7cc450",
+ "config_hash": "6e3ead37be026679",
  "device": "xpu",
  "cases": [
   {
@@ -15,7 +15,9 @@
     "minilm 20": null,
     "minilm 50": 20,
     "gte 20": null,
-    "gte 50": 46
+    "gte 50": 46,
+    "qwen 20": null,
+    "qwen 50": 11
    }
   },
   {
@@ -31,7 +33,9 @@
     "minilm 20": 3,
     "minilm 50": 3,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -47,7 +51,9 @@
     "minilm 20": 15,
     "minilm 50": 21,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -63,7 +69,9 @@
     "minilm 20": null,
     "minilm 50": 33,
     "gte 20": null,
-    "gte 50": 9
+    "gte 50": 9,
+    "qwen 20": null,
+    "qwen 50": 21
    }
   },
   {
@@ -79,7 +87,9 @@
     "minilm 20": 11,
     "minilm 50": 17,
     "gte 20": 14,
-    "gte 50": 34
+    "gte 50": 34,
+    "qwen 20": 18,
+    "qwen 50": 48
    }
   },
   {
@@ -95,7 +105,9 @@
     "minilm 20": 7,
     "minilm 50": 10,
     "gte 20": 15,
-    "gte 50": 30
+    "gte 50": 30,
+    "qwen 20": 17,
+    "qwen 50": 32
    }
   },
   {
@@ -111,7 +123,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 4,
+    "qwen 50": 5
    }
   },
   {
@@ -127,7 +141,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -143,7 +159,9 @@
     "minilm 20": 12,
     "minilm 50": 18,
     "gte 20": 17,
-    "gte 50": 40
+    "gte 50": 40,
+    "qwen 20": 19,
+    "qwen 50": 49
    }
   },
   {
@@ -159,7 +177,9 @@
     "minilm 20": null,
     "minilm 50": 20,
     "gte 20": null,
-    "gte 50": 25
+    "gte 50": 25,
+    "qwen 20": null,
+    "qwen 50": 32
    }
   },
   {
@@ -175,7 +195,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -191,7 +213,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -207,7 +231,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -223,7 +249,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -239,7 +267,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -255,7 +285,9 @@
     "minilm 20": 3,
     "minilm 50": 3,
     "gte 20": 5,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -271,7 +303,9 @@
     "minilm 20": null,
     "minilm 50": 28,
     "gte 20": null,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": null,
+    "qwen 50": 3
    }
   },
   {
@@ -287,7 +321,9 @@
     "minilm 20": null,
     "minilm 50": 7,
     "gte 20": null,
-    "gte 50": 8
+    "gte 50": 8,
+    "qwen 20": null,
+    "qwen 50": 1
    }
   },
   {
@@ -303,7 +339,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -319,7 +357,9 @@
     "minilm 20": null,
     "minilm 50": 15,
     "gte 20": null,
-    "gte 50": 18
+    "gte 50": 18,
+    "qwen 20": null,
+    "qwen 50": 24
    }
   },
   {
@@ -335,7 +375,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -351,7 +393,9 @@
     "minilm 20": 7,
     "minilm 50": 11,
     "gte 20": 2,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -367,7 +411,9 @@
     "minilm 20": 9,
     "minilm 50": 28,
     "gte 20": 9,
-    "gte 50": 9
+    "gte 50": 9,
+    "qwen 20": 17,
+    "qwen 50": 32
    }
   },
   {
@@ -383,7 +429,9 @@
     "minilm 20": 9,
     "minilm 50": 14,
     "gte 20": 12,
-    "gte 50": 19
+    "gte 50": 19,
+    "qwen 20": 15,
+    "qwen 50": 29
    }
   },
   {
@@ -399,7 +447,9 @@
     "minilm 20": 5,
     "minilm 50": 5,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -415,7 +465,9 @@
     "minilm 20": null,
     "minilm 50": 43,
     "gte 20": null,
-    "gte 50": 23
+    "gte 50": 23,
+    "qwen 20": null,
+    "qwen 50": 43
    }
   },
   {
@@ -431,7 +483,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 2,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -447,7 +501,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -463,7 +519,9 @@
     "minilm 20": 19,
     "minilm 50": 48,
     "gte 20": 16,
-    "gte 50": 22
+    "gte 50": 22,
+    "qwen 20": 13,
+    "qwen 50": 16
    }
   },
   {
@@ -479,7 +537,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -495,7 +555,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -511,7 +573,9 @@
     "minilm 20": 12,
     "minilm 50": 24,
     "gte 20": 12,
-    "gte 50": 15
+    "gte 50": 15,
+    "qwen 20": 7,
+    "qwen 50": 8
    }
   },
   {
@@ -527,7 +591,9 @@
     "minilm 20": 6,
     "minilm 50": 6,
     "gte 20": 8,
-    "gte 50": 10
+    "gte 50": 10,
+    "qwen 20": 13,
+    "qwen 50": 14
    }
   },
   {
@@ -543,7 +609,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -559,7 +627,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -575,7 +645,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -591,7 +663,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -607,7 +681,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -623,7 +699,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -639,7 +717,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -655,7 +735,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -671,7 +753,9 @@
     "minilm 20": 4,
     "minilm 50": 6,
     "gte 20": 5,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 6,
+    "qwen 50": 8
    }
   },
   {
@@ -687,7 +771,9 @@
     "minilm 20": 5,
     "minilm 50": 6,
     "gte 20": 11,
-    "gte 50": 16
+    "gte 50": 16,
+    "qwen 20": 7,
+    "qwen 50": 9
    }
   },
   {
@@ -703,7 +789,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -719,7 +807,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -735,7 +825,9 @@
     "minilm 20": 6,
     "minilm 50": 7,
     "gte 20": 9,
-    "gte 50": 14
+    "gte 50": 14,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -751,7 +843,9 @@
     "minilm 20": 9,
     "minilm 50": 11,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 2
    }
   },
   {
@@ -767,7 +861,9 @@
     "minilm 20": 7,
     "minilm 50": 18,
     "gte 20": 7,
-    "gte 50": 12
+    "gte 50": 12,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -783,7 +879,9 @@
     "minilm 20": 18,
     "minilm 50": 46,
     "gte 20": 9,
-    "gte 50": 16
+    "gte 50": 16,
+    "qwen 20": 5,
+    "qwen 50": 7
    }
   },
   {
@@ -799,7 +897,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 7,
-    "gte 50": 9
+    "gte 50": 9,
+    "qwen 20": 13,
+    "qwen 50": 16
    }
   },
   {
@@ -815,7 +915,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -831,7 +933,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -847,7 +951,9 @@
     "minilm 20": 18,
     "minilm 50": 45,
     "gte 20": 16,
-    "gte 50": 29
+    "gte 50": 29,
+    "qwen 20": 15,
+    "qwen 50": 25
    }
   },
   {
@@ -863,7 +969,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -879,7 +987,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -895,7 +1005,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -911,7 +1023,9 @@
     "minilm 20": 19,
     "minilm 50": 43,
     "gte 20": 6,
-    "gte 50": 8
+    "gte 50": 8,
+    "qwen 20": 17,
+    "qwen 50": 30
    }
   },
   {
@@ -927,7 +1041,9 @@
     "minilm 20": 8,
     "minilm 50": 8,
     "gte 20": 6,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 4,
+    "qwen 50": 4
    }
   },
   {
@@ -943,7 +1059,9 @@
     "minilm 20": 18,
     "minilm 50": 30,
     "gte 20": 19,
-    "gte 50": 32
+    "gte 50": 32,
+    "qwen 20": 9,
+    "qwen 50": 9
    }
   },
   {
@@ -959,7 +1077,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 6,
-    "gte 50": 12
+    "gte 50": 12,
+    "qwen 20": 9,
+    "qwen 50": 20
    }
   },
   {
@@ -975,7 +1095,9 @@
     "minilm 20": 5,
     "minilm 50": 12,
     "gte 20": 3,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 15,
+    "qwen 50": 29
    }
   },
   {
@@ -991,7 +1113,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1007,7 +1131,9 @@
     "minilm 20": 1,
     "minilm 50": 2,
     "gte 20": 5,
-    "gte 50": 6
+    "gte 50": 6,
+    "qwen 20": 2,
+    "qwen 50": 3
    }
   },
   {
@@ -1023,7 +1149,9 @@
     "minilm 20": 9,
     "minilm 50": 18,
     "gte 20": 17,
-    "gte 50": 25
+    "gte 50": 25,
+    "qwen 20": 17,
+    "qwen 50": 19
    }
   },
   {
@@ -1039,7 +1167,9 @@
     "minilm 20": 13,
     "minilm 50": 30,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 5,
+    "qwen 50": 5
    }
   },
   {
@@ -1055,7 +1185,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1071,7 +1203,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1087,7 +1221,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -1103,7 +1239,9 @@
     "minilm 20": 16,
     "minilm 50": 28,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 7,
+    "qwen 50": 8
    }
   },
   {
@@ -1119,7 +1257,9 @@
     "minilm 20": null,
     "minilm 50": 15,
     "gte 20": null,
-    "gte 50": 19
+    "gte 50": 19,
+    "qwen 20": null,
+    "qwen 50": 12
    }
   },
   {
@@ -1135,7 +1275,9 @@
     "minilm 20": 19,
     "minilm 50": 33,
     "gte 20": 13,
-    "gte 50": 21
+    "gte 50": 21,
+    "qwen 20": 12,
+    "qwen 50": 15
    }
   },
   {
@@ -1151,7 +1293,9 @@
     "minilm 20": 5,
     "minilm 50": 5,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 5,
+    "qwen 50": 5
    }
   },
   {
@@ -1167,7 +1311,9 @@
     "minilm 20": null,
     "minilm 50": 10,
     "gte 20": null,
-    "gte 50": 14
+    "gte 50": 14,
+    "qwen 20": null,
+    "qwen 50": 28
    }
   },
   {
@@ -1183,7 +1329,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 6,
+    "qwen 50": 6
    }
   },
   {
@@ -1199,7 +1347,9 @@
     "minilm 20": null,
     "minilm 50": 3,
     "gte 20": null,
-    "gte 50": 19
+    "gte 50": 19,
+    "qwen 20": null,
+    "qwen 50": 29
    }
   },
   {
@@ -1215,7 +1365,9 @@
     "minilm 20": 16,
     "minilm 50": 23,
     "gte 20": 14,
-    "gte 50": 27
+    "gte 50": 27,
+    "qwen 20": 10,
+    "qwen 50": 16
    }
   },
   {
@@ -1231,7 +1383,9 @@
     "minilm 20": null,
     "minilm 50": 27,
     "gte 20": null,
-    "gte 50": 45
+    "gte 50": 45,
+    "qwen 20": null,
+    "qwen 50": 13
    }
   },
   {
@@ -1247,7 +1401,9 @@
     "minilm 20": null,
     "minilm 50": 24,
     "gte 20": null,
-    "gte 50": 10
+    "gte 50": 10,
+    "qwen 20": null,
+    "qwen 50": 45
    }
   },
   {
@@ -1263,7 +1419,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1279,7 +1437,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1295,7 +1455,9 @@
     "minilm 20": null,
     "minilm 50": 10,
     "gte 20": null,
-    "gte 50": 29
+    "gte 50": 29,
+    "qwen 20": null,
+    "qwen 50": 5
    }
   },
   {
@@ -1311,7 +1473,9 @@
     "minilm 20": 12,
     "minilm 50": 19,
     "gte 20": 15,
-    "gte 50": 20
+    "gte 50": 20,
+    "qwen 20": 17,
+    "qwen 50": 28
    }
   },
   {
@@ -1327,7 +1491,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1343,7 +1509,9 @@
     "minilm 20": 17,
     "minilm 50": 40,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 3,
+    "qwen 50": 3
    }
   },
   {
@@ -1359,7 +1527,9 @@
     "minilm 20": 11,
     "minilm 50": 27,
     "gte 20": 9,
-    "gte 50": 12
+    "gte 50": 12,
+    "qwen 20": 5,
+    "qwen 50": 5
    }
   },
   {
@@ -1375,7 +1545,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1391,7 +1563,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1407,7 +1581,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1423,7 +1599,9 @@
     "minilm 20": 9,
     "minilm 50": 14,
     "gte 20": 10,
-    "gte 50": 11
+    "gte 50": 11,
+    "qwen 20": 8,
+    "qwen 50": 13
    }
   },
   {
@@ -1439,7 +1617,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1455,7 +1635,9 @@
     "minilm 20": null,
     "minilm 50": 25,
     "gte 20": null,
-    "gte 50": 28
+    "gte 50": 28,
+    "qwen 20": null,
+    "qwen 50": 27
    }
   },
   {
@@ -1471,7 +1653,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1487,7 +1671,9 @@
     "minilm 20": 6,
     "minilm 50": 6,
     "gte 20": 10,
-    "gte 50": 10
+    "gte 50": 10,
+    "qwen 20": 10,
+    "qwen 50": 10
    }
   },
   {
@@ -1503,7 +1689,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -1519,7 +1707,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1535,7 +1725,9 @@
     "minilm 20": 3,
     "minilm 50": 3,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -1551,7 +1743,9 @@
     "minilm 20": 3,
     "minilm 50": 5,
     "gte 20": 1,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 3,
+    "qwen 50": 3
    }
   },
   {
@@ -1567,7 +1761,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 4,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -1583,7 +1779,9 @@
     "minilm 20": null,
     "minilm 50": 31,
     "gte 20": null,
-    "gte 50": 22
+    "gte 50": 22,
+    "qwen 20": null,
+    "qwen 50": 13
    }
   },
   {
@@ -1599,7 +1797,9 @@
     "minilm 20": null,
     "minilm 50": 28,
     "gte 20": null,
-    "gte 50": 33
+    "gte 50": 33,
+    "qwen 20": null,
+    "qwen 50": 23
    }
   },
   {
@@ -1615,7 +1815,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1631,7 +1833,9 @@
     "minilm 20": 3,
     "minilm 50": 4,
     "gte 20": 1,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 4,
+    "qwen 50": 4
    }
   },
   {
@@ -1647,7 +1851,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1663,7 +1869,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1679,7 +1887,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1695,7 +1905,9 @@
     "minilm 20": 6,
     "minilm 50": 8,
     "gte 20": 5,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 4,
+    "qwen 50": 4
    }
   },
   {
@@ -1711,7 +1923,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1727,7 +1941,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 3,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 4,
+    "qwen 50": 4
    }
   },
   {
@@ -1743,7 +1959,9 @@
     "minilm 20": 8,
     "minilm 50": 18,
     "gte 20": 9,
-    "gte 50": 9
+    "gte 50": 9,
+    "qwen 20": 11,
+    "qwen 50": 13
    }
   },
   {
@@ -1759,7 +1977,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1775,7 +1995,9 @@
     "minilm 20": null,
     "minilm 50": 13,
     "gte 20": null,
-    "gte 50": 25
+    "gte 50": 25,
+    "qwen 20": null,
+    "qwen 50": 45
    }
   },
   {
@@ -1791,7 +2013,9 @@
     "minilm 20": 5,
     "minilm 50": 8,
     "gte 20": 9,
-    "gte 50": 17
+    "gte 50": 17,
+    "qwen 20": 13,
+    "qwen 50": 24
    }
   },
   {
@@ -1807,7 +2031,9 @@
     "minilm 20": 20,
     "minilm 50": 49,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -1823,7 +2049,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 6,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 6,
+    "qwen 50": 6
    }
   },
   {
@@ -1839,7 +2067,9 @@
     "minilm 20": null,
     "minilm 50": 20,
     "gte 20": null,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": null,
+    "qwen 50": 17
    }
   },
   {
@@ -1855,7 +2085,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1871,7 +2103,9 @@
     "minilm 20": 6,
     "minilm 50": 14,
     "gte 20": 14,
-    "gte 50": 27
+    "gte 50": 27,
+    "qwen 20": 11,
+    "qwen 50": 18
    }
   },
   {
@@ -1887,7 +2121,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1903,7 +2139,9 @@
     "minilm 20": 7,
     "minilm 50": 12,
     "gte 20": 6,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -1919,7 +2157,9 @@
     "minilm 20": 11,
     "minilm 50": 14,
     "gte 20": 15,
-    "gte 50": 19
+    "gte 50": 19,
+    "qwen 20": 15,
+    "qwen 50": 17
    }
   },
   {
@@ -1935,7 +2175,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -1951,7 +2193,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -1967,7 +2211,9 @@
     "minilm 20": 19,
     "minilm 50": 43,
     "gte 20": 15,
-    "gte 50": 25
+    "gte 50": 25,
+    "qwen 20": 10,
+    "qwen 50": 12
    }
   },
   {
@@ -1983,7 +2229,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -1999,7 +2247,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2015,7 +2265,9 @@
     "minilm 20": 3,
     "minilm 50": 4,
     "gte 20": 2,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 2,
+    "qwen 50": 3
    }
   },
   {
@@ -2031,7 +2283,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2047,7 +2301,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2063,7 +2319,9 @@
     "minilm 20": null,
     "minilm 50": 22,
     "gte 20": null,
-    "gte 50": 35
+    "gte 50": 35,
+    "qwen 20": null,
+    "qwen 50": 28
    }
   },
   {
@@ -2079,7 +2337,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2095,7 +2355,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2111,7 +2373,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2127,7 +2391,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2143,7 +2409,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 6,
-    "gte 50": 6
+    "gte 50": 6,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2159,7 +2427,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2175,7 +2445,9 @@
     "minilm 20": null,
     "minilm 50": 6,
     "gte 20": null,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": null,
+    "qwen 50": 15
    }
   },
   {
@@ -2191,7 +2463,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2207,7 +2481,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2223,7 +2499,9 @@
     "minilm 20": null,
     "minilm 50": 10,
     "gte 20": null,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": null,
+    "qwen 50": 6
    }
   },
   {
@@ -2239,7 +2517,9 @@
     "minilm 20": null,
     "minilm 50": 19,
     "gte 20": null,
-    "gte 50": 37
+    "gte 50": 37,
+    "qwen 20": null,
+    "qwen 50": 1
    }
   },
   {
@@ -2255,7 +2535,9 @@
     "minilm 20": 3,
     "minilm 50": 4,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -2271,7 +2553,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 11,
+    "qwen 50": 16
    }
   },
   {
@@ -2287,7 +2571,9 @@
     "minilm 20": 11,
     "minilm 50": 19,
     "gte 20": 14,
-    "gte 50": 22
+    "gte 50": 22,
+    "qwen 20": 15,
+    "qwen 50": 28
    }
   },
   {
@@ -2303,7 +2589,9 @@
     "minilm 20": 6,
     "minilm 50": 6,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 3,
+    "qwen 50": 3
    }
   },
   {
@@ -2319,7 +2607,9 @@
     "minilm 20": null,
     "minilm 50": 26,
     "gte 20": null,
-    "gte 50": 29
+    "gte 50": 29,
+    "qwen 20": null,
+    "qwen 50": 40
    }
   },
   {
@@ -2335,7 +2625,9 @@
     "minilm 20": 5,
     "minilm 50": 5,
     "gte 20": 6,
-    "gte 50": 6
+    "gte 50": 6,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2351,7 +2643,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2367,7 +2661,9 @@
     "minilm 20": null,
     "minilm 50": 48,
     "gte 20": null,
-    "gte 50": 8
+    "gte 50": 8,
+    "qwen 20": null,
+    "qwen 50": 13
    }
   },
   {
@@ -2383,7 +2679,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2399,7 +2697,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2415,7 +2715,9 @@
     "minilm 20": 10,
     "minilm 50": 15,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 7,
+    "qwen 50": 12
    }
   },
   {
@@ -2431,7 +2733,9 @@
     "minilm 20": 4,
     "minilm 50": 4,
     "gte 20": 4,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 4,
+    "qwen 50": 4
    }
   },
   {
@@ -2447,7 +2751,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2463,7 +2769,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2479,7 +2787,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2495,7 +2805,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2511,7 +2823,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2527,7 +2841,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2543,7 +2859,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2559,7 +2877,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -2575,7 +2895,9 @@
     "minilm 20": 6,
     "minilm 50": 6,
     "gte 20": 5,
-    "gte 50": 6
+    "gte 50": 6,
+    "qwen 20": 3,
+    "qwen 50": 3
    }
   },
   {
@@ -2591,7 +2913,9 @@
     "minilm 20": 4,
     "minilm 50": 5,
     "gte 20": 6,
-    "gte 50": 11
+    "gte 50": 11,
+    "qwen 20": 4,
+    "qwen 50": 5
    }
   },
   {
@@ -2607,7 +2931,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 6,
+    "qwen 50": 7
    }
   },
   {
@@ -2623,7 +2949,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2639,7 +2967,9 @@
     "minilm 20": 5,
     "minilm 50": 6,
     "gte 20": 6,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -2655,7 +2985,9 @@
     "minilm 20": 5,
     "minilm 50": 5,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 1,
+    "qwen 50": 2
    }
   },
   {
@@ -2671,7 +3003,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2687,7 +3021,9 @@
     "minilm 20": 19,
     "minilm 50": 45,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 5,
+    "qwen 50": 8
    }
   },
   {
@@ -2703,7 +3039,9 @@
     "minilm 20": 4,
     "minilm 50": 4,
     "gte 20": 7,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2719,7 +3057,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2735,7 +3075,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2751,7 +3093,9 @@
     "minilm 20": 9,
     "minilm 50": 16,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 5,
+    "qwen 50": 10
    }
   },
   {
@@ -2767,7 +3111,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -2783,7 +3129,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2799,7 +3147,9 @@
     "minilm 20": null,
     "minilm 50": 3,
     "gte 20": null,
-    "gte 50": 10
+    "gte 50": 10,
+    "qwen 20": null,
+    "qwen 50": 12
    }
   },
   {
@@ -2815,7 +3165,9 @@
     "minilm 20": 17,
     "minilm 50": 36,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 5,
+    "qwen 50": 7
    }
   },
   {
@@ -2831,7 +3183,9 @@
     "minilm 20": 11,
     "minilm 50": 18,
     "gte 20": 5,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 3,
+    "qwen 50": 3
    }
   },
   {
@@ -2847,7 +3201,9 @@
     "minilm 20": null,
     "minilm 50": 20,
     "gte 20": null,
-    "gte 50": 22
+    "gte 50": 22,
+    "qwen 20": null,
+    "qwen 50": 8
    }
   },
   {
@@ -2863,7 +3219,9 @@
     "minilm 20": 1,
     "minilm 50": 2,
     "gte 20": 4,
-    "gte 50": 15
+    "gte 50": 15,
+    "qwen 20": 1,
+    "qwen 50": 2
    }
   },
   {
@@ -2879,7 +3237,9 @@
     "minilm 20": 5,
     "minilm 50": 7,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 17,
+    "qwen 50": 26
    }
   },
   {
@@ -2895,7 +3255,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2911,7 +3273,9 @@
     "minilm 20": 4,
     "minilm 50": 7,
     "gte 20": 3,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 4,
+    "qwen 50": 6
    }
   },
   {
@@ -2927,7 +3291,9 @@
     "minilm 20": null,
     "minilm 50": 10,
     "gte 20": null,
-    "gte 50": 20
+    "gte 50": 20,
+    "qwen 20": null,
+    "qwen 50": 13
    }
   },
   {
@@ -2943,7 +3309,9 @@
     "minilm 20": 6,
     "minilm 50": 8,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 6,
+    "qwen 50": 12
    }
   },
   {
@@ -2959,7 +3327,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -2975,7 +3345,9 @@
     "minilm 20": null,
     "minilm 50": 20,
     "gte 20": null,
-    "gte 50": 39
+    "gte 50": 39,
+    "qwen 20": null,
+    "qwen 50": 37
    }
   },
   {
@@ -2991,7 +3363,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -3007,7 +3381,9 @@
     "minilm 20": 11,
     "minilm 50": 24,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 5,
+    "qwen 50": 7
    }
   },
   {
@@ -3023,7 +3399,9 @@
     "minilm 20": null,
     "minilm 50": 23,
     "gte 20": null,
-    "gte 50": 34
+    "gte 50": 34,
+    "qwen 20": null,
+    "qwen 50": 23
    }
   },
   {
@@ -3039,7 +3417,9 @@
     "minilm 20": 9,
     "minilm 50": 14,
     "gte 20": 5,
-    "gte 50": 5
+    "gte 50": 5,
+    "qwen 20": 7,
+    "qwen 50": 13
    }
   },
   {
@@ -3055,7 +3435,9 @@
     "minilm 20": 3,
     "minilm 50": 3,
     "gte 20": 1,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 4,
+    "qwen 50": 5
    }
   },
   {
@@ -3071,7 +3453,9 @@
     "minilm 20": null,
     "minilm 50": 14,
     "gte 20": null,
-    "gte 50": 13
+    "gte 50": 13,
+    "qwen 20": null,
+    "qwen 50": 17
    }
   },
   {
@@ -3087,7 +3471,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 4,
+    "qwen 50": 4
    }
   },
   {
@@ -3103,7 +3489,9 @@
     "minilm 20": 3,
     "minilm 50": 3,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 11,
+    "qwen 50": 13
    }
   },
   {
@@ -3119,7 +3507,9 @@
     "minilm 20": 15,
     "minilm 50": 22,
     "gte 20": 5,
-    "gte 50": 6
+    "gte 50": 6,
+    "qwen 20": 8,
+    "qwen 50": 11
    }
   },
   {
@@ -3135,7 +3525,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3151,7 +3543,9 @@
     "minilm 20": 13,
     "minilm 50": 13,
     "gte 20": 10,
-    "gte 50": 11
+    "gte 50": 11,
+    "qwen 20": 15,
+    "qwen 50": 27
    }
   },
   {
@@ -3167,7 +3561,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3183,7 +3579,9 @@
     "minilm 20": null,
     "minilm 50": 11,
     "gte 20": null,
-    "gte 50": 18
+    "gte 50": 18,
+    "qwen 20": null,
+    "qwen 50": 8
    }
   },
   {
@@ -3199,7 +3597,9 @@
     "minilm 20": null,
     "minilm 50": 11,
     "gte 20": null,
-    "gte 50": 30
+    "gte 50": 30,
+    "qwen 20": null,
+    "qwen 50": 4
    }
   },
   {
@@ -3215,7 +3615,9 @@
     "minilm 20": 16,
     "minilm 50": 19,
     "gte 20": 18,
-    "gte 50": 30
+    "gte 50": 30,
+    "qwen 20": 13,
+    "qwen 50": 16
    }
   },
   {
@@ -3231,7 +3633,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3247,7 +3651,9 @@
     "minilm 20": 14,
     "minilm 50": 26,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 2,
+    "qwen 50": 3
    }
   },
   {
@@ -3263,7 +3669,9 @@
     "minilm 20": 16,
     "minilm 50": 34,
     "gte 20": 9,
-    "gte 50": 11
+    "gte 50": 11,
+    "qwen 20": 12,
+    "qwen 50": 20
    }
   },
   {
@@ -3279,7 +3687,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3295,7 +3705,9 @@
     "minilm 20": null,
     "minilm 50": 5,
     "gte 20": null,
-    "gte 50": 15
+    "gte 50": 15,
+    "qwen 20": null,
+    "qwen 50": 12
    }
   },
   {
@@ -3311,7 +3723,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3327,7 +3741,9 @@
     "minilm 20": 10,
     "minilm 50": 13,
     "gte 20": 7,
-    "gte 50": 7
+    "gte 50": 7,
+    "qwen 20": 9,
+    "qwen 50": 10
    }
   },
   {
@@ -3343,7 +3759,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3359,7 +3777,9 @@
     "minilm 20": 13,
     "minilm 50": 26,
     "gte 20": 13,
-    "gte 50": 21
+    "gte 50": 21,
+    "qwen 20": 13,
+    "qwen 50": 22
    }
   },
   {
@@ -3375,7 +3795,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3391,7 +3813,9 @@
     "minilm 20": 5,
     "minilm 50": 5,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 8,
+    "qwen 50": 8
    }
   },
   {
@@ -3407,7 +3831,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -3423,7 +3849,9 @@
     "minilm 20": null,
     "minilm 50": 21,
     "gte 20": null,
-    "gte 50": 26
+    "gte 50": 26,
+    "qwen 20": null,
+    "qwen 50": 11
    }
   },
   {
@@ -3439,7 +3867,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 3,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 3,
+    "qwen 50": 3
    }
   },
   {
@@ -3455,7 +3885,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -3471,7 +3903,9 @@
     "minilm 20": null,
     "minilm 50": 13,
     "gte 20": null,
-    "gte 50": 13
+    "gte 50": 13,
+    "qwen 20": null,
+    "qwen 50": 6
    }
   },
   {
@@ -3487,7 +3921,9 @@
     "minilm 20": null,
     "minilm 50": 19,
     "gte 20": null,
-    "gte 50": 26
+    "gte 50": 26,
+    "qwen 20": null,
+    "qwen 50": 5
    }
   },
   {
@@ -3503,7 +3939,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3519,7 +3957,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3535,7 +3975,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -3551,7 +3993,9 @@
     "minilm 20": null,
     "minilm 50": 48,
     "gte 20": null,
-    "gte 50": 44
+    "gte 50": 44,
+    "qwen 20": null,
+    "qwen 50": 49
    }
   },
   {
@@ -3567,7 +4011,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3583,7 +4029,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3599,7 +4047,9 @@
     "minilm 20": 5,
     "minilm 50": 6,
     "gte 20": 2,
-    "gte 50": 2
+    "gte 50": 2,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   },
   {
@@ -3615,7 +4065,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3631,7 +4083,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 5,
+    "qwen 50": 5
    }
   },
   {
@@ -3647,7 +4101,9 @@
     "minilm 20": 9,
     "minilm 50": 15,
     "gte 20": 8,
-    "gte 50": 9
+    "gte 50": 9,
+    "qwen 20": 14,
+    "qwen 50": 20
    }
   },
   {
@@ -3663,7 +4119,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3679,7 +4137,9 @@
     "minilm 20": null,
     "minilm 50": 28,
     "gte 20": null,
-    "gte 50": 42
+    "gte 50": 42,
+    "qwen 20": null,
+    "qwen 50": 46
    }
   },
   {
@@ -3695,7 +4155,9 @@
     "minilm 20": 11,
     "minilm 50": 17,
     "gte 20": 17,
-    "gte 50": 32
+    "gte 50": 32,
+    "qwen 20": 8,
+    "qwen 50": 10
    }
   },
   {
@@ -3711,7 +4173,9 @@
     "minilm 20": 2,
     "minilm 50": 2,
     "gte 20": 1,
-    "gte 50": 1
+    "gte 50": 1,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -3727,7 +4191,9 @@
     "minilm 20": 1,
     "minilm 50": 1,
     "gte 20": 3,
-    "gte 50": 3
+    "gte 50": 3,
+    "qwen 20": 1,
+    "qwen 50": 1
    }
   },
   {
@@ -3743,7 +4209,9 @@
     "minilm 20": 10,
     "minilm 50": 12,
     "gte 20": 4,
-    "gte 50": 4
+    "gte 50": 4,
+    "qwen 20": 12,
+    "qwen 50": 21
    }
   },
   {
@@ -3759,7 +4227,9 @@
     "minilm 20": null,
     "minilm 50": 10,
     "gte 20": null,
-    "gte 50": 16
+    "gte 50": 16,
+    "qwen 20": null,
+    "qwen 50": 20
    }
   },
   {
@@ -3775,7 +4245,9 @@
     "minilm 20": 13,
     "minilm 50": 26,
     "gte 20": 16,
-    "gte 50": 32
+    "gte 50": 32,
+    "qwen 20": 18,
+    "qwen 50": 29
    }
   },
   {
@@ -3791,7 +4263,9 @@
     "minilm 20": null,
     "minilm 50": null,
     "gte 20": null,
-    "gte 50": null
+    "gte 50": null,
+    "qwen 20": null,
+    "qwen 50": null
    }
   },
   {
@@ -3807,7 +4281,9 @@
     "minilm 20": 20,
     "minilm 50": 44,
     "gte 20": 12,
-    "gte 50": 19
+    "gte 50": 19,
+    "qwen 20": 2,
+    "qwen 50": 2
    }
   }
  ]
