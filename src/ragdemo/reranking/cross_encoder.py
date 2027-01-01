@@ -62,13 +62,15 @@ class CrossEncoderReranker:
         return sum(len(tokens) > limit for tokens in encoded["input_ids"])
 
 
-def load_cross_encoder(model: str, revision: str, device: str) -> CrossEncoderReranker:
+def load_cross_encoder(
+    model: str, revision: str, device: str, dtype: str = "float32"
+) -> CrossEncoderReranker:
     """Load the model on this device. The first time, it downloads it."""
     loaded = CrossEncoder(
         model,
         revision=revision,
         device=device,
         # GTE is stored in half precision, which not every CPU runs well
-        model_kwargs={"dtype": torch.float32},
+        model_kwargs={"dtype": dtype},
     )
     return CrossEncoderReranker(loaded, f"{model}@{revision}")

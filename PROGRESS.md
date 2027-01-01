@@ -238,6 +238,10 @@ GTE multilingual, with 306 million parameters, and mMiniLM, with 118 million. BG
 with 568 million, was only a reference and its run was stopped before the end. Rejected:
 Jina v2, whose licence excludes commercial use.
 
+Qwen3 Reranker, with 596 million, was added on 2027-01-01, after seeing the results of the
+others. The rule is the same. But each model added later is one more chance to win by luck,
+so if it passes, it has to be confirmed with other questions before it is used.
+
 **Why was the time measured again?**
 The first attempt left no saved results. The laptop was suspended several times, its memory
 was almost full, and mMiniLM took almost as long as GTE, which is much larger. The limit of 2 seconds did not change. The second time,

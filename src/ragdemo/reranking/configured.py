@@ -21,4 +21,6 @@ def configured_reranker(config: Config, name: str) -> Reranker:
     if name == PASSTHROUGH:
         return PassthroughReranker()
     model = config.section("reranker")["models"][name]
-    return load_cross_encoder(model["name"], model["revision"], configured_device())
+    return load_cross_encoder(
+        model["name"], model["revision"], configured_device(), model["dtype"]
+    )

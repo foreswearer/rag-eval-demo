@@ -33,9 +33,9 @@ from ragdemo.retrieval.__main__ import vector_search, word_search
 from ragdemo.retrieval.fusion import fuse
 from ragdemo.retrieval.settings import retrieval_settings
 
-# The two candidates. bge is a reference, so it only runs when asked for
+# The two candidates. The others only run when asked for
 DEFAULT_MODELS = ["minilm", "gte"]
-MODELS = [*DEFAULT_MODELS, "bge"]
+MODELS = [*DEFAULT_MODELS, "bge", "qwen"]
 # How many chunks each reranker reads
 DEPTHS = [20, 50]
 
@@ -100,7 +100,9 @@ def run_model(
         outputs.append(reranker.rerank(case.question, hits, len(hits)))
         seconds.append(perf_counter() - start)
         if len(seconds) % 20 == 0:
-            print(f"  {len(seconds)} of {len(cases)}, {trace(seconds)}", flush=True)
+            left = (len(cases) - len(seconds)) * percentile(seconds, 0.5) / 60
+            done = f"{len(seconds)} of {len(cases)}, {left:.0f} min left"
+            print(f"  {done}, {trace(seconds)}", flush=True)
     return outputs, seconds
 
 
@@ -142,6 +144,33 @@ def write(path: Path, record: Mapping[str, object]) -> None:
     path.write_text(text + "\n", encoding="utf-8")
 
 
+def read_times(path: Path) -> dict[str, dict[str, object]]:
+    """The times saved before, by model."""
+    if not path.exists():
+        return {}
+    saved: dict[str, dict[str, object]] = json.loads(path.read_text("utf-8"))["models"]
+    return saved
+
+
+def add_saved_ranks(
+    path: Path,
+    cases: Sequence[tuple[CitationCase, list[Hit]]],
+    ranks: Sequence[dict[str, int | None]],
+) -> None:
+    """Add the positions saved before. Fail if the search has changed since then."""
+    if not path.exists():
+        return
+    saved = {
+        (case["source"], tuple(case["target"]), case["language"]): case["ranks"]
+        for case in json.loads(path.read_text("utf-8"))["cases"]
+    }
+    for (case, _), row in zip(cases, ranks, strict=True):
+        before = saved.get((case.source, case.target, case.language), {})
+        if before.get(PASSTHROUGH) != row[PASSTHROUGH]:
+            raise ValueError(f"{path.name} comes from another search: remove it")
+        row.update(before)
+
+
 def main() -> None:
     """Run every model over every case, or only time them over a few."""
     parser = ArgumentParser(prog="python -m ragdemo.evaluation.reranking")
@@ -160,11 +189,16 @@ def main() -> None:
     ranks: list[dict[str, int | None]] = [
         {PASSTHROUGH: rank_of(hits, case.target)} for case, hits in cases
     ]
-    times: dict[str, dict[str, object]] = {}
     results_folder = config.source.parent / "results"
+    times_path = results_folder / f"reranking_times_{device}.json"
+    # The models measured before are kept, so one more can be added to them
+    times = read_times(times_path)
+    if not arguments.times_only:
+        add_saved_ranks(results_folder / "reranking.json", cases, ranks)
     header = {"config_hash": config.config_hash, "device": device}
     print(f"\nDevice {device}, {len(cases)} cases, {max(DEPTHS)} chunks for each one")
     for model in arguments.models:
+        print(f"{model}: warming up", flush=True)
         reranker = configured_reranker(config, model)
         assert isinstance(reranker, CrossEncoderReranker)
         cut = sum(reranker.count_too_long(case.question, hits) for case, hits in cases)
@@ -185,10 +219,7 @@ def main() -> None:
             "seconds": [round(second, 3) for second in seconds],
         }
         # Saved after each model, so that an error in the next one loses nothing
-        write(
-            results_folder / f"reranking_times_{device}.json",
-            header | {"models": times},
-        )
+        write(times_path, header | {"models": times})
         if not arguments.times_only:
             record = [
                 asdict(case) | {"ranks": row}
