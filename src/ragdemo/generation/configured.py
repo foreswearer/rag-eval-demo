@@ -10,6 +10,8 @@ from ragdemo.generation.chat import ChatGenerator
 PROVIDERS = ("local", "hosted")
 # The address belongs to the machine: the server on the CPU or the one on the GPU
 LOCAL_URL_VAR = "RAGDEMO_LLM_URL"
+# The first answer after starting a model on the GPU took more than 8 minutes
+LOCAL_TIMEOUT_SECONDS = 1800
 
 
 def required(variable: str) -> str:
@@ -24,7 +26,11 @@ def configured_client(config: Config, provider: str) -> OpenAI:
     """Connection to the server of this provider."""
     if provider == "local":
         # The local servers ask for no key, but the library does
-        return OpenAI(base_url=required(LOCAL_URL_VAR), api_key="not-needed")
+        return OpenAI(
+            base_url=required(LOCAL_URL_VAR),
+            api_key="not-needed",
+            timeout=LOCAL_TIMEOUT_SECONDS,
+        )
     if provider == "hosted":
         hosted = config.section("generator")["hosted"]
         # A free plan refuses requests that come too fast: wait and try again

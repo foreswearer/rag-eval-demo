@@ -126,7 +126,8 @@ def main() -> None:
     for model in arguments.models:
         generator = configured_generator(config, "local", model)
         print(f"\n{model}: loading it and answering once, not counted", flush=True)
-        time_one(generator, *cases[0])
+        first = time_one(generator, *cases[0])
+        print(f"  ready after {first.seconds:.0f} s", flush=True)
         answers: list[TimedAnswer] = []
         for question, context in cases:
             answers.append(time_one(generator, question, context))
@@ -143,7 +144,11 @@ def main() -> None:
             print(f"  {name:22}{value:8}")
         if stays is None and in_time(answers):
             stays = model
-        measured[model] = {**result, "cases": [asdict(answer) for answer in answers]}
+        measured[model] = {
+            "first_answer_seconds": round(first.seconds, 1),
+            **result,
+            "cases": [asdict(answer) for answer in answers],
+        }
         # Saved after each model, so that an error in the next one loses nothing
         header = {"config_hash": config.config_hash, "device": device}
         write(path, header | {"models": measured})
